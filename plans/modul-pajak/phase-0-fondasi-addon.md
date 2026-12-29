@@ -1,0 +1,48 @@
+# Fase 0: Fondasi add-on
+
+Hasil: client bisa membeli add-on Pajak, menunya muncul, dan aturan pajak tersimpan sebagai data.
+
+## Keadaan kode (diperiksa 2026-12-29)
+
+- `plans` dan `subscriptions` **sudah punya kolom `product`**, dan `SubscriptionService` sudah menerima
+  produk (dipakai Kasir dan Gudang). Jadi tidak perlu tabel langganan baru.
+- `PlanPermissionResolver::featuresFor()` hanya membaca fitur dari paket akuntansi pemilik. Di sinilah
+  fitur add-on digabungkan. Semua rute sudah dijaga `permission:`, jadi tidak perlu middleware baru.
+- `ClientUserController::renew()` membatasi produk ke daftar tetap; `tax` harus ditambahkan. Periksa juga
+  `unlock`, `cancel`, dan `ClientUserService`.
+- `SweepSubscriptionsCommand` hanya memeriksa langganan akuntansi. **Itu harus tetap begitu**: add-on yang
+  habis tidak boleh mencabut login.
+- Berbeda dari Kasir dan Gudang, add-on ini **tidak** punya database sendiri. Jangan lewat
+  `ProductActivationService`; tabelnya ada di database tenant akuntansi.
+
+## Rancangan
+
+1. **Paket**: satu baris `plans` dengan `product = 'tax'`, `code = 'tax'`, `features = ['tax_income']`.
+   Harga 0 sampai ditentukan. Semua tier boleh membeli, tidak ada yang otomatis termasuk. Masa coba memakai
+   `startTrial` yang sudah ada.
+2. **Gerbang**: `featuresFor()` menambahkan fitur dari langganan produk yang terdaftar di
+   `config('plan_features.addon_products')` (isinya `['tax']`) bila statusnya aktif atau tenggang. Daftar
+   itu perlu supaya fitur paket Kasir/Gudang tidak ikut terbaca. `none` berarti belum beli.
+3. **Izin baru** di `config/permissions.php`, dengan preset per role:
+   - `tax.view`: baca, tidak digerbangi.
+   - `tax.manage`: hitung, posting, setor. Digerbangi `tax_income`.
+   - `tax.settings`: profil pajak. Digerbangi `tax_income`.
+4. **Katalog aturan pusat** (database pusat, bukan per tenant): `tax_rules` dengan kode, jenis, nilai,
+   syarat, tanggal mulai, dan sumber peraturan. Satu perubahan berlaku untuk semua client. Diisi lewat
+   migration; layar admin menyusul bila dibutuhkan. Tarif PPN per perusahaan yang sudah ada tidak diubah.
+5. **Profil pajak perusahaan** (tenant): bentuk usaha, tahun terdaftar, skema PPh (final 0,5% / umum),
+   NITKU, penanda tangan. NPWP sudah ada di profil perusahaan.
+6. **Identitas pajak kontak**: `tax_number` sudah ada. Tambah jenis identitas (NPWP/NIK) dan status
+   sertifikat konstruksi.
+7. **Akun**: tambah pemetaan akun `tax.*` (Utang PPh 21, 23, 4(2), Final, 29; PPh 23 dan 25 Dibayar di
+   Muka; Beban PPh Final; Beban PPh Badan) dan akunnya di `config/coa_templates.php`. Perusahaan lama
+   memilih akunnya di Pemetaan Akun. Akun **tidak** dibuat diam-diam.
+8. **Layar**: menu "Pajak" di Accounting, layar "Aktifkan add-on" bila belum beli (pakai
+   `UpgradeLinkBuilder`), dan bagian add-on di halaman client admin mengikuti `PosSubscriptionSection`.
+
+## Tes wajib
+
+- Tanpa add-on: `tax.manage` ditolak, termasuk untuk owner. Dengan add-on: terbuka.
+- Add-on habis: login tetap bisa, data pajak tetap terbaca, penulisan ditolak.
+- Langganan Kasir/Gudang tidak membuka fitur pajak.
+- Satu pembelian berlaku di semua perusahaan milik client.
