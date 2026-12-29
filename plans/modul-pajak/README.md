@@ -45,7 +45,7 @@ Aturan pajak yang dipakai, sumber, dan tingkat kepastiannya: [00-aturan-pajak.md
 | Bentuk | PPh sebagai add-on, PPN di paket inti | Usulan yang dipakai rencana ini, karena pemilik produk meminta rencana add-on |
 | LPG 3 kg | Dihitung dengan skema sendiri | Diminta pemilik produk 2026-12-29 |
 | LPG 3 kg di paket inti, bukan add-on | - | **Usulan, belum disetujui** |
-| Tempat skema LPG | Melekat pada produk (fleksibel). Template Agen Gas hanya mengaktifkannya dari awal | **Usulan**, jawaban atas pertanyaan pemilik produk |
+| Tempat skema PPN (11%, 12%, LPG) | Melekat pada produk. Pengaturan hanya status PKP, dokumen hanya centang "Kena PPN" | **Diputuskan** pemilik produk 2026-12-29 |
 | Mesin langganan | Pakai tabel `plans` dan `subscriptions` yang sudah ada dengan `product = 'tax'` | Keputusan teknis |
 | Cakupan add-on | Per client, berlaku di semua perusahaannya | **Usulan** (sama dengan add-on user) |
 | Siapa yang bisa membeli | Semua paket; tidak ada paket yang sudah termasuk | Keputusan pemilik produk 2026-12-29 |

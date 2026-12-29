@@ -12,6 +12,31 @@ Hasil: setiap akhir bulan pengguna melihat omzet, pajak terutang, tombol posting
    gabungan.
 4. Posting, lalu catat setoran: tanggal, kode billing, NTPN, dan akun kas/bank.
 
+## Dasar hitungan: semua omzet, bukan centang "Kena PPN"
+
+Pertanyaan pemilik produk 2026-12-29. Centang "Kena PPN" hanya untuk PPN dan **tidak dipakai** di PPh.
+
+- PPh final UMKM: 0,5% dari seluruh omzet usaha, termasuk penjualan tanpa PPN.
+- Tarif umum (Fase 5): dari laba, juga dari seluruh pendapatan dikurangi biaya.
+- Dikecualikan: pendapatan yang sudah kena PPh final sendiri (mis. sewa tanah/bangunan). Penandanya di akun
+  pendapatan, bukan di faktur.
+- **LPG 3 kg, periksa:** artikel di [situs DJP](https://www.pajak.go.id/en/node/108316) menyebut PPh 22 dari
+  penjualan LPG oleh Pertamina bersifat final hanya sampai HJE, sedangkan selisih harga agen di atas HJE dikenai
+  tarif umum atau 0,5%. Kalau masih berlaku, omzet agen untuk PPh adalah selisihnya, bukan harga jual penuh.
+  Artikelnya belum bisa dibuka penuh dan masih merujuk PP 23/2018, jadi wajib ditanyakan ke konsultan.
+
+## Usulan: laporan selisih PPN dan PPh (belum disetujui)
+
+Kantor pajak membandingkan omzet di SPT PPN dengan SPT Tahunan PPh
+([ekualisasi](https://news.ddtc.co.id/literasi/kamus/11076/apa-itu-ekualisasi-pajak)). Selisih boleh ada selama
+bisa dijelaskan. Usulan isinya:
+
+- Omzet pembukuan − DPP di laporan PPN = selisih, dirinci per sebab: penjualan tanpa PPN, LPG (DPP hanya
+  selisih harga), diskon, retur, uang muka, dan beda bulan.
+- Tiap angka bisa dibuka sampai daftar fakturnya.
+- Perusahaan PKP yang melepas centang "Kena PPN" di faktur penjualan mengisi alasannya, supaya penjelasannya
+  sudah ada sejak awal.
+
 ## Keadaan kode
 
 Faktur menjurnal pendapatan **sebelum diskon** dan diskon ke akun terpisah

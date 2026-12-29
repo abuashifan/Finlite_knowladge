@@ -20,6 +20,8 @@ Status: ⬜ belum · 🔄 dikerjakan · ⏸️ menunggu · ✅ selesai dan sudah
 
 - [ ] Harga dan lama masa coba add-on (Fase 0)
 - [ ] Konsultan pajak pemeriksa (Fase 1-6)
+- [ ] Laporan selisih PPN dan PPh, serta alasan wajib bila PKP menjual tanpa PPN (usulan, lihat Fase 2)
+- [ ] Untuk konsultan: omzet PPh agen LPG 3 kg, harga penuh atau hanya selisih di atas HJE (Fase 2)
 - [ ] Tagihan jasa di Faktur Pembelian: menunggu pembahasan khusus, **jangan dikerjakan dulu** (Fase 3)
 - [x] Tier: semua boleh membeli, tidak ada yang sudah termasuk
 - [x] Sasaran LPG: agen dulu, pangkalan tetap didukung
@@ -40,7 +42,8 @@ Status: ⬜ belum · 🔄 dikerjakan · ⏸️ menunggu · ✅ selesai dan sudah
 - [x] Kode faktur, pangkalan bukan PKP, dan PMK 53/2025 sudah dicek (2026-12-29)
 - [ ] Pembulatan Coretax dan ongkos angkut dicek
 - [x] Skema `margin_included` pada pajak
-- [x] Pajak "PPN LPG 3 kg" di daftar tarif, aktif otomatis untuk template Agen Gas
+- [x] Pajak "PPN LPG 3 kg" di daftar tarif, langsung bisa dipilih di produk
+- [ ] Jenis PPN sepenuhnya ditentukan produk, tidak lagi dipilih di dokumen atau Pengaturan (selesai di branch, menunggu merge)
 - [x] Pajak bawaan per produk dan pajak berbeda per baris
 - [x] Harga acuan (HJE) per produk bertanggal
 - [x] Penjualan: hitung, jurnal, retur, dan cetakan dengan PPN di dalam harga
@@ -94,3 +97,4 @@ Status: ⬜ belum · 🔄 dikerjakan · ⏸️ menunggu · ✅ selesai dan sudah
 | 2026-12-29 | Pemilik produk menjawab empat pertanyaan pertama. Tagihan jasa ditunda untuk dibahas khusus. |
 | 2026-12-29 | Fase 1 dikerjakan di backend dan frontend, contoh resmi Rp68.001 dan Rp16 lulus sebagai tes. PPN pembelian perusahaan bukan PKP sekarang masuk harga pokok. Belum ada: LPG di Finlite Kasir, dan retur di laporan PPN Keluaran. |
 | 2026-12-29 | Fase 0 dikerjakan. Harga paket masih 0. Lama masa coba diisi admin per client karena belum ada lama baku. Tarif di katalog belum diperiksa konsultan dan layarnya mengatakan begitu. |
+| 2026-12-29 | Atas permintaan pemilik produk, jenis PPN sekarang melekat di produk. Pilihan jenis di dokumen dan "pajak utama" di Pengaturan dihapus. |
