@@ -52,6 +52,22 @@ Aturan pajak yang dipakai, sumber, dan tingkat kepastiannya: [00-aturan-pajak.md
 | Masa coba | Ada, lamanya belum ditentukan | Keputusan pemilik produk 2026-12-29 |
 | Setelah add-on habis | Data tetap bisa dibaca dan diekspor, hanya tidak bisa menambah | Mengikuti aturan paket yang sudah ada ("hanya izin tulis") |
 
+## Prinsip: fleksibel, tetapi bisa menjelaskan
+
+Permintaan pemilik produk 2026-12-29. Berlaku untuk semua fase; dipakai juga sebagai syarat selesai.
+
+1. **Cari tahu dulu.** Sebelum satu fase dikerjakan, semua baris "Periksa" di
+   [00-aturan-pajak.md](00-aturan-pajak.md) yang dipakai fase itu dicari jawabannya di naskah resmi. Yang
+   tetap tidak pasti ditulis tidak pasti, tidak ditebak.
+2. **Tetap fleksibel.** Pengguna boleh memilih dan mengubah. Pilihan yang tidak lazim diberi peringatan
+   beserta akibatnya, bukan ditolak. Yang ditolak hanya data yang membuat hitungan salah, mis. HJE kosong.
+3. **Setiap angka pajak bisa dijelaskan.** Di layarnya ada "Dari mana angka ini?": dasar hitung, tarif,
+   rumus dengan angkanya, dasar hukum dan tanggal berlakunya, serta transaksi yang ikut dan yang tidak ikut
+   beserta sebabnya.
+4. **Tidak menyesatkan.** Hasil hitungan disebut perkiraan sampai aturannya diperiksa konsultan. Aplikasi
+   tidak pernah menulis "aman" atau "pasti benar".
+5. **Bahasa sederhana.** Istilah pajak (DPP, HJE, NITKU) diberi penjelasan singkat di tempatnya muncul.
+
 ## Jawaban pemilik produk (2026-12-29)
 
 1. **Sasaran LPG**: agen, untuk klien ke depan (belum ada klien saat ini). Pangkalan boleh memakai, tetapi
@@ -77,7 +93,7 @@ Aturan pajak yang dipakai, sumber, dan tingkat kepastiannya: [00-aturan-pajak.md
 - Semua jurnal lewat `SystemJournalBuilder`, mengikuti periode terkunci, bisa di-void, dan tidak pernah
   menulis ke tabel jurnal langsung.
 - Modul backend baru `app/Modules/Tax`. Hubungan lintas modul mengikuti `ModuleBoundariesTest`.
-- Setiap fase selesai bila: tes modul lulus, contoh hitungan di dokumen fase lulus sebagai tes, dicoba di
+- Setiap fase selesai bila: memenuhi prinsip "fleksibel, tetapi bisa menjelaskan" di atas, tes modul lulus, contoh hitungan di dokumen fase lulus sebagai tes, dicoba di
   browser, dan TRACKER diperbarui.
 - Sebelum rilis ke klien sungguhan, daftar periksa cadangan Neon di
   `ekosistem-aplikasi-pendukung/08-finlite-pos-rencana-fase.md` tetap berlaku.

@@ -20,7 +20,7 @@ Status: ⬜ belum · 🔄 dikerjakan · ⏸️ menunggu · ✅ selesai dan sudah
 
 - [ ] Harga dan lama masa coba add-on (Fase 0)
 - [ ] Konsultan pajak pemeriksa (Fase 1-6)
-- [ ] Laporan selisih PPN dan PPh, serta alasan wajib bila PKP menjual tanpa PPN (usulan, lihat Fase 2)
+- [ ] Laporan selisih PPN dan PPh, serta peringatan dan alasan (tidak wajib) bila PKP menjual tanpa PPN (usulan, lihat Fase 2)
 - [ ] Untuk konsultan: omzet PPh agen LPG 3 kg, harga penuh atau hanya selisih di atas HJE (Fase 2)
 - [ ] Tagihan jasa di Faktur Pembelian: menunggu pembahasan khusus, **jangan dikerjakan dulu** (Fase 3)
 - [x] Tier: semua boleh membeli, tidak ada yang sudah termasuk

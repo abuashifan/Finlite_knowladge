@@ -34,8 +34,8 @@ bisa dijelaskan. Usulan isinya:
 - Omzet pembukuan − DPP di laporan PPN = selisih, dirinci per sebab: penjualan tanpa PPN, LPG (DPP hanya
   selisih harga), diskon, retur, uang muka, dan beda bulan.
 - Tiap angka bisa dibuka sampai daftar fakturnya.
-- Perusahaan PKP yang melepas centang "Kena PPN" di faktur penjualan mengisi alasannya, supaya penjelasannya
-  sudah ada sejak awal.
+- Perusahaan PKP yang melepas centang "Kena PPN" di faktur penjualan mendapat peringatan singkat tentang
+  akibatnya dan bisa mengisi alasan. Tidak wajib; faktur tanpa alasan ditandai di laporan ini.
 
 ## Keadaan kode
 
