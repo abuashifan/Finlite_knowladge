@@ -25,17 +25,24 @@ Pertanyaan pemilik produk 2026-12-29. Centang "Kena PPN" hanya untuk PPN dan **t
   tarif umum atau 0,5%. Kalau masih berlaku, omzet agen untuk PPh adalah selisihnya, bukan harga jual penuh.
   Artikelnya belum bisa dibuka penuh dan masih merujuk PP 23/2018, jadi wajib ditanyakan ke konsultan.
 
-## Usulan: laporan selisih PPN dan PPh (belum disetujui)
+## Laporan selisih PPN dan PPh (disetujui dan dikerjakan 2026-12-29)
 
 Kantor pajak membandingkan omzet di SPT PPN dengan SPT Tahunan PPh
 ([ekualisasi](https://news.ddtc.co.id/literasi/kamus/11076/apa-itu-ekualisasi-pajak)). Selisih boleh ada selama
-bisa dijelaskan. Usulan isinya:
+bisa dijelaskan. Menunya Laporan > Pajak > Selisih PPN dan PPh.
 
-- Omzet pembukuan − DPP di laporan PPN = selisih, dirinci per sebab: penjualan tanpa PPN, LPG (DPP hanya
-  selisih harga), diskon, retur, uang muka, dan beda bulan.
-- Tiap angka bisa dibuka sampai daftar fakturnya.
-- Perusahaan PKP yang melepas centang "Kena PPN" di faktur penjualan mendapat peringatan singkat tentang
-  akibatnya dan bisa mengisi alasan. Tidak wajib; faktur tanpa alasan ditandai di laporan ini.
+- Pendapatan di Laba Rugi, lalu penyebabnya satu per satu, sampai dasar PPN di laporan PPN Keluaran:
+  pendapatan di luar faktur, Kasir, retur, diskon pelunasan, faktur tanpa PPN (dengan dan tanpa alasan), faktur yang
+  diretur seluruhnya, LPG 3 kg, dan barang tanpa PPN di faktur kena PPN.
+- Tiap baris punya penjelasan, tanda "Perlu dicek" atau "Biasanya wajar", dan daftar transaksinya.
+- Yang tidak bisa dijelaskan tampil sebagai "Selisih belum terjelaskan", tidak disembunyikan.
+- Uang muka pelanggan dan diskon faktur ditulis sebagai catatan, karena tidak mengubah selisih tetapi bisa mengubah
+  laporan ke kantor pajak.
+- Perusahaan PKP yang melepas centang "Kena PPN" di Faktur Penjualan melihat peringatan singkat dan bisa mengisi
+  alasan. Tidak wajib, dan bisa diisi belakangan dari laporan walau faktur sudah diposting.
+
+Batasnya: angkanya dari catatan di Finlite, bukan SPT yang sudah dilaporkan. Retur belum mengurangi laporan PPN
+Keluaran, jadi retur tampil sebagai salah satu penyebab.
 
 ## Keadaan kode
 

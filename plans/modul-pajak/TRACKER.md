@@ -8,7 +8,8 @@ Status: ⬜ belum · 🔄 dikerjakan · ⏸️ menunggu · ✅ selesai dan sudah
 | Fase | Isi | Status | Backend | Frontend | Disetujui konsultan |
 |---|---|---|---|---|---|
 | - | PPN otomatis/manual, PKP, daftar tarif (paket inti) | ✅ live 2026-12-29 | [PR 74](https://github.com/abuashifan/laravel_backend/pull/74) | [PR 52](https://github.com/abuashifan/react_frontend/pull/52) | - |
-| 0 | Fondasi add-on | 🔄 selesai di branch, menunggu merge | - | - | tidak perlu |
+| 0 | Fondasi add-on | ✅ live 2026-12-29 | [PR 77](https://github.com/abuashifan/laravel_backend/pull/77) | [PR 54](https://github.com/abuashifan/react_frontend/pull/54) | tidak perlu |
+| - | Laporan selisih PPN dan PPh, alasan faktur tanpa PPN (paket inti) | 🔄 selesai di branch, menunggu merge | - | - | ⬜ |
 | 1 | PPN LPG 3 kg | ✅ live 2026-12-29 | [PR 75](https://github.com/abuashifan/laravel_backend/pull/75) | [PR 53](https://github.com/abuashifan/react_frontend/pull/53) | ⬜ |
 | 2 | PPh final UMKM | ⬜ | - | - | ⬜ |
 | 3 | Pemotongan PPh 23 dan 4(2) | ⬜ | - | - | ⬜ |
@@ -20,7 +21,7 @@ Status: ⬜ belum · 🔄 dikerjakan · ⏸️ menunggu · ✅ selesai dan sudah
 
 - [ ] Harga dan lama masa coba add-on (Fase 0)
 - [ ] Konsultan pajak pemeriksa (Fase 1-6)
-- [ ] Laporan selisih PPN dan PPh, serta peringatan dan alasan (tidak wajib) bila PKP menjual tanpa PPN (usulan, lihat Fase 2)
+- [x] Laporan selisih PPN dan PPh, serta peringatan dan alasan (tidak wajib) bila PKP menjual tanpa PPN: disetujui 2026-12-29
 - [ ] Untuk konsultan: omzet PPh agen LPG 3 kg, harga penuh atau hanya selisih di atas HJE (Fase 2)
 - [ ] Tagihan jasa di Faktur Pembelian: menunggu pembahasan khusus, **jangan dikerjakan dulu** (Fase 3)
 - [x] Tier: semua boleh membeli, tidak ada yang sudah termasuk
@@ -43,7 +44,7 @@ Status: ⬜ belum · 🔄 dikerjakan · ⏸️ menunggu · ✅ selesai dan sudah
 - [ ] Pembulatan Coretax dan ongkos angkut dicek
 - [x] Skema `margin_included` pada pajak
 - [x] Pajak "PPN LPG 3 kg" di daftar tarif, langsung bisa dipilih di produk
-- [ ] Jenis PPN sepenuhnya ditentukan produk, tidak lagi dipilih di dokumen atau Pengaturan (selesai di branch, menunggu merge)
+- [x] Jenis PPN sepenuhnya ditentukan produk, tidak lagi dipilih di dokumen atau Pengaturan
 - [x] Pajak bawaan per produk dan pajak berbeda per baris
 - [x] Harga acuan (HJE) per produk bertanggal
 - [x] Penjualan: hitung, jurnal, retur, dan cetakan dengan PPN di dalam harga
@@ -98,3 +99,4 @@ Status: ⬜ belum · 🔄 dikerjakan · ⏸️ menunggu · ✅ selesai dan sudah
 | 2026-12-29 | Fase 1 dikerjakan di backend dan frontend, contoh resmi Rp68.001 dan Rp16 lulus sebagai tes. PPN pembelian perusahaan bukan PKP sekarang masuk harga pokok. Belum ada: LPG di Finlite Kasir, dan retur di laporan PPN Keluaran. |
 | 2026-12-29 | Fase 0 dikerjakan. Harga paket masih 0. Lama masa coba diisi admin per client karena belum ada lama baku. Tarif di katalog belum diperiksa konsultan dan layarnya mengatakan begitu. |
 | 2026-12-29 | Atas permintaan pemilik produk, jenis PPN sekarang melekat di produk. Pilihan jenis di dokumen dan "pajak utama" di Pengaturan dihapus. |
+| 2026-12-29 | Laporan selisih PPN dan PPh serta alasan faktur tanpa PPN dikerjakan di backend dan frontend, dicoba di browser. Laporannya di paket inti, di sebelah PPN Keluaran. Diskon tingkat dokumen dari API belum ikut dihitung saat retur; formulir tidak memakai diskon itu, jadi belum berdampak ke pengguna. |
