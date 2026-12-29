@@ -8,6 +8,19 @@ Dikumpulkan 2026-12-29. **Bukan nasihat pajak.** Kolom "Kepastian":
 
 Situs pajak.go.id menolak dibaca otomatis dari lingkungan kerja ini, jadi naskahnya perlu dibuka manual.
 
+## Faktur pajak PKP
+
+| Aturan | Isi | Kepastian |
+|---|---|---|
+| Uang muka | Faktur pajak dibuat saat pembayaran diterima, walau barang belum dikirim (UU PPN Pasal 13 ayat 1a, PER-11/2025 Pasal 31) | DJP |
+| Terlambat atau tidak membuat faktur | Denda 1% dari DPP, di luar PPN yang ditagih | Artikel |
+| Retur dikurangkan lewat nota retur | - | **Periksa** |
+
+Finlite menghitung PPN saat faktur penjualan dibuat, belum saat uang muka diterima.
+
+Sumber: [DJP uang muka dan pelunasan](https://www.pajak.go.id/id/artikel/cara-membuat-faktur-pajak-uang-muka-dan-pelunasan-di-coretax-djp),
+[DDTC denda 1%](https://news.ddtc.co.id/berita/nasional/41642/perhatikan-kesesuaian-faktur-pajak-hati-hati-ada-denda-1-dpp).
+
 ## PPN LPG 3 kg
 
 PMK 220/PMK.03/2020 (berkas lama yang dimiliki pemilik produk) **sudah dicabut** sejak 1 April 2022 oleh
