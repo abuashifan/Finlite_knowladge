@@ -67,8 +67,8 @@ Naskah: [PP 20/2026](https://www.pajak.go.id/sites/default/files/2026-06/Peratur
 | Penerima tanpa NPWP (PPh 23) | Tarif dua kali lipat | Artikel, materi DJP |
 | Dasar tidak termasuk PPN | - | **Periksa** |
 | Saat terutang PPh 23 sewa | Saat dibayar, disediakan untuk dibayar, atau jatuh tempo | Artikel |
-| Sewa tanah/bangunan | PPh final 4(2), 10% | **Periksa** (dasar hukumnya) |
-| Jasa konstruksi (PP 9/2022) | 1,75% kualifikasi kecil; 2,65% menengah/besar; 4% tanpa sertifikat; terintegrasi 2,65% / 4%; konsultansi 3,5% / 6% | Artikel (2 sumber) |
+| Sewa tanah/bangunan | PPh final 4(2), 10% | [PP 34/2017](https://jdih.kemenkeu.go.id/dok/pp-34-tahun-2017/evaluasi), berlaku 2 Januari 2018 |
+| Jasa konstruksi (PP 9/2022, berlaku 21 Februari 2022) | 1,75% kualifikasi kecil; 2,65% menengah/besar; 4% tanpa sertifikat; terintegrasi 2,65% / 4%; konsultansi 3,5% / 6% | Artikel (2 sumber) |
 | Evaluasi tarif konstruksi | Ada berita 21 Des 2026 bahwa PP 9/2022 sedang dikaji | **Periksa** |
 
 Sumber: [Ortax PPh 23](https://ortax.org/ketentuan-pph-23-atas-sewa-mesin-kendaraan-dan-harta-lainnya),

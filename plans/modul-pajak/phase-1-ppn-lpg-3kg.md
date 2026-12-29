@@ -41,8 +41,10 @@ Usulan: **fleksibel**. Skemanya melekat pada **produk**, bukan pada template per
   perusahaan yang sudah jalan, toko kelontong yang juga pangkalan, atau agen yang memilih template lain
   tidak bisa memakainya.
 - Agen gas juga menjual LPG 5,5 kg dan 12 kg dengan PPN biasa, jadi satu perusahaan butuh dua skema.
-- Template Agen Gas tetap mempermudah: pajak "PPN LPG 3 kg" langsung aktif sejak awal. Perusahaan lain
-  mengaktifkannya sendiri di Pengaturan > Pajak.
+- **Diputuskan pemilik produk 2026-12-29:** jenis PPN (biasa 11%, barang mewah 12%, LPG 3 kg) dipilih di
+  **produk**, bukan di Pengaturan atau dokumen. Ketiganya langsung tersedia untuk semua perusahaan; produk yang
+  tidak diatur memakai PPN biasa. Tarif bertanggal juga diatur dari produk. Pengaturan hanya menyimpan status PKP,
+  dan dokumen hanya punya centang "Kena PPN".
 
 ## Rancangan
 
