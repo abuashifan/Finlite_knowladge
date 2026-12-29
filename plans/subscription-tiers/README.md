@@ -119,6 +119,7 @@ ada** — kebalikan dari dugaan awal. Rinciannya di
   dan laporan. Sampai itu terjadi, keduanya tidak dipetakan ke tier mana pun.
 - **Menghapus lalu menulis ulang test suite.** Ditimbang dan ditolak; alasannya
   di [Fase 2](phase-2-peta-tier-dan-peluncuran.md#nasib-test-suite-lama).
+- **Add-on Pajak.** Direncanakan terpisah di [modul-pajak](../modul-pajak/README.md).
 - **Add-on perusahaan.** Skema hanya menyediakan `additional_user`. Client Pro
   yang butuh perusahaan ke-4 harus naik ke Enterprise. Kalau nanti berubah,
   bentuknya mengikuti `users.extra_users` dari Fase 0.
