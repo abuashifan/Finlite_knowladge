@@ -47,8 +47,7 @@ Usulan: **fleksibel**. Skemanya melekat pada **produk**, bukan pada template per
 ## Rancangan
 
 1. **Skema pada pajak**: `taxes` ditambah kolom `method`: `percent` (sekarang) dan `margin_included` (LPG).
-   Tarif skema LPG disimpan sebagai pembilang/penyebut (1,1 dan 101,1) dengan tanggal mulai, di riwayat
-   tarif yang sama.
+   Tarif skema LPG cukup disimpan sebagai 1,1 di riwayat tarif yang sama, karena 1,1/101,1 = tarif/(100+tarif).
 2. **Pajak bawaan per produk**: produk mendapat `tax_id` opsional. Sekarang satu dokumen memakai satu
    pajak untuk semua baris; LPG 3 kg dan Bright Gas 12 kg dalam satu faktur butuh pajak berbeda per baris.
    Urutannya: pajak produk, lalu pajak yang dipilih di dokumen. Centang "Kena PPN" tetap menentukan
@@ -59,7 +58,7 @@ Usulan: **fleksibel**. Skemanya melekat pada **produk**, bukan pada template per
 4. **Harga acuan disimpan di baris dokumen** saat dibuat, supaya perubahan HJE tidak mengubah faktur lama.
    Bila belum ada harga acuan pada tanggal dokumen, simpan ditolak dengan pesan yang jelas.
 5. **Baris harga termasuk pajak**: perhitungan dokumen, jurnal, retur, dan cetakan harus menerima baris
-   yang PPN-nya di dalam harga. Periksa dulu kolom `tax_included` yang sudah ada.
+   yang PPN-nya di dalam harga. Penandanya `tax_reference_price` di baris; DPP-nya di `tax_base_amount`.
 6. **PPN pembelian tidak dikreditkan**: PPN pada baris pembelian LPG masuk nilai persediaan. Mekanisme yang
    sama memperbaiki kekurangan lama: PPN pembelian perusahaan bukan PKP masih masuk PPN Masukan.
 7. **Laporan PPN dan e-Faktur**: baris LPG tampil dengan dasar selisihnya. Kode transaksi disimpan per
