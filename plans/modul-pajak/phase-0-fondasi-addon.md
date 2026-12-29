@@ -40,9 +40,19 @@ Hasil: client bisa membeli add-on Pajak, menunya muncul, dan aturan pajak tersim
 8. **Layar**: menu "Pajak" di Accounting, layar "Aktifkan add-on" bila belum beli (pakai
    `UpgradeLinkBuilder`), dan bagian add-on di halaman client admin mengikuti `PosSubscriptionSection`.
 
+## Yang berbeda dari rancangan saat dikerjakan (2026-12-29)
+
+- Izin memakai bentuk matriks: `tax.profile.view` dan `tax.profile.edit`, menggantikan `tax.view` dan
+  `tax.settings`. Izin hitung dan posting dibuat di Fase 2, saat ada yang memakainya. Preset per role tidak
+  dibuat karena hak akses sekarang diatur per pengguna.
+- Nama kuncinya `plan_features.addons`, bukan `addon_products`.
+- Masa coba dimulai admin dari halaman client, dengan lama yang diisi saat itu.
+- Kunci pemetaan akun dicari dari nama akun, tidak dari kode, supaya COA lama tidak salah pasang.
+- PPh 21 belum ada di katalog aturan; tabelnya diisi di Fase 6.
+
 ## Tes wajib
 
-- Tanpa add-on: `tax.manage` ditolak, termasuk untuk owner. Dengan add-on: terbuka.
+- Tanpa add-on: izin tulis pajak ditolak, termasuk untuk owner. Dengan add-on: terbuka.
 - Add-on habis: login tetap bisa, data pajak tetap terbaca, penulisan ditolak.
 - Langganan Kasir/Gudang tidak membuka fitur pajak.
 - Satu pembelian berlaku di semua perusahaan milik client.

@@ -8,7 +8,7 @@ Status: ⬜ belum · 🔄 dikerjakan · ⏸️ menunggu · ✅ selesai dan sudah
 | Fase | Isi | Status | Backend | Frontend | Disetujui konsultan |
 |---|---|---|---|---|---|
 | - | PPN otomatis/manual, PKP, daftar tarif (paket inti) | ✅ live 2026-12-29 | [PR 74](https://github.com/abuashifan/laravel_backend/pull/74) | [PR 52](https://github.com/abuashifan/react_frontend/pull/52) | - |
-| 0 | Fondasi add-on | ⬜ | - | - | tidak perlu |
+| 0 | Fondasi add-on | 🔄 selesai di branch, menunggu merge | - | - | tidak perlu |
 | 1 | PPN LPG 3 kg | ✅ live 2026-12-29 | [PR 75](https://github.com/abuashifan/laravel_backend/pull/75) | [PR 53](https://github.com/abuashifan/react_frontend/pull/53) | ⬜ |
 | 2 | PPh final UMKM | ⬜ | - | - | ⬜ |
 | 3 | Pemotongan PPh 23 dan 4(2) | ⬜ | - | - | ⬜ |
@@ -26,14 +26,14 @@ Status: ⬜ belum · 🔄 dikerjakan · ⏸️ menunggu · ✅ selesai dan sudah
 
 ## Fase 0: Fondasi add-on
 
-- [ ] Paket `tax` di `plans` dan produk `tax` di area admin (langganan, perpanjang, buka kunci, batal)
-- [ ] `featuresFor()` menggabungkan fitur add-on
-- [ ] Izin `tax.view`, `tax.manage`, `tax.settings`
-- [ ] Katalog aturan pajak pusat bertanggal
-- [ ] Profil pajak perusahaan dan identitas pajak kontak
-- [ ] Pemetaan akun `tax.*` dan akun di template COA
-- [ ] Menu Pajak, layar "Aktifkan add-on", bagian add-on di admin
-- [ ] Tes wajib fase ini
+- [x] Paket `tax` di `plans` dan produk `tax` di area admin (masa coba, langganan, perpanjang, buka kunci)
+- [x] `featuresFor()` menggabungkan fitur add-on
+- [x] Izin `tax.profile.view` dan `tax.profile.edit` (izin lain ditambah di fase yang memakainya)
+- [x] Katalog aturan pajak pusat bertanggal
+- [x] Profil pajak perusahaan dan identitas pajak kontak
+- [x] Pemetaan akun `tax.*` dan akun di template COA
+- [x] Menu Pajak, layar "Aktifkan add-on", bagian add-on di admin
+- [x] Tes wajib fase ini, dicoba di browser
 
 ## Fase 1: PPN LPG 3 kg
 
@@ -93,3 +93,4 @@ Status: ⬜ belum · 🔄 dikerjakan · ⏸️ menunggu · ✅ selesai dan sudah
 | 2026-12-29 | Rencana dibuat. Belum ada kode untuk fase mana pun. Rumus PPN LPG dan contoh hitungan LPG diambil dari naskah resmi. |
 | 2026-12-29 | Pemilik produk menjawab empat pertanyaan pertama. Tagihan jasa ditunda untuk dibahas khusus. |
 | 2026-12-29 | Fase 1 dikerjakan di backend dan frontend, contoh resmi Rp68.001 dan Rp16 lulus sebagai tes. PPN pembelian perusahaan bukan PKP sekarang masuk harga pokok. Belum ada: LPG di Finlite Kasir, dan retur di laporan PPN Keluaran. |
+| 2026-12-29 | Fase 0 dikerjakan. Harga paket masih 0. Lama masa coba diisi admin per client karena belum ada lama baku. Tarif di katalog belum diperiksa konsultan dan layarnya mengatakan begitu. |
