@@ -51,6 +51,9 @@ Status: ⬜ belum · 🔄 dikerjakan · ⏸️ menunggu · ✅ selesai dan sudah
 - [x] Pembelian: PPN yang tidak dikreditkan masuk persediaan (termasuk perusahaan bukan PKP)
 - [x] Laporan PPN dan e-Faktur (kode 05; faktur campuran menjadi dua baris)
 - [x] Contoh hitungan lulus sebagai tes, dicoba di browser
+- [ ] Retur mengurangi laporan PPN Keluaran di bulan barang dikembalikan (selesai di branch, menunggu merge)
+- [ ] Retur pembelian mengurangi laporan PPN Masukan (ditemukan 2026-12-29, belum dikerjakan)
+- [ ] LPG 3 kg di Finlite Kasir (belum diputuskan apakah pangkalan memakai Kasir)
 
 ## Fase 2: PPh final UMKM
 
@@ -100,3 +103,4 @@ Status: ⬜ belum · 🔄 dikerjakan · ⏸️ menunggu · ✅ selesai dan sudah
 | 2026-12-29 | Fase 0 dikerjakan. Harga paket masih 0. Lama masa coba diisi admin per client karena belum ada lama baku. Tarif di katalog belum diperiksa konsultan dan layarnya mengatakan begitu. |
 | 2026-12-29 | Atas permintaan pemilik produk, jenis PPN sekarang melekat di produk. Pilihan jenis di dokumen dan "pajak utama" di Pengaturan dihapus. |
 | 2026-12-29 | Laporan selisih PPN dan PPh serta alasan faktur tanpa PPN dikerjakan di backend dan frontend, dicoba di browser. Laporannya di paket inti, di sebelah PPN Keluaran. Diskon tingkat dokumen dari API belum ikut dihitung saat retur; formulir tidak memakai diskon itu, jadi belum berdampak ke pengguna. |
+| 2026-12-29 | Retur penjualan masuk laporan PPN Keluaran sebagai baris minus pada tanggal retur. Faktur yang diretur seluruhnya tidak lagi hilang dari laporan dan e-Faktur. Total laporan dicocokkan dengan akun PPN Keluaran di buku besar lewat tes. |
