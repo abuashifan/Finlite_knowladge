@@ -18,7 +18,8 @@ Hasil: client bisa membeli add-on Pajak, menunya muncul, dan aturan pajak tersim
 ## Rancangan
 
 1. **Paket**: satu baris `plans` dengan `product = 'tax'`, `code = 'tax'`, `features = ['tax_income']`.
-   Harga 0 sampai ditentukan.
+   Harga 0 sampai ditentukan. Semua tier boleh membeli, tidak ada yang otomatis termasuk. Masa coba memakai
+   `startTrial` yang sudah ada.
 2. **Gerbang**: `featuresFor()` menambahkan fitur dari langganan produk yang terdaftar di
    `config('plan_features.addon_products')` (isinya `['tax']`) bila statusnya aktif atau tenggang. Daftar
    itu perlu supaya fitur paket Kasir/Gudang tidak ikut terbaca. `none` berarti belum beli.

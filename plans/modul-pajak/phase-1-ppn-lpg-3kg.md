@@ -71,4 +71,3 @@ Usulan: **fleksibel**. Skemanya melekat pada **produk**, bukan pada template per
 
 - Pembulatan yang dihasilkan Coretax, sebaiknya dari satu faktur LPG sungguhan milik klien.
 - Perlakuan pajak ongkos angkut agen.
-- Klien yang akan memakai: agen, pangkalan, atau keduanya.

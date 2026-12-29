@@ -16,13 +16,13 @@ Status: ⬜ belum · 🔄 dikerjakan · ⏸️ menunggu · ✅ selesai dan sudah
 | 5 | PPh Badan, 25, 29 | ⬜ | - | - | ⬜ |
 | 6 | PPh 21 | ⬜ | - | - | ⬜ |
 
-## Menunggu jawaban pemilik produk
+## Menunggu pemilik produk
 
-- [ ] Harga dan masa coba add-on (Fase 0)
-- [ ] Tier yang boleh membeli atau sudah termasuk (Fase 0)
+- [ ] Harga dan lama masa coba add-on (Fase 0)
 - [ ] Konsultan pajak pemeriksa (Fase 1-6)
-- [ ] LPG 3 kg masuk paket inti? Klien agen, pangkalan, atau keduanya? (Fase 1)
-- [ ] Buka tagihan jasa di Faktur Pembelian? (Fase 3)
+- [ ] Tagihan jasa di Faktur Pembelian: menunggu pembahasan khusus, **jangan dikerjakan dulu** (Fase 3)
+- [x] Tier: semua boleh membeli, tidak ada yang sudah termasuk
+- [x] Sasaran LPG: agen dulu, pangkalan tetap didukung
 
 ## Fase 0: Fondasi add-on
 
@@ -91,3 +91,4 @@ Status: ⬜ belum · 🔄 dikerjakan · ⏸️ menunggu · ✅ selesai dan sudah
 | Tanggal | Catatan |
 |---|---|
 | 2026-12-29 | Rencana dibuat. Belum ada kode untuk fase mana pun. Rumus PPN LPG dan contoh hitungan LPG diambil dari naskah resmi. |
+| 2026-12-29 | Pemilik produk menjawab empat pertanyaan pertama. Tagihan jasa ditunda untuk dibahas khusus. |

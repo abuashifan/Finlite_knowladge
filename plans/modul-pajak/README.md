@@ -48,18 +48,20 @@ Aturan pajak yang dipakai, sumber, dan tingkat kepastiannya: [00-aturan-pajak.md
 | Tempat skema LPG | Melekat pada produk (fleksibel). Template Agen Gas hanya mengaktifkannya dari awal | **Usulan**, jawaban atas pertanyaan pemilik produk |
 | Mesin langganan | Pakai tabel `plans` dan `subscriptions` yang sudah ada dengan `product = 'tax'` | Keputusan teknis |
 | Cakupan add-on | Per client, berlaku di semua perusahaannya | **Usulan** (sama dengan add-on user) |
+| Siapa yang bisa membeli | Semua paket; tidak ada paket yang sudah termasuk | Keputusan pemilik produk 2026-12-29 |
+| Masa coba | Ada, lamanya belum ditentukan | Keputusan pemilik produk 2026-12-29 |
 | Setelah add-on habis | Data tetap bisa dibaca dan diekspor, hanya tidak bisa menambah | Mengikuti aturan paket yang sudah ada ("hanya izin tulis") |
 
-## Pertanyaan untuk pemilik produk
+## Jawaban pemilik produk (2026-12-29)
 
-1. Harga add-on bulanan dan tahunan, dan apakah ada masa coba?
-2. Apakah Basic boleh membeli, dan apakah Enterprise/Custom sudah termasuk? Usulan: semua tier boleh
-   membeli; Custom termasuk.
-3. Siapa konsultan pajak yang memeriksa hitungan sebelum dipakai klien? Usulan: wajib ada satu orang
-   yang menyetujui setiap fase. Aplikasi menghitung, pengguna tetap bertanggung jawab atas pelaporannya.
-4. LPG: klien Anda agen, pangkalan, atau keduanya? Apakah agen juga mencatat pendapatan ongkos angkut?
-5. Tagihan jasa (belum dibayar) saat ini tidak bisa dicatat di Faktur Pembelian, hanya di Kas Keluar.
-   Apakah perlu dibuka? Lihat Fase 3.
+1. **Sasaran LPG**: agen, untuk klien ke depan (belum ada klien saat ini). Pangkalan boleh memakai, tetapi
+   kemungkinannya kecil. Jadi alur agen didahulukan, dan rumus pangkalan tetap didukung.
+2. **Harga** belum ditentukan. **Masa coba boleh ada**; lamanya belum ditentukan.
+3. **Semua paket boleh membeli, dan tidak ada paket yang sudah termasuk add-on ini**, termasuk
+   Enterprise dan Custom.
+4. **Konsultan pajak** belum ditentukan. Kolom persetujuan di TRACKER tetap kosong sampai ada orangnya.
+5. **Tagihan jasa yang belum dibayar**: ditunda, akan dibahas khusus oleh pemilik produk. Jangan
+   dikerjakan sebelum pembahasan itu. Yang terpengaruh hanya Fase 3.
 
 ## Di luar cakupan
 

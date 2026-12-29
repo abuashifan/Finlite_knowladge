@@ -22,7 +22,8 @@ Setiap pemotongan masuk daftar **bukti potong**. Nomor resmi dari Coretax diisi 
 ikut membatalkan bukti potongnya, kecuali sudah dilaporkan: saat itu ditolak dengan penjelasan.
 
 **Batasan**: jasa yang ditagih tetapi belum dibayar tidak bisa dicatat sebagai tagihan, padahal PPh bisa
-terutang lebih dulu. Membuka baris jasa di Faktur Pembelian adalah keputusan tersendiri (README, nomor 5).
+terutang lebih dulu. Membuka baris jasa di Faktur Pembelian ditunda untuk dibahas khusus
+oleh pemilik produk (README, nomor 5).
 
 ## B. Pelanggan memotong (kita dibayar kurang)
 
