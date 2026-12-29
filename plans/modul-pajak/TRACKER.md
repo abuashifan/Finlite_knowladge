@@ -9,7 +9,7 @@ Status: ⬜ belum · 🔄 dikerjakan · ⏸️ menunggu · ✅ selesai dan sudah
 |---|---|---|---|---|---|
 | - | PPN otomatis/manual, PKP, daftar tarif (paket inti) | ✅ live 2026-12-29 | [PR 74](https://github.com/abuashifan/laravel_backend/pull/74) | [PR 52](https://github.com/abuashifan/react_frontend/pull/52) | - |
 | 0 | Fondasi add-on | ✅ live 2026-12-29 | [PR 77](https://github.com/abuashifan/laravel_backend/pull/77) | [PR 54](https://github.com/abuashifan/react_frontend/pull/54) | tidak perlu |
-| - | Laporan selisih PPN dan PPh, alasan faktur tanpa PPN (paket inti) | 🔄 selesai di branch, menunggu merge | - | - | ⬜ |
+| - | Laporan selisih PPN dan PPh, alasan faktur tanpa PPN (paket inti) | ✅ live 2026-12-29 | [PR 78](https://github.com/abuashifan/laravel_backend/pull/78) | [PR 55](https://github.com/abuashifan/react_frontend/pull/55) | ⬜ |
 | 1 | PPN LPG 3 kg | ✅ live 2026-12-29 | [PR 75](https://github.com/abuashifan/laravel_backend/pull/75) | [PR 53](https://github.com/abuashifan/react_frontend/pull/53) | ⬜ |
 | 2 | PPh final UMKM | ⬜ | - | - | ⬜ |
 | 3 | Pemotongan PPh 23 dan 4(2) | ⬜ | - | - | ⬜ |
