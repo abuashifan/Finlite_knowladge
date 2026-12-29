@@ -9,7 +9,7 @@ Status: ⬜ belum · 🔄 dikerjakan · ⏸️ menunggu · ✅ selesai dan sudah
 |---|---|---|---|---|---|
 | - | PPN otomatis/manual, PKP, daftar tarif (paket inti) | ✅ live 2026-12-29 | [PR 74](https://github.com/abuashifan/laravel_backend/pull/74) | [PR 52](https://github.com/abuashifan/react_frontend/pull/52) | - |
 | 0 | Fondasi add-on | ⬜ | - | - | tidak perlu |
-| 1 | PPN LPG 3 kg | ⬜ | - | - | ⬜ |
+| 1 | PPN LPG 3 kg | 🔄 selesai dikerjakan, belum di `main` | branch | branch | ⬜ |
 | 2 | PPh final UMKM | ⬜ | - | - | ⬜ |
 | 3 | Pemotongan PPh 23 dan 4(2) | ⬜ | - | - | ⬜ |
 | 4 | Kalender dan ekspor Coretax | ⬜ | - | - | ⬜ |
@@ -39,14 +39,14 @@ Status: ⬜ belum · 🔄 dikerjakan · ⏸️ menunggu · ✅ selesai dan sudah
 
 - [x] Kode faktur, pangkalan bukan PKP, dan PMK 53/2025 sudah dicek (2026-12-29)
 - [ ] Pembulatan Coretax dan ongkos angkut dicek
-- [ ] Skema `margin_included` pada pajak
-- [ ] Pajak "PPN LPG 3 kg" di daftar tarif, aktif otomatis untuk template Agen Gas
-- [ ] Pajak bawaan per produk dan pajak berbeda per baris
-- [ ] Harga acuan (HJE) per produk bertanggal
-- [ ] Penjualan: hitung, jurnal, retur, dan cetakan dengan PPN di dalam harga
-- [ ] Pembelian: PPN yang tidak dikreditkan masuk persediaan (termasuk perusahaan bukan PKP)
-- [ ] Laporan PPN dan e-Faktur
-- [ ] Contoh hitungan lulus sebagai tes, dicoba di browser
+- [x] Skema `margin_included` pada pajak
+- [x] Pajak "PPN LPG 3 kg" di daftar tarif, aktif otomatis untuk template Agen Gas
+- [x] Pajak bawaan per produk dan pajak berbeda per baris
+- [x] Harga acuan (HJE) per produk bertanggal
+- [x] Penjualan: hitung, jurnal, retur, dan cetakan dengan PPN di dalam harga
+- [x] Pembelian: PPN yang tidak dikreditkan masuk persediaan (termasuk perusahaan bukan PKP)
+- [x] Laporan PPN dan e-Faktur (kode 05; faktur campuran menjadi dua baris)
+- [x] Contoh hitungan lulus sebagai tes, dicoba di browser
 
 ## Fase 2: PPh final UMKM
 
@@ -92,3 +92,4 @@ Status: ⬜ belum · 🔄 dikerjakan · ⏸️ menunggu · ✅ selesai dan sudah
 |---|---|
 | 2026-12-29 | Rencana dibuat. Belum ada kode untuk fase mana pun. Rumus PPN LPG dan contoh hitungan LPG diambil dari naskah resmi. |
 | 2026-12-29 | Pemilik produk menjawab empat pertanyaan pertama. Tagihan jasa ditunda untuk dibahas khusus. |
+| 2026-12-29 | Fase 1 dikerjakan di backend dan frontend, contoh resmi Rp68.001 dan Rp16 lulus sebagai tes. PPN pembelian perusahaan bukan PKP sekarang masuk harga pokok. Belum ada: LPG di Finlite Kasir, dan retur di laporan PPN Keluaran. |
