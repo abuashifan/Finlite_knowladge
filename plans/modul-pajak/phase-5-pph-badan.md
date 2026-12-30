@@ -19,6 +19,6 @@ Omzet Rp10 miliar, laba kena pajak Rp1 miliar:
 
 ## Prasyarat
 
-- Tutup buku tahunan belum memindahkan laba ke Laba Ditahan (masalah lama yang sudah diketahui). Selesaikan
-  dulu, supaya jurnal pajak akhir tahun tidak menumpuk di atas saldo yang salah.
+- ✅ Tutup buku tahunan memindahkan laba ke Laba Ditahan (dikerjakan 2026-12-30). Jurnal penutupnya bertanggal akhir
+  tahun dan tidak ikut di laporan laba rugi, jadi hitungan PPh Badan tetap bisa membaca laba tahun yang sudah ditutup.
 - Daftar koreksi fiskal bawaan per jenis akun disetujui konsultan pajak.
