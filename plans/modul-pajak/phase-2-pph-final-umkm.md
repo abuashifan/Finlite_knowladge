@@ -5,7 +5,8 @@ Hasil: setiap akhir bulan pengguna melihat omzet, pajak terutang, tombol posting
 ## Alur
 
 1. Profil pajak menentukan **boleh atau tidak**: bentuk usaha, tahun terdaftar, dan omzet. CV dan PT biasa
-   yang masa pakainya habis diarahkan ke tarif umum (Fase 5).
+   yang masa pakainya habis diarahkan ke tarif umum (Fase 5). Pekerjaan bebas (dokter, konsultan, pembuat konten,
+   dan sejenisnya) juga tidak boleh.
 2. Sistem mengambil omzet bulan itu dari akun pendapatan yang ditandai "omzet usaha", termasuk rekap
    Kasir. PPN tidak ikut.
 3. Pengguna bisa menambah omzet di luar Finlite, karena batas Rp4,8 miliar dan bebas Rp500 juta dihitung
@@ -20,7 +21,10 @@ Pertanyaan pemilik produk 2026-12-29. Centang "Kena PPN" hanya untuk PPN dan **t
 - Tarif umum (Fase 5): dari laba, juga dari seluruh pendapatan dikurangi biaya.
 - Dikecualikan: pendapatan yang sudah kena PPh final sendiri (mis. sewa tanah/bangunan). Penandanya di akun
   pendapatan, bukan di faktur.
-- **LPG 3 kg, periksa:** artikel di [situs DJP](https://www.pajak.go.id/en/node/108316) menyebut PPh 22 dari
+- **PPh 22 agen LPG:** 0,3% dari harga beli sebelum PPN, dipungut penjual (Pertamina) saat perintah pengeluaran barang,
+  dan **final untuk penyalur/agen** (PMK 51/2025 Pasal 3, 5, dan 10). Jadi omzet yang
+  sudah tercakup pungutan ini tidak kena 0,5% lagi (PP 20/2026 Pasal 56 ayat 3 huruf c).
+- **Selisih harga di atas HJE, periksa:** artikel di [situs DJP](https://www.pajak.go.id/en/node/108316) menyebut PPh 22 dari
   penjualan LPG oleh Pertamina bersifat final hanya sampai HJE, sedangkan selisih harga agen di atas HJE dikenai
   tarif umum atau 0,5%. Kalau masih berlaku, omzet agen untuk PPh adalah selisihnya, bukan harga jual penuh.
   Artikelnya belum bisa dibuka penuh dan masih merujuk PP 23/2018, jadi wajib ditanyakan ke konsultan.

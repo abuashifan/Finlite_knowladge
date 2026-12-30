@@ -27,6 +27,9 @@ disusun supaya **agent AI baru tidak perlu memindai seluruh folder project**.
 | `05-role-permission-guard.md` | 8 role, 240 permission, guard rute & UI |
 | `06-penyimpanan-tenant.md` | di mana data akuntansi tiap perusahaan benar-benar disimpan, kenapa dulu hilang tiap deploy, schema Postgres per tenant |
 
+**[reference/peraturan/](reference/peraturan/README.md)** berisi database peraturan pajak dan akuntansi (UU, PP,
+Perpres, PMK, peraturan Dirjen Pajak) dari JDIH Kemenkeu, untuk modul pajak dan sistem konsultan.
+
 Plus mirror peta direktori (`backend-directory-tree.md`, `struktur_frontend.md`) —
 **mirror, bukan sumber kebenaran**; sumbernya di `laravel_backend/docs/` &
 `frontend/docs/`. Aturan sinkronisasi ada di `reference/README.md`.
@@ -52,6 +55,7 @@ dan hasil yang diharapkan.
 
 ## Plans
 
+- **[Sistem Konsultan](plans/konsultan-pajak/README.md)**: Finlite sebagai konsultan pajak, keuangan, dan akuntansi. Baru database peraturannya; menunggu keputusan soal izin konsultan dan tahap pertama.
 - **[Laravel Modularization](plans/laravel-modularization/README.md)** — Rencana detail refactoring backend Laravel ke arsitektur modular (`app/Shared/` + `app/Modules/`), 9 fase (0–8), mapping file eksplisit per fase, dirancang untuk dieksekusi lintas sesi. ✅ SELESAI 2026-07-08. **Mulai dari `plans/laravel-modularization/README.md` (index + progress ledger).**
   - `plans/laravel-modularization-plan.md` — versi ringkas lama (deprecated, digantikan folder di atas).
 - **[List Query Pushdown](plans/list-query-pushdown/README.md)** — Memindahkan search/filter/sort/paginate dari memori PHP ke query builder untuk **32 endpoint daftar**. ✅ SELESAI 2026-08-07, 8 fase (0–7). Sebelumnya tiap request daftar menghidrasi seluruh tabel lalu memotong satu halaman di PHP; pada 3000 jurnal itu 723 ms dan 20 MB **untuk setiap permintaan**, termasuk yang cuma minta satu halaman. Sesudahnya satu halaman 25 baris berbiaya 17 ms dan 0 MB tambahan — ~42× lebih cepat, dan memorinya tidak lagi tumbuh mengikuti besar tabel. Ikut memperbaiki empat bug filter yang ditemukan di jalan (`customer_id`/`vendor_id` diabaikan, pencarian relasi tidak pernah jalan, filter status void, status comma-separated). **Lanjutannya:** [List Filters Frontend](plans/list-filters-frontend/README.md). **Mulai dari `plans/list-query-pushdown/README.md`.**

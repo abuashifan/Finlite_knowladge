@@ -51,7 +51,7 @@ Status: ⬜ belum · 🔄 dikerjakan · ⏸️ menunggu · ✅ selesai dan sudah
 - [x] Pembelian: PPN yang tidak dikreditkan masuk persediaan (termasuk perusahaan bukan PKP)
 - [x] Laporan PPN dan e-Faktur (kode 05; faktur campuran menjadi dua baris)
 - [x] Contoh hitungan lulus sebagai tes, dicoba di browser
-- [ ] Retur mengurangi laporan PPN Keluaran di bulan barang dikembalikan (selesai di branch, menunggu merge)
+- [x] Retur mengurangi laporan PPN Keluaran di bulan barang dikembalikan (live 2026-12-30, backend PR 79, frontend PR 56)
 - [ ] Retur pembelian mengurangi laporan PPN Masukan (ditemukan 2026-12-29, belum dikerjakan)
 - [ ] LPG 3 kg di Finlite Kasir (belum diputuskan apakah pangkalan memakai Kasir)
 
