@@ -1,6 +1,6 @@
 # Fase 4: Kalender pajak dan ekspor Coretax
 
-**Status: butir 1, 2, dan 4 selesai di branch 2026-12-30, menunggu merge. Butir 3 dan 5 menunggu template XML.**
+**Status: butir 1, 2, dan 4 ✅ live 2026-12-30 (backend PR 83, frontend PR 60). Butir 3 dan 5 menunggu template XML.**
 Pemilik produk akan membuka situs DJP dan memberikan templatenya sendiri. Yang dibangun ada di bagian terakhir.
 
 1. **Kalender**: kewajiban per masa pajak dengan status belum dihitung, siap setor, sudah setor, sudah lapor,
