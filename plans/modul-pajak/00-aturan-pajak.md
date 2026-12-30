@@ -87,7 +87,7 @@ Artikel: [OnlinePajak](https://www.online-pajak.com/tentang-pph-final/pph-final-
 | Aturan | Isi | Kepastian |
 |---|---|---|
 | PPh 23 jasa dan sewa selain tanah/bangunan | 2% dari jumlah bruto | Artikel, materi DJP |
-| PPh 22 pembelian LPG oleh agen | 0,3% dari harga sebelum PPN, dipungut penjual, final bagi agen (PMK 81/2024 Pasal 218 dan 225 ayat 2) | Teks |
+| PPh 22 pembelian LPG oleh agen | 0,3% dari harga sebelum PPN, dipungut penjual, final bagi agen (PMK 51/2025 Pasal 3 dan 10, menggantikan PMK 81/2024 Pasal 217-225 yang dihapus) | Teks |
 | Jasa pengangkutan/ekspedisi | Termasuk jasa yang dipotong PPh 23, kecuali yang diatur Pasal 15 UU PPh (PMK 141/2015 Pasal 1 ayat 6 huruf ba) | Teks |
 | PPh 23 lain (dividen, bunga, royalti) | 15% | Materi DJP |
 | Penerima tanpa NPWP (PPh 23) | Tarif dua kali lipat | Artikel, materi DJP |

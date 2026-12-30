@@ -26,7 +26,8 @@ Meterai, dan HPP yang sudah digabung dengan semua perubahannya sampai UU 6/2023,
 | `tidak berlaku` | Sudah dicabut. Hanya ada di katalog, untuk transaksi lama |
 
 Peraturan yang diubah **tidak otomatis digabung**: naskah PMK 81/2024 di sini adalah versi awal, dan perubahannya ada di
-naskah pengubahnya. Selalu baca bagian Riwayat.
+naskah pengubahnya. Selalu baca bagian Riwayat dan cek pengubahnya sebelum mengutip pasal. Contoh nyata: Pasal 217-225
+PMK 81/2024 (PPh 22) masih terbaca di naskahnya, padahal sudah dihapus PMK 54/2025 dan diganti PMK 51/2025.
 
 ## Batasnya
 

@@ -22,7 +22,7 @@ Pertanyaan pemilik produk 2026-12-29. Centang "Kena PPN" hanya untuk PPN dan **t
 - Dikecualikan: pendapatan yang sudah kena PPh final sendiri (mis. sewa tanah/bangunan). Penandanya di akun
   pendapatan, bukan di faktur.
 - **PPh 22 agen LPG:** 0,3% dari harga beli sebelum PPN, dipungut penjual (Pertamina) saat perintah pengeluaran barang,
-  dan **final untuk penyalur/agen** (PMK 81/2024 Pasal 218 ayat 1 huruf c, 220 ayat 6, 225 ayat 2). Jadi omzet yang
+  dan **final untuk penyalur/agen** (PMK 51/2025 Pasal 3, 5, dan 10). Jadi omzet yang
   sudah tercakup pungutan ini tidak kena 0,5% lagi (PP 20/2026 Pasal 56 ayat 3 huruf c).
 - **Selisih harga di atas HJE, periksa:** artikel di [situs DJP](https://www.pajak.go.id/en/node/108316) menyebut PPh 22 dari
   penjualan LPG oleh Pertamina bersifat final hanya sampai HJE, sedangkan selisih harga agen di atas HJE dikenai

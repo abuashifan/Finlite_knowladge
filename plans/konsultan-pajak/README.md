@@ -32,9 +32,10 @@ Jasa akuntan publik juga berizin tersendiri (UU 5/2011).
 
 1. Jawaban selalu menyebut nomor peraturan, pasal, dan tautan sumbernya.
 2. Tidak ada pasal yang cocok berarti "tidak tahu", bukan menebak.
-3. Peraturan berstatus `periksa` atau `berlaku sebagian` tidak dipakai tanpa peringatan.
-4. Pertanyaan yang berisiko (sengketa, pemeriksaan, perencanaan pajak) diteruskan ke konsultan manusia berizin.
-5. Tanggal transaksi menentukan aturan yang dipakai, bukan tanggal pertanyaan.
+3. Sebelum mengutip pasal, sistem memeriksa peraturan pengubahnya. Pasal yang sudah dihapus tidak boleh muncul sebagai jawaban.
+4. Peraturan berstatus `periksa` atau `berlaku sebagian` tidak dipakai tanpa peringatan.
+5. Pertanyaan yang berisiko (sengketa, pemeriksaan, perencanaan pajak) diteruskan ke konsultan manusia berizin.
+6. Tanggal transaksi menentukan aturan yang dipakai, bukan tanggal pertanyaan.
 
 ## Keputusan yang ditunggu dari pemilik produk
 
