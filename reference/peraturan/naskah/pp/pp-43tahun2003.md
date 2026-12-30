@@ -3,7 +3,7 @@ nomor: "PP 43 TAHUN 2003"
 judul: "Perubahan atas Peraturan Pemerintah Nomor 145 Tahun 2000 tentang Kelompok Barang Kena Pajak yang Tergolong Mewah yang Dikenakan Pajak Penjualan atas Barang Mewah"
 jenis: "Peraturan Pemerintah"
 topik: ppn
-status: berlaku
+status: tidak berlaku
 ditetapkan: 2003-07-13
 berlaku_sejak: 2003-07-13
 sumber: https://jdih.kemenkeu.go.id/dok/pp-43tahun2003
@@ -22,6 +22,7 @@ hasil_pindai: tidak
 - Diubah dengan PP 55 TAHUN 2004: Perubahan Kelima atas Peraturan Pemerintah Nomor 145 Tahun 2000 tentang Kelompok Barang Kena Pajak yang Tergolong Mewah yang Dikenakan Pajak Penjulana atas Bara
 
 ## Naskah
+> **Sudah tidak berlaku.** Karena: PP 61 TAHUN 2020. JDIH masih menulis "berlaku".
 
 
 PERATURAN PEMERINTAH REPUBLIK INDONESIA

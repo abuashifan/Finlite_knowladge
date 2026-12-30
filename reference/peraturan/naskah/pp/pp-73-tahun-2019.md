@@ -21,6 +21,7 @@ hasil_pindai: ya
 - Diubah dengan PP 74 TAHUN 2021: Perubahan atas Peraturan Pemerintah Nomor 73 Tahun 2019 tentang Barang Kena Pajak yang Tergolong Mewah Berupa Kendaraan Bermotor yang Dikenai Pajak Penjualan at
 
 ## Naskah
+> **Yang sudah berubah.** diubah oleh PP 74 TAHUN 2021: Pasal 26-27, 36-37, 41, 44; disisipkan oleh PP 74 TAHUN 2021: Pasal 36A, 36B, 43A.
 
 SATINAN
 REPUBLIK INDONESIA
@@ -666,6 +667,7 @@ Kapasitas Isi Silinder sampai dengan
 3 000 (tiga ribu) cc
 
 ### Pasal 26
+> **Pasal ini diubah** oleh [PP 74 TAHUN 2021](../pp/pp-74-tahun-2021.md), ditetapkan 2021-07-02. Bunyi terbarunya ada di sana.
 
 Kelompok Barang Kena Pajak yang tergolong mewah berupa
 kendaraan bermotor yang dikenai Pajak Penjualan atas Barang
@@ -683,6 +685,7 @@ enam) kilometer per liter atau tingkat emisi COz kurang dari
 1O0 (seratus) gram per kilometer.
 
 ### Pasal 27
+> **Pasal ini diubah** oleh [PP 74 TAHUN 2021](../pp/pp-74-tahun-2021.md), ditetapkan 2021-07-02. Bunyi terbarunya ada di sana.
 
 REPUBLIK INDONESIA
 
@@ -906,6 +909,7 @@ Teknologi Plug-In Hybnd Blectic Velticles,
 Battery Electric Vehicles, atau Fuel Cell Electric Vehicles
 
 ### Pasal 36
+> **Pasal ini diubah** oleh [PP 74 TAHUN 2021](../pp/pp-74-tahun-2021.md), ditetapkan 2021-07-02. Bunyi terbarunya ada di sana.
 
 Kelompok Barang Kena Pajak yang tergolong mewah berupa
 kendaraan bermotor yang dikenai Pajak Penjualan atas Barang
@@ -918,6 +922,7 @@ lebih dari 28 (dua puluh delapan) kilometer per liter atau tingkat
 emisi COz sampai dengan 100 (seratus) gram per kilometer.
 
 ### Pasal 37
+> **Pasal ini diubah** oleh [PP 74 TAHUN 2021](../pp/pp-74-tahun-2021.md), ditetapkan 2021-07-02. Bunyi terbarunya ada di sana.
 
 Ketentuan sebagaimana dimaksud dalam Pasal 25, Pasal, 26,
 Pasal 27, Pasal 28, Pasal 29, Pasal 30, Pasal 31, Pasal 32,
@@ -977,6 +982,7 @@ YANG DIBEBASKAN DARI PENGENAAN
 PAJAK PENJUALAN ATAS BARANG MEWAH
 
 ### Pasal 41
+> **Pasal ini diubah** oleh [PP 74 TAHUN 2021](../pp/pp-74-tahun-2021.md), ditetapkan 2021-07-02. Bunyi terbarunya ada di sana.
 
 KeLoinpok kendaraan bermotor yang dibebaskan dari pengenaan
 Pajak Penjualan atas - Barang Mewah sebagaimana dimaksud
@@ -1049,6 +1055,7 @@ diatur dengan Peraturan Menteri Keuangan
 KETENTUAN PENUTUP
 
 ### Pasal 44
+> **Pasal ini diubah** oleh [PP 74 TAHUN 2021](../pp/pp-74-tahun-2021.md), ditetapkan 2021-07-02. Bunyi terbarunya ada di sana.
 Ketentuan sebagaimana dimaksud dalam. Pasal 25, Pasal 26,
 Pasal 27, Pasal 28, Pasal 29, Pasal 30, Pasal 31, Pasal 32,
 Pasal 33, Pasal 34, Pasal 35, Pasal 36, dan Pasal 37 berlaku

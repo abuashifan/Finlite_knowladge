@@ -5,7 +5,9 @@ Dibuat 2026-12-30 atas permintaan pemilik produk: Finlite selain aplikasi keuang
 
 ## Yang sudah ada
 
-Database peraturan di [`reference/peraturan/`](../../reference/peraturan/README.md).
+Database peraturan di [`reference/peraturan/`](../../reference/peraturan/README.md), termasuk status tiap pasal di `pasal.csv`.
+Itu bahan untuk prinsip nomor 3 di bawah. Tanggal mulai berlaku per pasal (prinsip nomor 6) belum ada; yang ada baru
+tanggal ditetapkan.
 
 ## Izin: harus beres sebelum jasa dijual
 

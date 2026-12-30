@@ -173,6 +173,7 @@ pada tanggal 18 Oktober 2024.
 - Lampiran hal 343-642.
 
 ## Naskah
+> **Yang sudah berubah.** diubah oleh PMK 11 TAHUN 2025: Pasal 313, 324, 343, 354; diubah oleh PMK 53 TAHUN 2025: Pasal 313, 324; dihapus oleh PMK 53 TAHUN 2025: Pasal 343, 354; diubah oleh PMK 54 TAHUN 2025: Pasal 1, 465, 469, Lampiran; dihapus oleh PMK 54 TAHUN 2025: Pasal 217-225, 340-342, 344-353, 355-369, 467, 471; diubah oleh PMK 1 TAHUN 2026: Pasal 1, 392-394, 405; disisipkan oleh PMK 1 TAHUN 2026: Pasal 406A.
 
 MENTERIKEUANGAN
 REPUBLIK INDONESIA
@@ -331,6 +332,7 @@ ADMINISTRASI PERPAJAKAN.
 KETENTUAN UMUM
 
 ### Pasal 1
+> **Pasal ini diubah** oleh [PMK 1 TAHUN 2026](../pmk/pmk-1-tahun-2026.md), ditetapkan 2026-01-22. Bunyi terbarunya ada di sana.
 Dalam Peraturan Menteri ini, yang dimaksud dengan:
 1. Undang-Undang Ketentuan Umum dan Tata Cara
 Perpajakan adalah Undang-Undang Nomor 6 Tahun
@@ -9485,6 +9487,7 @@ dengan Pembayaran atas Penyerahan Barang dan Kegiatan
 di Bidang Impor atau Kegiatan Usaha di Bidang Lain
 
 ### Pasal 217
+> **Pasal ini dihapus** oleh [PMK 54 TAHUN 2025](../pmk/pmk-54-tahun-2025.md), ditetapkan 2025-07-25.
 (1) Pemungut pajak sebagaimana dimaksud dalam Pasal
 22 Undang-Undang Pajak Penghasilan, yaitu:
 a. Bank Devisa dan Direktorat J enderal Bea dan
@@ -9577,6 +9580,7 @@ ketentuan peraturan perundang-undangan di bidang
 pertambangan mineral dan batubara.
 
 ### Pasal 218
+> **Pasal ini dihapus** oleh [PMK 54 TAHUN 2025](../pmk/pmk-54-tahun-2025.md), ditetapkan 2025-07-25.
 (1) Besarnya pungutan Pajak Penghasilan Pasal 22
 ditetapkan sebagai berikut:
 a. untuk pemungutan yang dilakukan oleh
@@ -9720,6 +9724,7 @@ ketentuan sebagaimana dimaksud pada ayat (1) huruf
 f.
 
 ### Pasal 219
+> **Pasal ini dihapus** oleh [PMK 54 TAHUN 2025](../pmk/pmk-54-tahun-2025.md), ditetapkan 2025-07-25.
 (1) Dikecualikan dari pemungutan Pajak Penghasilan Pasal
 22:
 a. impor barang dan/atau penyerahan barang yang
@@ -9997,6 +10002,7 @@ huruf d, huruf e, huruf g, huruf h, dan huruf i
 dilakukan tanpa surat keterangan bebas.
 
 ### Pasal 220
+> **Pasal ini dihapus** oleh [PMK 54 TAHUN 2025](../pmk/pmk-54-tahun-2025.md), ditetapkan 2025-07-25.
 (1) Pajak Penghasilan Pasal 22 atas impor barang, terutang
 dan dilunasi bersamaan dengan saat pembayaran bea
 masuk.
@@ -10039,6 +10045,7 @@ Pasal 217 ayat (1) huruf h terutang dan dipungut pada
 saat pembelian.
 
 ### Pasal 221
+> **Pasal ini dihapus** oleh [PMK 54 TAHUN 2025](../pmk/pmk-54-tahun-2025.md), ditetapkan 2025-07-25.
 (1) Pemungutan Pajak Penghasilan Pasal 22 atas impor
 barang dilaksanakan dengan cara penyetoran oleh:
 a. importir yang bersangkutan; atau
@@ -10071,6 +10078,7 @@ pelayanan ekspor.
 dan Cukai dan/ atau sistem komputer pelayanan.
 
 ### Pasal 222
+> **Pasal ini dihapus** oleh [PMK 54 TAHUN 2025](../pmk/pmk-54-tahun-2025.md), ditetapkan 2025-07-25.
 (1) Surat Setoran Pajak atau sarana administrasi lain yang
 disamakan dengan Surat Setoran Pajak atas
 penyetoran Pajak Penghasilan Pasal 22 oleh importir,
@@ -10103,6 +10111,7 @@ digunggung sebagaimana dimaksud pada ayat (2) tidak
 berlaku sebagai bukti pemungutan pajak.
 
 ### Pasal 223
+> **Pasal ini dihapus** oleh [PMK 54 TAHUN 2025](../pmk/pmk-54-tahun-2025.md), ditetapkan 2025-07-25.
 (1) Pemungut pajak sebagaimana dimaksud dalam Pasal
 217 ayat (1) huruf b sampai dengan huruf h, wajib
 memungut dan membuat bukti pemungutan Pajak
@@ -10123,6 +10132,7 @@ Surat Pemberitahuan Masa Pajak Penghasilan
 Unifikasi.
 
 ### Pasal 224
+> **Pasal ini dihapus** oleh [PMK 54 TAHUN 2025](../pmk/pmk-54-tahun-2025.md), ditetapkan 2025-07-25.
 (1) Penyetoran Pajak Penghasilan Pasal 22 sebagaimana
 dimaksud dalam Pasal 221 dilakukan sesuai dengan
 ketentuan sebagaimana dimaksud dalam Pasal 94 dan
@@ -10136,6 +10146,7 @@ dikenai sanksi se bagaimana diatur dalam Undang-
 Undang Ketentuan Umum dan Tata Cara Perpajakan.
 
 ### Pasal 225
+> **Pasal ini dihapus** oleh [PMK 54 TAHUN 2025](../pmk/pmk-54-tahun-2025.md), ditetapkan 2025-07-25.
 (1) Pemungutan Pajak Penghasilan Pasal 22 sebagaimana
 dimaksud dalam Pasal 217 ayat (1) huruf a, huruf b,
 huruf c, huruf d, huruf e, huruf g, dan huruf h, bersifat
@@ -12734,6 +12745,7 @@ Pemungut Pajak Pertambahan Nilai berdasarkan
 Peraturan Menteri ini.
 
 ### Pasal 313
+> **Pasal ini diubah** oleh [PMK 53 TAHUN 2025](../pmk/pmk-53-tahun-2025.md), ditetapkan 2025-07-25. Bunyi terbarunya ada di sana.
 (1) Pajak Pertambahan Nilai yang terutang sebagaimana
 dimaksud dalam Pasal 312 ayat (1) dipungut dan
 disetor dengan besaran tertentu.
@@ -13105,6 +13117,7 @@ a. identitas; dan
 b. alamat lengkap.
 
 ### Pasal 324
+> **Pasal ini diubah** oleh [PMK 53 TAHUN 2025](../pmk/pmk-53-tahun-2025.md), ditetapkan 2025-07-25. Bunyi terbarunya ada di sana.
 (1) Pajak Pertambahan Nilai sebagaimana dimaksud dalam
 Pasal 323 ayat (1) dihitung, dipungut, dan disetor oleh
 orang pribadi atau Badan yang melakukan kegiatan
@@ -13491,6 +13504,7 @@ Pajak Pertambahan Nilai dan Pajak Penghasilan atas
 Transaksi Perdagangan Aset Kripto
 
 ### Pasal 340
+> **Pasal ini dihapus** oleh [PMK 54 TAHUN 2025](../pmk/pmk-54-tahun-2025.md), ditetapkan 2025-07-25.
 Atas penyerahan:
 a. Barang Kena Pajak tidak berwujud berupa Aset Kripto
 oleh Penjual Aset Kripto;
@@ -13504,6 +13518,7 @@ Aset Kripto (mining pooij oleh Penambang Aset Kripto,
 dikenai Pajak Pertambahan Nilai.
 
 ### Pasal 341
+> **Pasal ini dihapus** oleh [PMK 54 TAHUN 2025](../pmk/pmk-54-tahun-2025.md), ditetapkan 2025-07-25.
 ( 1) Penyerahan Aset Kripto sebagaimana dimaksud dalam
 Pasal 340 huruf a meliputi penyerahan Aset Kripto oleh
 Penjual Aset Kripto di dalam Daerah Pabean dan/atau
@@ -13520,6 +13535,7 @@ c. tukar-menukar Aset Kripto dengan barang selain
 Aset Kripto dan/ atau jasa.
 
 ### Pasal 342
+> **Pasal ini dihapus** oleh [PMK 54 TAHUN 2025](../pmk/pmk-54-tahun-2025.md), ditetapkan 2025-07-25.
 (1) Pajak Pertambahan Nilai yang terutang atas
 penyerahan Aset Kripto sebagaimana dimaksud dalam
 Pasal 340 huruf a dipungut, disetor, dan dilaporkan
@@ -13540,6 +13556,7 @@ penyediaan dan/ atau pengelolaan media
 penyimpanan Aset Kripto.
 
 ### Pasal 343
+> **Pasal ini dihapus** oleh [PMK 53 TAHUN 2025](../pmk/pmk-53-tahun-2025.md), ditetapkan 2025-07-25.
 (1) Pajak Pertambahan Nilai yang terutang sebagaimana
 dimaksud dalam Pasal 340 huruf a dipungut dan
 disetor dengan besaran tertentu.
@@ -13605,6 +13622,7 @@ Elektronik,
 yang diterapkan secara konsisten.
 
 ### Pasal 344
+> **Pasal ini dihapus** oleh [PMK 54 TAHUN 2025](../pmk/pmk-54-tahun-2025.md), ditetapkan 2025-07-25.
 (1) Pemungutan Pajak Pertambahan Nilai yang
 terutang atas penyerahan Aset Kripto oleh
 Penyelenggara Perdagangan Melalui Sistem
@@ -13656,6 +13674,7 @@ Undang Ketentuan Umum dan Tata Cara
 Perpajakan.
 
 ### Pasal 345
+> **Pasal ini dihapus** oleh [PMK 54 TAHUN 2025](../pmk/pmk-54-tahun-2025.md), ditetapkan 2025-07-25.
 ( 1) Penyelenggara Perdagangan Melalui Sistem
 Elektronik sebagaimana dimaksud dalam Pasal
 342 ayat (1) wajib melaporkan Pajak Pertambahan
@@ -13681,6 +13700,7 @@ Undang Ketentuan Umum dan Tata Cara
 Perpajakan.
 
 ### Pasal 346
+> **Pasal ini dihapus** oleh [PMK 54 TAHUN 2025](../pmk/pmk-54-tahun-2025.md), ditetapkan 2025-07-25.
 Dalam hal terjadi kesalahan pemungutan Pajak
 Pertambahan Nilai sebagaimana dimaksud dalam Pasal
 343 ayat (1) yang mengakibatkan Pajak Pertambahan
@@ -13695,6 +13715,7 @@ Melalui Sistem Elektronik sebagaimana dimaksud
 dalam Pasal 342 ayat (1).
 
 ### Pasal 347
+> **Pasal ini dihapus** oleh [PMK 54 TAHUN 2025](../pmk/pmk-54-tahun-2025.md), ditetapkan 2025-07-25.
 (1) Dalam hal Penjual Aset Kripto sebagaimana dimaksud
 dalam Pasal 340 huruf a merupakan Pengusaha Kena
 Pajak sesuai dengan ketentuan peraturan perundang-
@@ -13735,6 +13756,7 @@ sanksi sebagaimana diatur dalam Undang-Undang
 Ketentuan Umum dan Tata Cara Perpajakan.
 
 ### Pasal 348
+> **Pasal ini dihapus** oleh [PMK 54 TAHUN 2025](../pmk/pmk-54-tahun-2025.md), ditetapkan 2025-07-25.
 (1) Dalam hal Penyelenggara Perdagangan Melalui Sistem
 Elektronik sebagaimana dimaksud dalam Pasal 342
 ayat (1) merupakan Penyelenggara Perdagangan Melalui
@@ -13756,6 +13778,7 @@ dimaksud pada ayat (1) dilaksanakan sebagaimana
 dimaksud dalam Pasal 332 sampai dengan Pasal 339.
 
 ### Pasal 349
+> **Pasal ini dihapus** oleh [PMK 54 TAHUN 2025](../pmk/pmk-54-tahun-2025.md), ditetapkan 2025-07-25.
 Jasa penyediaan Sarana Elektronik yang digunakan untuk
 memfasilitasi transaksi Aset Kripto sebagaimana dimaksud
 dalam Pasal 340 huruf b, dapat berupa kegiatan pelayanan:
@@ -13768,6 +13791,7 @@ ke akun pihak lain, dan penyediaan dan/ atau
 pengelolaan media peny1mpanan Aset Kripto.
 
 ### Pasal 350
+> **Pasal ini dihapus** oleh [PMK 54 TAHUN 2025](../pmk/pmk-54-tahun-2025.md), ditetapkan 2025-07-25.
 (1) Pajak Pertambahan Nilai yang terutang atas
 penyerahan jasa penyediaan Sarana Elektronik
 sebagaimana dimaksud dalam Pasal 340 huruf b wajib
@@ -13784,6 +13808,7 @@ diatur dalam Undang-Undang Ketentuan Umum dan
 Tata Cara Perpajakan.
 
 ### Pasal 351
+> **Pasal ini dihapus** oleh [PMK 54 TAHUN 2025](../pmk/pmk-54-tahun-2025.md), ditetapkan 2025-07-25.
 (1) Pajak Pertambahan Nilai yang terutang sebagaimana
 dimaksud dalam Pasal 350 ayat (1) dihitung dengan
 mengalikan tarif Pajak Pertambahan Nilai sebagaimana
@@ -13817,6 +13842,7 @@ Elektronik,
 yang diterapkan secara konsisten.
 
 ### Pasal 352
+> **Pasal ini dihapus** oleh [PMK 54 TAHUN 2025](../pmk/pmk-54-tahun-2025.md), ditetapkan 2025-07-25.
 (1) Penyelenggara Perdagangan Melalui Sistem Elektronik
 sebagai Pengusaha Kena Pajak sebagaimana dimaksud
 dalam Pasal 350 ayat (2) wajib membuat Faktur Pajak
@@ -13847,6 +13873,7 @@ sebagaimana diatur dalam Undang-Undang Ketentuan
 Umum dan Tata Cara Perpajakan.
 
 ### Pasal 353
+> **Pasal ini dihapus** oleh [PMK 54 TAHUN 2025](../pmk/pmk-54-tahun-2025.md), ditetapkan 2025-07-25.
 (1) Pajak Pertambahan Nilai atas penyerahan Jasa
 verifikasi transaksi Aset Kripto dan/ atau jasa
 manajemen kelompok Penambang Aset Kripto (mining
@@ -13858,6 +13885,7 @@ ayat (1) merupakan pengusaha yang dikukuhkan
 sebagai Pengusaha Kena Pajak.
 
 ### Pasal 354
+> **Pasal ini dihapus** oleh [PMK 53 TAHUN 2025](../pmk/pmk-53-tahun-2025.md), ditetapkan 2025-07-25.
 (1) Pajak Pertambahan Nilai yang terutang sebagaimana
 dimaksud dalam Pasal 353 ayat (1) dipungut dan
 disetor dengan besaran tertentu.
@@ -13888,6 +13916,7 @@ Penambang Aset Kripto,
 yang diterapkan secara konsisten.
 
 ### Pasal 355
+> **Pasal ini dihapus** oleh [PMK 54 TAHUN 2025](../pmk/pmk-54-tahun-2025.md), ditetapkan 2025-07-25.
 (1) Penambang Aset Kripto yang dikukuhkan sebagai
 Pengusaha Kena Pajak sebagaimana dimaksud dalam
 Pasal 353 ayat (2) wajib membuat Faktur Pajak atas
@@ -13926,6 +13955,7 @@ Undang-Undang Ketentuan Umum dan Tata Cara
 Perpajakan.
 
 ### Pasal 356
+> **Pasal ini dihapus** oleh [PMK 54 TAHUN 2025](../pmk/pmk-54-tahun-2025.md), ditetapkan 2025-07-25.
 Atas penghasilan yang diterima atau diperoleh:
 a. Penjual Aset Kripto;
 b. Penyelenggara Perdagangan Melalui Sistem Elektronik;
@@ -13934,6 +13964,7 @@ c. Penambang Aset Kripto,
 sehubungan dengan Aset Kripto dikenai Pajak Penghasilan.
 
 ### Pasal 357
+> **Pasal ini dihapus** oleh [PMK 54 TAHUN 2025](../pmk/pmk-54-tahun-2025.md), ditetapkan 2025-07-25.
 (1) Penghasilan yang diterima atau diperoleh Penjual Aset
 Kripto sehubungan dengan transaksi Aset Kripto
 sebagaimana dimaksud dalam Pasal 356 huruf a
@@ -13953,6 +13984,7 @@ disediakan oleh Penyelenggara Perdagangan Melalui
 Sistem Elektronik.
 
 ### Pasal 358
+> **Pasal ini dihapus** oleh [PMK 54 TAHUN 2025](../pmk/pmk-54-tahun-2025.md), ditetapkan 2025-07-25.
 (1) Penghasilan sebagaimana dimaksud dalam Pasal 357
 ayat (1) dikenai Pajak Penghasilan Pasal 22 dengan tarif
 sebesar 0, 1% (nol koma satu persen) dari nilai transaksi
@@ -14056,6 +14088,7 @@ paling lama 20 (dua puluh) hari setelah Masa Pajak
 berakhir.
 
 ### Pasal 359
+> **Pasal ini dihapus** oleh [PMK 54 TAHUN 2025](../pmk/pmk-54-tahun-2025.md), ditetapkan 2025-07-25.
 ( 1) Dikecualikan dari Penyelenggara Perdagangan Melalui
 Sistem Elektronik yang wajib memungut Pajak
 Penghasilan Pasal 22 sebagaimana dimaksud dalam
@@ -14107,6 +14140,7 @@ sebagaimana diatur dalam Undang-Undang Ketentuan
 Umum dan Tata Cara Perpajakan.
 
 ### Pasal 360
+> **Pasal ini dihapus** oleh [PMK 54 TAHUN 2025](../pmk/pmk-54-tahun-2025.md), ditetapkan 2025-07-25.
 Dikecualikan dari pengenaan Pajak Penghasilan Pasal 22
 sebagaimana dimaksud dalam Pasal 358 ayat (1), dalam hal
 Penjual Aset Kripto:
@@ -14124,6 +14158,7 @@ bidang perpajakan, kepada Penyelenggara Perdagangan
 Melalui Sistem Elektronik Dalam Negeri.
 
 ### Pasal 361
+> **Pasal ini dihapus** oleh [PMK 54 TAHUN 2025](../pmk/pmk-54-tahun-2025.md), ditetapkan 2025-07-25.
 Penghasilan dari transaksi Aset Kripto yang diterima atau
 diperoleh Penyelenggara Perdagangan Melalui Sistem
 Elektronik yang bertindak atas nama sendiri yang dilakukan
@@ -14133,6 +14168,7 @@ dikenai Pajak Penghasilan sesuai dengan ketentuan
 sebagaimana dimaksud dalam Pasal 358.
 
 ### Pasal 362
+> **Pasal ini dihapus** oleh [PMK 54 TAHUN 2025](../pmk/pmk-54-tahun-2025.md), ditetapkan 2025-07-25.
 Penyelenggara Perdagangan Melalui Sistem Elektronik yang
 tidak memenuhi ketentuan sebagaimana dimaksud dalam
 Pasal 358 ayat (10), ayat (12), dan ayat (14) dikenai sanksi
@@ -14140,6 +14176,7 @@ sebagaimana diatur dalam Undang-Undang Ketentuan
 Umum dan Tata Cara Perpajakan.
 
 ### Pasal 363
+> **Pasal ini dihapus** oleh [PMK 54 TAHUN 2025](../pmk/pmk-54-tahun-2025.md), ditetapkan 2025-07-25.
 (1) Dalam hal Penyelenggara Perdagangan Melalui Sistem
 Elektronik Luar Negeri ditunjuk sebagai Pihak Lain
 sebagaimana dimaksud dalam Pasal 348,
@@ -14165,6 +14202,7 @@ sanksi sebagaimana diatur dalam Undang-Undang
 Ketentuan Umum dan Tata Cara Perpajakan.
 
 ### Pasal 364
+> **Pasal ini dihapus** oleh [PMK 54 TAHUN 2025](../pmk/pmk-54-tahun-2025.md), ditetapkan 2025-07-25.
 ( 1)Penghasilan yang diterima atau diperoleh
 Penyelenggara Perdagangan Melalui Sistem Elektronik
 sebagaimana dimaksud dalam Pasal 356 huruf b dari
@@ -14195,6 +14233,7 @@ berdasarkan tarif umum sesuai dengan ketentuan
 Undang-Undang Pajak Penghasilan.
 
 ### Pasal 365
+> **Pasal ini dihapus** oleh [PMK 54 TAHUN 2025](../pmk/pmk-54-tahun-2025.md), ditetapkan 2025-07-25.
 (1) Penghasilan yang diterima atau diperoleh Penambang
 Aset Kripto sehubungan dengan Aset Kripto
 sebagaimana dimaksud dalam Pasal 356 huruf c
@@ -14215,6 +14254,7 @@ sebagaimana dimaksud dalam huruf a dan huruf
 b.
 
 ### Pasal 366
+> **Pasal ini dihapus** oleh [PMK 54 TAHUN 2025](../pmk/pmk-54-tahun-2025.md), ditetapkan 2025-07-25.
 ( 1)Penghasilan sehubungan dengan Aset Kripto
 sebagaimana dimaksud dalam Pasal 365 ayat (2)
 dikenai Pajak Penghasilan Pasal 22 dengan tarif sebesar
@@ -14246,6 +14286,7 @@ sanksi sebagaimana diatur dalam Undang-Undang
 Ketentuan Umum dan Tata Cara Perpajakan.
 
 ### Pasal 367
+> **Pasal ini dihapus** oleh [PMK 54 TAHUN 2025](../pmk/pmk-54-tahun-2025.md), ditetapkan 2025-07-25.
 Penghasilan yang diterima atau diperoleh Penambang Aset
 Kripto dari transaksi Aset Kripto yang dilakukan melalui
 Sarana Elektronik yang disediakan oleh Penyelenggara
@@ -14254,6 +14295,7 @@ Penghasilan sesuai dengan ketentuan sebagaimana
 dimaksud dalam Pasal 358.
 
 ### Pasal 368
+> **Pasal ini dihapus** oleh [PMK 54 TAHUN 2025](../pmk/pmk-54-tahun-2025.md), ditetapkan 2025-07-25.
 Dokumen yang Dipersamakan dengan Bukti
 Pemotongan/Pemungutan Unifikasi sebagaimana dimaksud
 dalam Pasal 344 ayat (2) dan Pasal 358 ayat (11) paling
@@ -14280,6 +14322,7 @@ yang dipungut; dan
 h. status Bukti Pemotongan/Pemungutan Unifikasi.
 
 ### Pasal 369
+> **Pasal ini dihapus** oleh [PMK 54 TAHUN 2025](../pmk/pmk-54-tahun-2025.md), ditetapkan 2025-07-25.
 Penyelenggara Perdagangan Melalui Sistem Elektronik
 melaporkan Pajak Pertambahan Nilai yang terutang atas
 penyerahan Aset Kripto sebagaimana dimaksud dalam Pasal
@@ -14979,6 +15022,7 @@ Harta dalam Rangka Penggabungan, Peleburan,
 Pemekaran, atau Pengambilalihan Usaha
 
 ### Pasal 392
+> **Pasal ini diubah** oleh [PMK 1 TAHUN 2026](../pmk/pmk-1-tahun-2026.md), ditetapkan 2026-01-22. Bunyi terbarunya ada di sana.
 (1) Wajib Pajak menggunakan nilai pasar atas pengalihan
 harta dalam rangka penggabungan, peleburan,
 pemekaran, atau pengambilalihan usaha.
@@ -15146,6 +15190,7 @@ bidang pembinaan Badan Usaha Milik
 Negara.
 
 ### Pasal 393
+> **Pasal ini diubah** oleh [PMK 1 TAHUN 2026](../pmk/pmk-1-tahun-2026.md), ditetapkan 2026-01-22. Bunyi terbarunya ada di sana.
 (1) Wajib Pajak yang melakukan pengalihan atau menerima
 pengalihan harta dalam rangka penggabungan,
 peleburan, pemekaran, atau pengambilalihan usaha
@@ -15212,6 +15257,7 @@ penggabungan, peleburan, pemekaran, atau
 pengam bilalihan usaha.
 
 ### Pasal 394
+> **Pasal ini diubah** oleh [PMK 1 TAHUN 2026](../pmk/pmk-1-tahun-2026.md), ditetapkan 2026-01-22. Bunyi terbarunya ada di sana.
 (1) Permohonan sebagaimana dimaksud dalam Pasal 393
 ayat (1) huruf a diajukan oleh:
 a. Wajib Pajak yang menerima harta, untuk
@@ -15651,6 +15697,7 @@ Penghasilan tahun berjalan dari Wajib Pajak yang
 menerima pengalihan.
 
 ### Pasal 405
+> **Pasal ini diubah** oleh [PMK 1 TAHUN 2026](../pmk/pmk-1-tahun-2026.md), ditetapkan 2026-01-22. Bunyi terbarunya ada di sana.
 ( 1) Dalam hal setelah mendapatkan persetujuan Direktur
 Jenderal Pajak untuk menggunakan nilai buku
 sebagaimana dimaksud dalam Pasal 393 ayat (1),
@@ -17992,6 +18039,7 @@ Wajib Pajak yang terdaftar sesuai tempat tinggal atau tempat
 kedudukan Wajib Pajak.
 
 ### Pasal 465
+> **Pasal ini diubah** oleh [PMK 54 TAHUN 2025](../pmk/pmk-54-tahun-2025.md), ditetapkan 2025-07-25. Bunyi terbarunya ada di sana.
 Ketentuan lebih lanjut mengenai:
 a. jenis pelaksanaan hak dan pemenuhan kewajiban
 perpajakan secara elektronik dan/ atau selain secara
@@ -18115,6 +18163,7 @@ ditetapkan oleh Direktur J enderal Pajak dan Direktur
 J enderal Perbendaharaan sesuai dengan kewenangannya.
 
 ### Pasal 467
+> **Pasal ini dihapus** oleh [PMK 54 TAHUN 2025](../pmk/pmk-54-tahun-2025.md), ditetapkan 2025-07-25.
 Ketentuan lebih lanjut mengenai tata cara pengecualian
 pemungutan Pajak Penghasilan Pasal 22 sebagaimana
 dimaksud dalam Pasal 219 ayat (1) huruf b dan huruf c dan
@@ -18367,6 +18416,7 @@ yang merupakan bagian tidak terpisahkan dari Peraturan
 Menteri ini.
 
 ### Pasal 469
+> **Pasal ini diubah** oleh [PMK 54 TAHUN 2025](../pmk/pmk-54-tahun-2025.md), ditetapkan 2025-07-25. Bunyi terbarunya ada di sana.
 Contoh penghitungan, pemungutan, dan/ atau pelaporan:
 a. Pajak Penghasilan atas penghasilan dari pengalihan
 hak atas tanah dan/ atau bangunan serta perjanjian
@@ -18500,6 +18550,7 @@ yang merupakan bagian tidak terpisahkan dari Peraturan
 Menteri ini.
 
 ### Pasal 471
+> **Pasal ini dihapus** oleh [PMK 54 TAHUN 2025](../pmk/pmk-54-tahun-2025.md), ditetapkan 2025-07-25.
 Ketentuan lebih lanjut barang tertentu sebagaimana
 dimaksud dalam Pasal 218 ayat ( 1) huruf a angka 1 butir a),
 barang tertentu lainnya sebagaimana dimaksud dalam Pasal

@@ -3,7 +3,7 @@ nomor: "PP 55 TAHUN 2004"
 judul: "Perubahan Kelima atas Peraturan Pemerintah Nomor 145 Tahun 2000 tentang Kelompok Barang Kena Pajak yang Tergolong Mewah yang Dikenakan Pajak Penjulana atas Barang Mewah. Jakarat, 2004"
 jenis: "Peraturan Pemerintah"
 topik: ppn
-status: berlaku
+status: tidak berlaku
 ditetapkan: 2004-12-31
 berlaku_sejak: 2004-12-31
 sumber: https://jdih.kemenkeu.go.id/dok/pp-55-tahun-2004
@@ -20,6 +20,7 @@ hasil_pindai: tidak
 - Mengubah PP 43 TAHUN 2003: Perubahan atas Peraturan Pemerintah Nomor 145 Tahun 2000 tentang Kelompok Barang Kena Pajak yang Tergolong Mewah yang Dikenakan Pajak Penjualan atas Barang Mewa
 
 ## Naskah
+> **Sudah tidak berlaku.** Karena: PP 61 TAHUN 2020. JDIH masih menulis "berlaku".
 
 
 PERATURAN PEMERINTAH REPUBLIK INDONESIA

@@ -3,7 +3,7 @@ nomor: "PP 74 TAHUN 2011"
 judul: "Tata Cara Pelaksanaan Hak dan Pemenuhan Kewajiban Perpajakan"
 jenis: "Peraturan Pemerintah"
 topik: kup
-status: berlaku
+status: tidak berlaku
 ditetapkan: 2011-12-29
 berlaku_sejak: 2011-12-29
 sumber: https://jdih.kemenkeu.go.id/dok/pp-74-tahun-2011
@@ -20,6 +20,8 @@ hasil_pindai: tidak
 - Diubah dengan PP 9 TAHUN 2021: Perlakuan Perpajakan Untuk Mendukung Kemudahan Berusaha
 
 ## Naskah
+> **Yang sudah berubah.** diubah oleh PP 9 TAHUN 2021: Pasal 1, 7-8, 12, 14-16, 20, 24, 60, 62; disisipkan oleh PP 9 TAHUN 2021: Pasal 10A, 45A, 63A, 63B; dihapus oleh PP 9 TAHUN 2021: Pasal 29, 43-45.
+> **Sudah tidak berlaku.** Karena: PP 50 TAHUN 2022. JDIH masih menulis "berlaku".
 
 
 PERATURAN PEMERINTAH REPUBLIK INDONESIA
@@ -40,6 +42,7 @@ Menetapkan : PERATURAN PEMERINTAH TENTANG TATA CARA PELAKSANAAN HAK DAN PEMENUHA
 ## BAB I
 KETENTUAN UMUM
 ### Pasal 1
+> **Pasal ini diubah** oleh [PP 9 TAHUN 2021](../pp/pp-9-tahun-2021.md), ditetapkan 2021-02-02. Bunyi terbarunya ada di sana.
 Dalam Peraturan Pemerintah ini yang dimaksud dengan:
 1. Undang-Undang adalah Undang-Undang Nomor 6 Tahun 1983 tentang Ketentuan Umum dan Tata Cara Perpajakan sebagaimana telah beberapa kali diubah terakhir dengan Undang-Undang Nomor 16 Tahun 2009 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 5 Tahun 2008 tentang Perubahan Keempat Atas UndangUndang Nomor 6 Tahun 1983 tentang Ketentuan Umum dan Tata Cara Perpajakan Menjadi Undang-Undang.
 2. Wajib Pajak adalah orang pribadi atau badan, meliputi pembayar pajak, pemotong pajak, dan pemungut pajak, yang mempunyai hak dan kewajiban perpajakan sesuai dengan ketentuan peraturan perundang-undangan di bidang perpajakan.
@@ -104,6 +107,7 @@ c. Pemeriksaan Bukti Permulaan.
 Bagian Ketiga
 Pengungkapan Ketidakbenaran
 ### Pasal 7
+> **Pasal ini diubah** oleh [PP 9 TAHUN 2021](../pp/pp-9-tahun-2021.md), ditetapkan 2021-02-02. Bunyi terbarunya ada di sana.
 (1) Wajib Pajak dengan kemauan sendiri dapat mengungkapkan dengan pernyataan tertulis mengenai ketidakbenaran perbuatannya, yaitu:
 a. tidak menyampaikan Surat Pemberitahuan; atau
 b. menyampaikan Surat Pemberitahuan yang isinya tidak benar atau tidak lengkap, atau melampirkan keterangan yang isinya tidak benar,
@@ -116,6 +120,7 @@ c. Surat Setoran Pajak sebagai bukti pembayaran sanksi administrasi berupa denda
 (4) Apabila setelah Wajib Pajak melakukan pengungkapan ketidakbenaran perbuatan sebagaimana dimaksud pada ayat (3) masih ditemukan data yang menyatakan lain dari pengungkapan ketidakbenaran perbuatan tersebut, terhadap Wajib Pajak tetap dapat dilakukan Pemeriksaan Bukti Permulaan.
 (5) Ketentuan lebih lanjut mengenai tata cara pengungkapan ketidakbenaran perbuatan oleh Wajib Pajak diatur dengan atau berdasarkan Peraturan Menteri Keuangan.
 ### Pasal 8
+> **Pasal ini diubah** oleh [PP 9 TAHUN 2021](../pp/pp-9-tahun-2021.md), ditetapkan 2021-02-02. Bunyi terbarunya ada di sana.
 (1) Wajib Pajak dapat mengungkapkan dalam laporan tersendiri secara tertulis mengenai ketidakbenaran pengisian Surat Pemberitahuan yang telah disampaikan sesuai dengan keadaan yang sebenarnya sebagaimana dimaksud dalam Pasal 8 ayat (4) Undang-Undang, sepanjang pemeriksa pajak belum menyampaikan surat pemberitahuan hasil Pemeriksaan.
 (2) Laporan tersendiri secara tertulis sebagaimana dimaksud pada ayat (1) harus ditandatangani oleh Wajib Pajak dan dilampiri dengan:
 a. penghitungan pajak yang kurang dibayar sesuai dengan keadaan yang sebenarnya dalam format Surat Pemberitahuan;
@@ -153,6 +158,7 @@ c. memberikan keterangan lain yang diperlukan.
 a. dokumen yang terkait dengan penghitungan peredaran usaha atau penghasilan bruto dalam rangka penghitungan penghasilan neto secara jabatan; dan
 b. dokumen kredit pajak sebagai pengurang Pajak Penghasilan.
 ### Pasal 12
+> **Pasal ini diubah** oleh [PP 9 TAHUN 2021](../pp/pp-9-tahun-2021.md), ditetapkan 2021-02-02. Bunyi terbarunya ada di sana.
 (1) Apabila pada saat Pemeriksaan ditemukan adanya indikasi tindak pidana di bidang perpajakan, Pemeriksaan ditindaklanjuti dengan Pemeriksaan Bukti Permulaan.
 (2) Dalam hal Pemeriksaan ditindaklanjuti dengan Pemeriksaan Bukti Permulaan sebagaimana dimaksud pada ayat (1), Pemeriksaan ditangguhkan sampai dengan:
 a. Pemeriksaan Bukti Permulaan diselesaikan karena Wajib Pajak mengungkapkan ketidakbenaran perbuatan sebagaimana dimaksud dalam Pasal 8 ayat (3) UndangUndang;
@@ -184,6 +190,7 @@ b. Surat Ketetapan Pajak Lebih Bayar sesuai dengan Surat Pemberitahuan apabila j
 ## BAB IV
 PENETAPAN DAN KETETAPAN
 ### Pasal 14
+> **Pasal ini diubah** oleh [PP 9 TAHUN 2021](../pp/pp-9-tahun-2021.md), ditetapkan 2021-02-02. Bunyi terbarunya ada di sana.
 (1) Dalam jangka waktu 5 (lima) tahun setelah saat terutangnya pajak atau berakhirnya Masa Pajak, Bagian Tahun Pajak, atau Tahun Pajak, Direktur Jenderal Pajak dapat menerbitkan Surat Ketetapan Pajak Kurang Bayar dalam hal terdapat pajak yang tidak atau kurang dibayar berdasarkan:
 a. hasil Verifikasi terhadap keterangan lain sebagaimana dimaksud dalam Pasal 13 ayat (1) Undang-Undang;
 b. hasil Pemeriksaan terhadap:
@@ -197,6 +204,7 @@ c. data perpajakan terkait dengan Wajib Pajak yang tidak menyampaikan Surat Pemb
 d. bukti transaksi atau data perpajakan yang dapat digunakan untuk menghitung kewajiban perpajakan Wajib Pajak.
 (3) Direktur Jenderal Pajak dapat menerbitkan Surat Ketetapan Pajak Kurang Bayar berdasarkan hasil Pemeriksaan atau hasil Verifikasi terhadap Putusan Pengadilan yang telah mempunyai kekuatan hukum tetap terhadap Wajib Pajak yang dipidana karena melakukan tindak pidana di bidang perpajakan atau tindak pidana lainnya yang dapat menimbulkan kerugian pada pendapatan negara.
 ### Pasal 15
+> **Pasal ini diubah** oleh [PP 9 TAHUN 2021](../pp/pp-9-tahun-2021.md), ditetapkan 2021-02-02. Bunyi terbarunya ada di sana.
 (1) Direktur Jenderal Pajak dapat menerbitkan Surat Ketetapan Pajak Kurang Bayar Tambahan berdasarkan:
 a. hasil Pemeriksaan atau Pemeriksaan ulang terhadap data baru yang mengakibatkan penambahan jumlah pajak yang terutang, termasuk data yang semula belum terungkap;
 b. hasil Verifikasi, Pemeriksaan atau Pemeriksaan ulang atas data baru berupa Putusan Pengadilan yang telah mempunyai kekuatan hukum tetap terhadap Wajib Pajak yang dipidana karena melakukan tindak pidana di bidang perpajakan atau tindak pidana lainnya yang dapat menimbulkan kerugian pada pendapatan negara;
@@ -207,6 +215,7 @@ d. hasil Verifikasi atas keterangan tertulis dari Wajib Pajak atas kehendak send
 (4) Surat Ketetapan Pajak Kurang Bayar Tambahan berdasarkan hasil Verifikasi, Pemeriksaan atau Pemeriksaan ulang terhadap Putusan Pengadilan sebagaimana dimaksud pada ayat (1) huruf b tetap dapat diterbitkan setelah jangka waktu 5 (lima) tahun terlampaui sejak saat terutangnya pajak atau berakhirnya Masa Pajak, Bagian Tahun Pajak, atau Tahun Pajak.
 (5) Jumlah pajak yang kurang dibayar dalam Surat Ketetapan Pajak Kurang Bayar Tambahan hasil Verifikasi atas keterangan tertulis dari Wajib Pajak atas kehendak sendiri sebagaimana dimaksud pada ayat (1) huruf d harus sesuai dengan jumlah kekurangan bayar berdasarkan keterangan tertulis dari Wajib Pajak.
 ### Pasal 16
+> **Pasal ini diubah** oleh [PP 9 TAHUN 2021](../pp/pp-9-tahun-2021.md), ditetapkan 2021-02-02. Bunyi terbarunya ada di sana.
 (1) Jumlah pajak yang tidak atau kurang dibayar dalam Surat Ketetapan Pajak Kurang Bayar Tambahan sebagaimana dimaksud dalam Pasal 15 ayat (2) atau ayat (3) ditambah sanksi administrasi berupa kenaikan sebesar 100% (seratus persen) dari jumlah pajak yang tidak atau kurang dibayar tersebut.
 (2) Jumlah pajak yang tidak atau kurang dibayar dalam Surat Ketetapan Pajak Kurang Bayar Tambahan sebagaimana dimaksud dalam Pasal 15 ayat (4) ditambah sanksi administrasi berupa bunga sebesar 48% (empat puluh delapan persen) dari jumlah pajak yang tidak atau kurang dibayar tersebut.
 ### Pasal 17
@@ -222,6 +231,7 @@ Penerbitan surat ketetapan pajak berdasarkan hasil Verifikasi harus dilakukan me
 a. Surat Ketetapan Pajak Kurang Bayar Tambahan berdasarkan hasil Verifikasi atas keterangan tertulis dari Wajib Pajak atas kehendak sendiri sebagaimana dimaksud dalam Pasal 15 ayat (1) huruf d; dan
 b. Surat Ketetapan Pajak Lebih Bayar berdasarkan hasil Verifikasi terhadap kebenaran pembayaran pajak sebagaimana dimaksud dalam Pasal 18 ayat (1) huruf a.
 ### Pasal 20
+> **Pasal ini diubah** oleh [PP 9 TAHUN 2021](../pp/pp-9-tahun-2021.md), ditetapkan 2021-02-02. Bunyi terbarunya ada di sana.
 (1) Hasil Verifikasi, Pemeriksaan, Pemeriksaan ulang, atau Pemeriksaan Bukti Permulaan sebagaimana dimaksud dalam Pasal 14, Pasal 15, Pasal 17, dan Pasal 18, dituangkan dalam laporan hasil Verifikasi, laporan hasil Pemeriksaan, laporan hasil Pemeriksaan ulang atau laporan Pemeriksaan Bukti Permulaan.
 (2) Berdasarkan laporan hasil Verifikasi, laporan hasil Pemeriksaan, laporan hasil Pemeriksaan ulang atau laporan Pemeriksaan Bukti Permulaan sebagaimana dimaksud pada ayat (1) dibuat nota penghitungan.
 (3) Berdasarkan nota penghitungan sebagaimana dimaksud pada ayat (2) harus ditindaklanjuti dengan penerbitan surat ketetapan pajak.
@@ -233,6 +243,7 @@ Ketentuan lebih lanjut mengenai tata cara Verifikasi diatur dengan atau berdasar
 ### Pasal 23
 Ketentuan lebih lanjut mengenai tata cara penerbitan surat ketetapan pajak diatur dengan atau berdasarkan Peraturan Menteri Keuangan.
 ### Pasal 24
+> **Pasal ini diubah** oleh [PP 9 TAHUN 2021](../pp/pp-9-tahun-2021.md), ditetapkan 2021-02-02. Bunyi terbarunya ada di sana.
 (1) Direktur Jenderal Pajak dapat menerbitkan surat ketetapan pajak dan/atau Surat Tagihan Pajak untuk Masa Pajak, Bagian Tahun Pajak, atau Tahun Pajak sebelum Wajib Pajak diberikan atau diterbitkan Nomor Pokok Wajib Pajak dan/atau dikukuhkan sebagai Pengusaha Kena Pajak, apabila diperoleh data dan/atau informasi yang menunjukkan adanya kewajiban perpajakan yang belum dipenuhi Wajib Pajak.
 (2) Direktur Jenderal Pajak dapat menerbitkan surat ketetapan pajak dan/atau Surat Tagihan Pajak untuk Masa Pajak, Bagian Tahun Pajak, atau Tahun Pajak sebelum dan/atau setelah penghapusan Nomor Pokok Wajib Pajak atau pencabutan Pengukuhan Pengusaha Kena Pajak, apabila setelah penghapusan Nomor Pokok Wajib Pajak atau pencabutan Pengukuhan Pengusaha Kena Pajak, diperoleh data dan/ atau informasi yang menunjukkan adanya kewajiban perpajakan yang belum dipenuhi Wajib Pajak.
 (3) Surat ketetapan pajak dan/atau Surat Tagihan Pajak sebagaimana dimaksud pada ayat (1) dan/atau ayat (2) diterbitkan dalam jangka waktu 5 (lima) tahun setelah saat terutangnya pajak, atau berakhirnya Masa Pajak, bagian Tahun Pajak, atau Tahun Pajak, kecuali terhadap Wajib Pajak dipidana karena melakukan tindak pidana di bidang perpajakan atau tindak pidana lainnya yang dapat mengakibatkan kerugian pada pendapatan negara berdasarkan Putusan Pengadilan yang telah mempunyai kekuatan hukum tetap.
@@ -273,6 +284,7 @@ d. diterbitkan Surat Keputusan Pembetulan secara jabatan yang mengakibatkan juml
 e. keadaan lain berdasarkan pertimbangan Direktur Jenderal Pajak.
 (3) Dalam hal terdapat penerbitan Surat Keputusan Pembetulan secara jabatan sebagaimana dimaksud pada ayat (2) huruf d dan Wajib Pajak belum mengajukan keberatan atas surat ketetapan pajak, Wajib Pajak masih dapat mengajukan keberatan atas surat ketetapan pajak tersebut dalam jangka waktu paling lama 3 (tiga) bulan sejak tanggal dikirim Surat Keputusan Pembetulan.
 ### Pasal 29
+> **Pasal ini dihapus** oleh [PP 9 TAHUN 2021](../pp/pp-9-tahun-2021.md), ditetapkan 2021-02-02.
 (1) Wajib Pajak yang karena kealpaannya tidak menyampaikan Surat Pemberitahuan atau menyampaikan Surat Pemberitahuan tetapi isinya tidak benar atau tidak lengkap, atau melampirkan keterangan yang isinya tidak benar sehingga dapat menimbulkan kerugian pada pendapatan negara, tidak dikenai sanksi pidana apabila kealpaan tersebut pertama kali dilakukan oleh Wajib Pajak.
 (2) Wajib Pajak sebagaimana dimaksud pada ayat (1) wajib melunasi kekurangan pembayaran jumlah pajak yang terutang beserta sanksi administrasi berupa kenaikan sebesar 200% (dua ratus persen) dari jumlah pajak yang kurang dibayar yang ditetapkan melalui penerbitan Surat Ketetapan Pajak Kurang Bayar.
 (3) Terhadap Surat Ketetapan Pajak Kurang Bayar sebagaimana dimaksud pada ayat (2), Wajib Pajak tidak dapat mengajukan:
@@ -383,6 +395,7 @@ Putusan Peninjauan Kembali, dan Putusan Gugatan
 ## BAB VI
 IMBALAN BUNGA
 ### Pasal 43
+> **Pasal ini dihapus** oleh [PP 9 TAHUN 2021](../pp/pp-9-tahun-2021.md), ditetapkan 2021-02-02.
 (1) Apabila pengajuan keberatan, permohonan banding, atau permohonan peninjauan kembali dikabulkan sebagian atau seluruhnya, selama pajak yang masih harus dibayar dalam Surat Ketetapan Pajak Kurang Bayar dan Surat Ketetapan Pajak Kurang Bayar Tambahan yang telah dibayar menyebabkan kelebihan pembayaran pajak sebagaimana dimaksud dalam Pasal 27A Undang-Undang, kelebihan pembayaran dimaksud dikembalikan dengan ditambah imbalan bunga sebesar 2% (dua persen) per bulan untuk paling lama 24 (dua puluh empat) bulan.
 (2) Apabila pengajuan keberatan, permohonan banding, atau permohonan peninjauan kembali sehubungan dengan Surat Ketetapan Pajak Nihil dan Surat Ketetapan Pajak Lebih Bayar dikabulkan sebagian atau seluruhnya dan menyebabkan kelebihan pembayaran pajak sebagaimana dimaksud dalam Pasal 27A Undang-Undang, kelebihan pembayaran dimaksud dikembalikan dengan ditambah imbalan bunga sebesar 2% (dua persen) per bulan untuk paling lama 24 (dua puluh empat) bulan.
 (3) Apabila terdapat Surat Keputusan Pembetulan, Surat Keputusan Pengurangan Ketetapan Pajak, atau Surat Keputusan Pembatalan Ketetapan Pajak yang mengabulkan sebagian atau seluruhnya sehingga menyebabkan kelebihan pembayaran pajak sebagaimana dimaksud dalam Pasal 27A ayat (1a) Undang-Undang, kelebihan pembayaran dimaksud dikembalikan dengan ditambah imbalan bunga sebesar 2% (dua persen) per bulan untuk paling lama 24 (dua puluh empat) bulan.
@@ -395,10 +408,12 @@ a. dalam hal Wajib Pajak mengajukan keberatan, imbalan bunga diberikan apabila t
 b. dalam hal Wajib Pajak mengajukan permohonan banding, imbalan bunga diberikan apabila terhadap Putusan Banding tidak diajukan permohonan Peninjauan Kembali ke Mahkamah Agung; atau
 c. dalam hal atas Putusan Banding diajukan permohonan Peninjauan Kembali, imbalan bunga diberikan apabila Putusan Peninjauan Kembali telah diterima oleh Direktur Jenderal Pajak dari Mahkamah Agung.
 ### Pasal 44
+> **Pasal ini dihapus** oleh [PP 9 TAHUN 2021](../pp/pp-9-tahun-2021.md), ditetapkan 2021-02-02.
 (1) Dalam hal Surat Ketetapan Pajak Kurang Bayar sebagaimana dimaksud dalam Pasal 43 ayat (1) yang seluruhnya tidak disetujui oleh Wajib Pajak dalam Pembahasan Akhir Hasil Pemeriksaan yang diterbitkan atas Surat Pemberitahuan yang menyatakan lebih bayar, kelebihan pembayaran pajak berdasarkan Surat Keputusan Keberatan, Putusan Banding, atau Putusan Peninjauan Kembali yang mengabulkan sebagian atau seluruhnya dikembalikan dengan ditambah imbalan bunga sebesar 2% (dua persen) per bulan untuk paling lama 24 (dua puluh empat) bulan yang dihitung dari jumlah kelebihan pembayaran pajak dalam Surat Keputusan Keberatan, Putusan Banding, atau Putusan Peninjauan Kembali.
 (2) Dalam hal Surat Ketetapan Pajak Nihil sebagaimana dimaksud dalam Pasal 43 ayat (2) yang tidak disetujui oleh Wajib Pajak dalam Pembahasan Akhir Hasil Pemeriksaan yang diterbitkan atas Surat Pemberitahuan yang menyatakan lebih bayar, kelebihan pembayaran pajak berdasarkan Surat Keputusan Keberatan, Putusan Banding, atau Putusan Peninjauan Kembali yang mengabulkan sebagian atau seluruhnya dikembalikan dengan ditambah imbalan bunga sebesar 2% (dua persen) per bulan untuk paling lama 24 (dua puluh empat) bulan yang dihitung dari jumlah kelebihan pembayaran pajak dalam Surat Keputusan Keberatan, Putusan Banding, atau Putusan Peninjauan Kembali.
 (3) Imbalan bunga sebagaimana dimaksud pada ayat (1) dan ayat (2) dihitung sejak tanggal penerbitan Surat Ketetapan Pajak Kurang Bayar atau Surat Ketetapan Pajak Nihil sampai dengan diterbitkannya Surat Keputusan Keberatan, Putusan Banding, atau Putusan Peninjauan Kembali.
 ### Pasal 45
+> **Pasal ini dihapus** oleh [PP 9 TAHUN 2021](../pp/pp-9-tahun-2021.md), ditetapkan 2021-02-02.
 Apabila permohonan peninjauan kembali dikabulkan sebagian atau seluruhnya, selama pajak yang masih harus dibayar dalam Surat Ketetapan Pajak Kurang Bayar dan Surat Ketetapan Pajak Kurang Bayar Tambahan Tahun Pajak 2007 dan sebelumnya yang telah dibayar menyebabkan kelebihan pembayaran pajak sebagaimana dimaksud dalam Pasal 27A Undang-Undang, kelebihan pembayaran pajak tersebut dikembalikan dengan ditambah imbalan bunga sebesar 2% (dua persen) per bulan untuk paling lama 24 (dua puluh empat) bulan, yang dihitung sejak tanggal pembayaran yang menyebabkan kelebihan pembayaran pajak sampai dengan tanggal diterbitkannya Putusan Banding.
 ## BAB VII
 PENAGIHAN
@@ -501,6 +516,7 @@ Ketentuan lebih lanjut mengenai tata cara pelaksanaan pertukaran informasi, MAP,
 ## BAB X
 PEMERIKSAAN BUKTI PERMULAAN DAN PENYIDIKAN
 ### Pasal 60
+> **Pasal ini diubah** oleh [PP 9 TAHUN 2021](../pp/pp-9-tahun-2021.md), ditetapkan 2021-02-02. Bunyi terbarunya ada di sana.
 (1) Berdasarkan hasil pengembangan dan analisis terhadap infomasi, data, laporan, dan pengaduan, Direktur Jenderal Pajak berwenang melakukan Pemeriksaan Bukti Permulaan sebagaimana dimaksud dalam Pasal 43A Undang-Undang.
 (2) Pemeriksaan Bukti Permulaan sebagaimana dimaksud pada ayat (1) dapat dilakukan secara tertutup atau secara terbuka.
 (3) Pemeriksaan Bukti Permulaan secara tertutup dilakukan tanpa pemberitahuan kepada Wajib Pajak.
@@ -530,6 +546,7 @@ c. bantuan upaya paksa; dan/atau
 d. bantuan konsultasi dalam rangka penyidikan.
 (4) Aparat penegak hukum lain sebagaimana dimaksud pada ayat (2) harus memberikan bantuan sesuai dengan permintaan berdasarkan ketentuan peraturan perundangundangan.
 ### Pasal 62
+> **Pasal ini diubah** oleh [PP 9 TAHUN 2021](../pp/pp-9-tahun-2021.md), ditetapkan 2021-02-02. Bunyi terbarunya ada di sana.
 (1) Untuk kepentingan penerimaan negara, atas permintaan Menteri Keuangan, Jaksa Agung dapat menghentikan Penyidikan Tindak Pidana di Bidang Perpajakan dalam jangka waktu paling lama 6 (enam) bulan sejak tanggal surat permintaan.
 (2) Permintaan Menteri Keuangan sebagaimana dimaksud pada ayat (1) dapat dilakukan apabila Wajib Pajak telah melunasi jumlah kerugian pada pendapatan negara sebesar:
 a. jumlah pajak yang tidak atau kurang dibayar atau yang seharusnya tidak dikembalikan; atau

@@ -3,7 +3,7 @@ nomor: "PP 41 TAHUN 2013"
 judul: "Barang Kena Pajak yang Tergolong Mewah Berupa Kendaraan Bermotor yang Dikenai Pajak Penjualan atas Barang Mewah"
 jenis: "Peraturan Pemerintah"
 topik: ppn
-status: berlaku
+status: tidak berlaku
 ditetapkan: 2013-05-23
 berlaku_sejak: 2013-05-23
 sumber: https://jdih.kemenkeu.go.id/dok/pp-41-tahun-2013
@@ -19,6 +19,8 @@ hasil_pindai: tidak
 - Diubah dengan PP 22 TAHUN 2014: Perubahan atas Peraturan Pemerintah Nomor 41 Tahun 2013 tentang Barang Kena Pajak yang Tergolong Mewah Berupa Kendaraan Bermotor yang Dikenai Pajak Penjualan at
 
 ## Naskah
+> **Yang sudah berubah.** diubah oleh PP 22 TAHUN 2014: Pasal 2.
+> **Sudah tidak berlaku.** Karena: PP 73 TAHUN 2019. JDIH masih menulis "berlaku".
 
 
 PERATURAN PEMERINTAH REPUBLIK INDONESIA
@@ -43,6 +45,7 @@ Dalam Peraturan Pemerintah ini yang dimaksud dengan:
 2. Dasar Pengenaan Pajak adalah jumlah Harga Jual, penggantian, nilai impor, nilai ekspor, atau nilai lain yang dipakai sebagai dasar untuk menghitung pajak yang terutang.
 3. Harga Jual adalah nilai berupa uang, termasuk semua biaya yang diminta atau seharusnya diminta oleh penjual karena penyerahan Barang Kena Pajak, tidak termasuk Pajak Pertambahan Nilai yang dipungut menurut Undang-Undang Pajak Pertambahan Nilai dan potongan harga yang dicantumkan dalam Faktur Pajak.
 ### Pasal 2
+> **Pasal ini diubah** oleh [PP 22 TAHUN 2014](../pp/pp-22-tahun-2014.md), ditetapkan 2014-03-19. Bunyi terbarunya ada di sana.
 (1) Barang Kena Pajak berupa kendaraan bermotor dikenai Pajak Penjualan atas Barang Mewah berdasarkan kelompok Barang Kena Pajak yang tergolong mewah.
 (2) Kelompok Barang Kena Pajak yang tergolong mewah berupa kendaraan bermotor sebagaimana dimaksud pada ayat (1) yang dikenai Pajak Penjualan atas Barang Mewah dengan tarif sebesar 10% (sepuluh persen), adalah:
 a. kendaraan bermotor untuk pengangkutan 10 (sepuluh) orang sampai dengan 15 (lima belas) orang termasuk pengemudi, dengan motor bakar cetus api atau nyala kompresi (diesel atau semi diesel), untuk semua kapasitas isi silinder; dan

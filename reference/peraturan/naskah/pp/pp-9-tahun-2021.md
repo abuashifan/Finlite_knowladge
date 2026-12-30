@@ -27,6 +27,7 @@ hasil_pindai: ya
 - Dicabut sebagian dengan PP 55 TAHUN 2022: Penyesuaian Pengaturan di Bidang Pajak Penghasilan
 
 ## Naskah
+> **Yang sudah berubah.** dicabut oleh PP 44 TAHUN 2022: Pasal 5; dicabut oleh PP 50 TAHUN 2022: Pasal 6, 9.
 
 SALINAN I
 REPUBLIK INDONESIA
@@ -343,6 +344,7 @@ PENYESUAIAN PENGATURAN DI BIDANG PAJAK PERTAMBAHAN NILAI
 UNTUK KEMUDAHAN BERUSAHA
 
 ### Pasal 5
+> **Pasal ini dicabut** oleh [PP 44 TAHUN 2022](../pp/pp-44-tahun-2022.md), ditetapkan 2022-12-02.
 Beberapa ketentuan dalam Peraturan Pemerintah Nomor 1
 Tahun 2012 tentang Pelaksanaan Undang-Undang Nomor 8
 Tahun 1983 tentang Pajak Pertambahan Nilai Barang dan Jasa dan
@@ -782,6 +784,7 @@ PENYESUAIAN PENGATURAN DI BIDANG KETENTUAN UMUM
 DAN TATA CARA PERPAJAKAN UNTUK KEMUDAHAN BERUSAHA
 
 ### Pasal 6
+> **Pasal ini dicabut** oleh [PP 50 TAHUN 2022](../pp/pp-50-tahun-2022.md), ditetapkan 2022-12-12.
 Beberapa ketentuan dalam Peraturan Pemerintah Nomor 74 Tahun
 2011 ten tang Tata Cara Pelaksanaan Hak dan Pemenuhan Kewajiban
 Perpajakan (Lembaran Negara Republik Indonesia Tahun 2011
@@ -1539,6 +1542,7 @@ dimaksud dalam Pasal 14 ayat (4) Undang-Undang Ketentuan Umum
 dan Tata Cara Perpajakan.
 
 ### Pasal 9
+> **Pasal ini dicabut** oleh [PP 50 TAHUN 2022](../pp/pp-50-tahun-2022.md), ditetapkan 2022-12-12.
 
 REPLJBLIK INOONESIA
 

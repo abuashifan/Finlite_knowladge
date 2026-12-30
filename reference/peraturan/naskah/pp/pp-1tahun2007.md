@@ -15,6 +15,7 @@ hasil_pindai: tidak
 # PP 1 TAHUN 2007: Fasilitas Pajak Penghasilan untuk Penanaman Modal di Bidang-Bidang Usaha Tertentu dan atau di Daerah-Daerah Tertentu
 
 ## Naskah
+> **Yang sudah berubah.** diubah oleh PP 52 TAHUN 2011: Pasal 2, Lampiran; disisipkan oleh PP 52 TAHUN 2011: Pasal 4B, 7A.
 
 
 PERATURAN PEMERINTAH REPUBLIK INDONESIA
@@ -48,6 +49,7 @@ Dalam Peraturan Pemerintah ini yang dimaksud dengan :
 4. Bidang-bidang usaha tertentu adalah bidang usaha di sektor kegiatan ekonomi yang mendapat prioritas tinggi dalam skala nasional.
 5. Daerah-daerah tertentu adalah daerah yang secara ekonomis mempunyai potensi yang layak dikembangkan.
 ### Pasal 2
+> **Pasal ini diubah** oleh [PP 52 TAHUN 2011](../pp/pp-52-tahun-2011.md), ditetapkan 2011-12-22. Bunyi terbarunya ada di sana.
 (1) Kepada Wajib Pajak badan dalam negeri berbentuk perseroan terbatas dan koperasi yang melakukan penanaman modal pada :
 a. bidang-bidang usaha tertentu sebagaimana ditetapkan dalam Lampiran I Peraturan Pemerintah ini; atau
 b. bidang-bidang usaha tertentu dan daerah-daerah tertentu sebagaimana ditetapkan dalam Lampiran II Peraturan Pemerintah ini, dapat diberikan fasilitas Pajak Penghasilan.

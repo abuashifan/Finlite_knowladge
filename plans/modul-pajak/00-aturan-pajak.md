@@ -1,20 +1,22 @@
 # Aturan pajak yang dipakai
 
-Dikumpulkan 2026-12-29. **Bukan nasihat pajak.** Kolom "Kepastian":
+Dikumpulkan 2026-12-29, dicocokkan dengan naskah resmi 2026-12-30. **Bukan nasihat pajak.** Kolom "Kepastian":
 
-- **Teks**: dibaca dari naskah peraturannya (salinan DDTC/Pajakku).
+- **Teks**: dibaca dari naskah peraturannya, dan pasalnya belum diubah menurut `reference/peraturan/pasal.csv`.
 - **Artikel**: dari media atau situs pajak, belum dicocokkan ke naskah.
 - **Periksa**: belum ada sumber yang cukup, wajib dipastikan sebelum fasenya dikerjakan.
 
-Naskah resmi dari JDIH Kemenkeu sekarang tersimpan di [`reference/peraturan/`](../../reference/peraturan/README.md);
-pakai itu untuk mengubah baris "Artikel" dan "Periksa" menjadi "Teks".
+Naskahnya di [`reference/peraturan/`](../../reference/peraturan/README.md). Sebelum mengutip pasal, cek statusnya di
+`pasal.csv`: pasal yang sudah dihapus masih terbaca di naskah lama. "UU KUP", "UU PPh", dan "UU PPN" dibaca dari naskah
+gabungan [Mei 2023](../../reference/peraturan/naskah/uu/sdsn-perpajakan-2023.md).
 
 ## Faktur pajak PKP
 
 | Aturan | Isi | Kepastian |
 |---|---|---|
-| Uang muka | Faktur pajak dibuat saat pembayaran diterima, walau barang belum dikirim (UU PPN Pasal 13 ayat 1a, PER-11/2025 Pasal 31) | DJP |
-| Terlambat atau tidak membuat faktur | Denda 1% dari DPP, di luar PPN yang ditagih | Artikel |
+| Uang muka | Faktur pajak dibuat saat pembayaran diterima, walau barang belum dikirim (UU PPN Pasal 13 ayat 1a huruf b) | Teks |
+| Terlambat atau tidak membuat faktur | Denda 1% dari DPP, di luar PPN yang tetap wajib disetor (UU KUP Pasal 14 ayat 4) | Teks |
+| Satu faktur untuk sebulan | Boleh satu faktur pajak untuk semua penyerahan ke pembeli yang sama dalam satu bulan, dibuat paling lama akhir bulan itu (UU PPN Pasal 13 ayat 2-2a) | Teks |
 | Retur | Mengurangi pajak keluaran penjual saat barang dikembalikan, lewat nota retur elektronik yang dibuat pembeli pada saat itu juga. Nota yang tidak dibuat, tidak lengkap, terlambat, atau tidak disampaikan berarti retur dianggap tidak terjadi (PMK 81/2024 Pasal 286-288) | Teks |
 | Retur bagi pembeli | Mengurangi Pajak Masukan yang sudah dikreditkan. PPN yang tidak dikreditkan mengurangi biaya atau harga pokok (PMK 81/2024 Pasal 286 ayat 1) | Teks |
 | Retur yang diganti barang sama | Dianggap bukan retur (PMK 81/2024 Pasal 286 ayat 4) | Teks |
@@ -49,7 +51,7 @@ PMK 62/PMK.03/2022 Pasal 10. Yang berlaku: PMK 62/2022, diubah PMK 11/2025 Pasal
 | Bagian subsidi | PPN dibayar pemerintah; fakturnya urusan Badan Usaha, bukan agen | Teks |
 | Pembulatan | Contoh resmi 2022 membulatkan ke bawah (Rp68.001); contoh Ortax 2025 Rp68.002 | **Periksa** di Coretax |
 | Ongkos angkut yang ditagih agen ke pangkalan | Aturan umumnya bagian dari Harga Jual, tetapi Harga Jual Agen LPG ditetapkan "pada titik serah Agen" (Pasal 1 angka 11). Apakah ongkos setelah titik serah ikut dihitung, belum jelas | **Periksa** ke konsultan |
-| PMK 53/2025 | Tidak mengubah aturan LPG | Artikel (dibaca dari salinan) |
+| PMK 53/2025 | Tidak mengubah aturan LPG. Yang diubah hanya Pasal 20 PMK 11/2025, tentang PMK 81/2024 | Teks |
 
 Sumber: [PMK 62/2022, JDIH Kemenkeu](https://jdih.kemenkeu.go.id/dok/62-pmk-03-2022/summary),
 [PMK 11/2025, salinan DDTC](https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/peraturan-menteri-keuangan-11-tahun-2025),
@@ -73,10 +75,13 @@ PP 20/2026 mengubah PP 55/2022, berlaku sejak 22 April 2026.
 | Omzet lewat batas di tengah tahun | Tetap 0,5% sampai akhir tahun itu, tarif umum mulai tahun berikutnya (PP 55/2022 Pasal 61) | Teks |
 | Dasar omzet | Sebelum dikurangi potongan penjualan, potongan tunai, dan potongan sejenis (PP 55/2022 Pasal 60 ayat 4) | Teks |
 | Perlakuan retur | Pasal 60 hanya menyebut potongan, tidak menyebut retur | **Periksa** |
-| Setor | Tanggal 15 bulan berikutnya, KAP-KJS 411128-420 | Artikel |
+| Setor | Tanggal 15 bulan berikutnya, untuk masing-masing tempat usaha (PMK 164/2023 Pasal 7 ayat 2) | Teks |
+| Kode setor | KAP 411128, KJS 420 | Artikel, KJS 420 tidak ditemukan di naskah |
 
 Peralihan (PP 20/2026 Pasal II): orang pribadi dan PT perorangan yang sekarang memakai 0,5% tetapi kena larangan pekerjaan
 bebas atau penggabungan omzet, hanya boleh meneruskan sampai akhir tahun pajak 2026.
+
+Yang mengatur tata caranya masih PMK 164/2023, terbit sebelum PP 20/2026. Bagian yang bertentangan mengikuti PP 20/2026.
 
 Naskah: [PP 20/2026](../../reference/peraturan/naskah/pp/pp-20-tahun-2026.md),
 [PP 55/2022](../../reference/peraturan/naskah/pp/pp-55-tahun-2022.md) (hasil pindai, angka dicocokkan dengan bunyi hurufnya).
@@ -87,15 +92,19 @@ Artikel: [OnlinePajak](https://www.online-pajak.com/tentang-pph-final/pph-final-
 
 | Aturan | Isi | Kepastian |
 |---|---|---|
-| PPh 23 jasa dan sewa selain tanah/bangunan | 2% dari jumlah bruto | Artikel, materi DJP |
+| PPh 23 jasa dan sewa selain tanah/bangunan | 2% dari jumlah bruto (UU PPh Pasal 23 ayat 1 huruf c) | Teks |
 | PPh 22 pembelian LPG oleh agen | 0,3% dari harga sebelum PPN, dipungut penjual, final bagi agen (PMK 51/2025 Pasal 3 dan 10, menggantikan PMK 81/2024 Pasal 217-225 yang dihapus) | Teks |
 | Jasa pengangkutan/ekspedisi | Termasuk jasa yang dipotong PPh 23, kecuali yang diatur Pasal 15 UU PPh (PMK 141/2015 Pasal 1 ayat 6 huruf ba) | Teks |
-| PPh 23 lain (dividen, bunga, royalti) | 15% | Materi DJP |
-| Penerima tanpa NPWP (PPh 23) | Tarif dua kali lipat | Artikel, materi DJP |
-| Dasar tidak termasuk PPN | - | **Periksa** |
-| Saat terutang PPh 23 sewa | Saat dibayar, disediakan untuk dibayar, atau jatuh tempo | Artikel |
-| Sewa tanah/bangunan | PPh final 4(2), 10% | [PP 34/2017](https://jdih.kemenkeu.go.id/dok/pp-34-tahun-2017/evaluasi), berlaku 2 Januari 2018 |
-| Jasa konstruksi (PP 9/2022, berlaku 21 Februari 2022) | 1,75% kualifikasi kecil; 2,65% menengah/besar; 4% tanpa sertifikat; terintegrasi 2,65% / 4%; konsultansi 3,5% / 6% | Artikel (2 sumber) |
+| PPh 23 lain (dividen, bunga, royalti, hadiah) | 15% (UU PPh Pasal 23 ayat 1 huruf a) | Teks |
+| Siapa yang memotong PPh 23 | Badan, BUT, penyelenggara kegiatan, dan instansi pemerintah. Orang pribadi hanya bila ditunjuk DJP (UU PPh Pasal 23 ayat 1 dan 3) | Teks |
+| Tidak dipotong PPh 23 | Antara lain sewa guna usaha dengan hak opsi, pembayaran ke bank, dan SHU koperasi ke anggota (UU PPh Pasal 23 ayat 4) | Teks |
+| Penerima tanpa NPWP (PPh 23) | Tarif 100% lebih tinggi, jadi 4% atau 30% (UU PPh Pasal 23 ayat 1a) | Teks |
+| Dasar PPh 23 jasa | Jumlah bruto **tidak termasuk PPN** (PMK 141/2015 Pasal 1 ayat 1) | Teks |
+| Bagian tagihan yang tidak dihitung | Gaji tenaga kerja, pembelian barang, dan talangan ke pihak ketiga, bila ada buktinya. Tanpa bukti, dasarnya seluruh pembayaran (PMK 141/2015 Pasal 1 ayat 3-5) | Teks |
+| Dasar PPh 23 sewa | Naskah yang ada hanya menulis "jumlah bruto". Tidak termasuk PPN tertulis untuk jasa saja | **Periksa** ke konsultan |
+| Kapan PPh 23 dipotong | Akhir bulan dibayarkan, disediakan untuk dibayarkan, atau jatuh tempo, mana yang lebih dulu (PP 94/2010 Pasal 15 ayat 3) | Teks |
+| Sewa tanah/bangunan | PPh final 4(2), 10% dari jumlah bruto (PP 34/2017 Pasal 4) | Teks |
+| Jasa konstruksi (PP 9/2022, berlaku 21 Februari 2022) | 1,75% kualifikasi kecil; 2,65% menengah/besar; 4% tanpa sertifikat; terintegrasi 2,65% / 4%; konsultansi 3,5% / 6% (PP 9/2022 Pasal 3 ayat 1). Angka kedua untuk yang tidak bersertifikat | Teks |
 | Evaluasi tarif konstruksi | Ada berita 21 Des 2026 bahwa PP 9/2022 sedang dikaji | **Periksa** |
 
 Sumber: [Ortax PPh 23](https://ortax.org/ketentuan-pph-23-atas-sewa-mesin-kendaraan-dan-harta-lainnya),
@@ -106,22 +115,24 @@ Sumber: [Ortax PPh 23](https://ortax.org/ketentuan-pph-23-atas-sewa-mesin-kendar
 
 | Kewajiban | Setor | Lapor | Kepastian |
 |---|---|---|---|
-| PPh 21, 23, 4(2), 25 | Tanggal 15 bulan berikutnya | PPh unifikasi 20 hari setelah masa pajak berakhir | Artikel |
-| PPN | Akhir bulan berikutnya, sebelum lapor | Akhir bulan berikutnya | Artikel |
-| Tenggat lapor PPh 21 | - | - | **Periksa** |
+| PPh 21, 22, 23, 25, 26, 4(2) | Tanggal 15 bulan berikutnya | 20 hari setelah masa pajak berakhir | Teks |
+| PPN | Akhir bulan berikutnya, sebelum lapor | Akhir bulan berikutnya | Teks |
 
-Bila jatuh pada hari libur, mundur ke hari kerja berikutnya. Sumber:
-[Ortax unifikasi](https://ortax.org/batas-waktu-setor-dan-lapor-pph-unifikasi),
-[Ortax PMK 81/2024](https://ortax.org/jatuh-tempo-pembayaran-pajak-masa-menurut-pmk-81-2024).
+Setor: PMK 81/2024 Pasal 94. Lapor: Pasal 171. Bila jatuh pada Sabtu, Minggu, libur nasional, pemilu, atau cuti bersama,
+mundur ke hari kerja berikutnya (Pasal 100 dan 173).
 
 ## PPh Badan
 
 | Aturan | Isi | Kepastian |
 |---|---|---|
-| Tarif umum | 22% | Artikel |
-| Pasal 31E | Omzet sampai Rp50 miliar: 11% untuk bagian laba kena pajak dari omzet sampai Rp4,8 miliar, sisanya 22% | Artikel |
+| Tarif umum | 22% (UU PPh Pasal 17 ayat 1 huruf b) | Teks |
+| Pasal 31E | Omzet sampai Rp50 miliar: 11% untuk bagian laba kena pajak dari omzet sampai Rp4,8 miliar, sisanya 22% (UU PPh Pasal 31E) | Teks |
 | Pasal 31E wajib dipakai | Bukan pilihan, tanpa permohonan | Artikel |
-| Kompensasi rugi, kelompok penyusutan fiskal, koreksi fiskal | - | **Periksa** |
+| Kompensasi rugi | Dikurangkan dari laba tahun berikutnya berturut-turut, paling lama 5 tahun (UU PPh Pasal 6 ayat 2) | Teks |
+| Penyusutan bukan bangunan | Garis lurus / saldo menurun: kelompok 1 (4 tahun) 25% / 50%; kelompok 2 (8 tahun) 12,5% / 25%; kelompok 3 (16 tahun) 6,25% / 12,5%; kelompok 4 (20 tahun) 5% / 10% (UU PPh Pasal 11, PMK 72/2023) | Teks |
+| Penyusutan bangunan | Garis lurus: permanen 20 tahun 5%, tidak permanen 10 tahun 10% (UU PPh Pasal 11 ayat 6) | Teks |
+| Kelompok tiap jenis harta | Daftarnya di Lampiran PMK 72/2023. Yang tidak tercantum memakai kelompok 3 | Teks |
+| Biaya yang tidak boleh dikurangkan | Daftarnya di UU PPh Pasal 9 ayat 1, antara lain pembagian laba, biaya pribadi pemilik, dan sebagian besar dana cadangan | Teks |
 
 Sumber: [DDTC tarif di Coretax](https://news.ddtc.co.id/berita/nasional/1819489/punya-omzet-hingga-rp50-miliar-wp-perlu-pilih-tarif-ini-di-coretax),
 [DDTC diskon 50%](https://news.ddtc.co.id/berita/nasional/1802187/diskon-pph-badan-50-bisa-dimanfaatkan-wp-badan-tanpa-lewat-permohonan).
@@ -130,9 +141,12 @@ Sumber: [DDTC tarif di Coretax](https://news.ddtc.co.id/berita/nasional/1819489/
 
 | Aturan | Isi | Kepastian |
 |---|---|---|
-| Januari-November | Tarif efektif rata-rata (TER) bulanan: A = TK/0, TK/1, K/0; B = TK/2, TK/3, K/1, K/2; C = K/3 | Artikel |
-| Desember | Dihitung setahun dengan tarif Pasal 17, dikurangi potongan Jan-Nov | Materi DJP |
-| Tabel TER lengkap dan PTKP yang berlaku | - | **Periksa** |
+| Januari-November | Tarif efektif rata-rata (TER) bulanan: A = TK/0, TK/1, K/0; B = TK/2, TK/3, K/1, K/2; C = K/3 (PP 58/2023 Pasal 2 ayat 4) | Teks |
+| Masa pajak terakhir | Desember, atau bulan karyawan berhenti: dihitung setahun dengan tarif Pasal 17, dikurangi potongan bulan-bulan sebelumnya (PMK 168/2023) | Teks |
+| Tarif Pasal 17 orang pribadi | Sampai Rp60 juta 5%; Rp250 juta 15%; Rp500 juta 25%; Rp5 miliar 30%; di atasnya 35% (UU PPh Pasal 17 ayat 1 huruf a) | Teks |
+| PTKP setahun | Diri sendiri Rp54.000.000; kawin +Rp4.500.000; istri yang penghasilannya digabung +Rp54.000.000; tiap tanggungan +Rp4.500.000, paling banyak 3 orang (PMK 101/2016 Pasal 1) | Teks |
+| Tabel TER bulanan lengkap | 125 baris, siap dipakai: [`data/ter-pph21.csv`](../../reference/peraturan/data/ter-pph21.csv). 40 contoh di PMK 168/2023 cocok | Teks |
+| TER harian | Sampai Rp450.000 sehari 0%; sampai Rp2.500.000 0,5% (PP 58/2023 Lampiran D) | Teks |
 
 Sumber: [PMK 168/2023](https://jdih.kemenkeu.go.id/dok/pmk-168-tahun-2023/summary),
 [Leaflet TER DJP](https://pajak.go.id/sites/default/files/2024-02/Leaflet%20PPh%2021%20TER.pdf).

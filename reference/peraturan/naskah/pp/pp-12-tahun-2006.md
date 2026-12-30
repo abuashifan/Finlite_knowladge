@@ -3,7 +3,7 @@ nomor: "PP 12 TAHUN 2006"
 judul: "Perubahan Ketujuh atas Peraturan Pemerintah Nomor 145 Tahun 2000 tentang Kelompok Barang Kena Pajak yang Tergolong Mewah yang Dikenakan Pajak Penjualan atas Barang Mewah"
 jenis: "Peraturan Pemerintah"
 topik: ppn
-status: berlaku
+status: tidak berlaku
 ditetapkan: 2006-04-15
 berlaku_sejak: 2006-04-15
 sumber: https://jdih.kemenkeu.go.id/dok/pp-12-tahun-2006
@@ -21,6 +21,7 @@ hasil_pindai: tidak
 - Mengubah PP 145 TAHUN 2000: Kelompok Barang Kena Pajak yang Tergolong Mewah yang Dikenakan Pajak Penjualan atas Barang Mewah
 
 ## Naskah
+> **Sudah tidak berlaku.** Karena: PP 61 TAHUN 2020. JDIH masih menulis "berlaku".
 
 
 PERATURAN PEMERINTAH REPUBLIK INDONESIA

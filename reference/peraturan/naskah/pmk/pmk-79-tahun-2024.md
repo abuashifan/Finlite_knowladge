@@ -52,6 +52,7 @@ CATATAN : - Peraturan Menteri ini mulai berlaku pada tanggal diundangkan.
 - Lampiran hal 16-26.
 
 ## Naskah
+> **Yang sudah berubah.** diubah oleh PMK 11 TAHUN 2025: Pasal 6.
 
 I\ \ • r~7l
 . . .~1 , /..'.)~
@@ -361,6 +362,7 @@ Perlakuan Pajak Pertambahan Nilai atau Pajak Pertambahan
 Nilai dan Pajak Penjualan atas Barang Mewah
 
 ### Pasal 6
+> **Pasal ini diubah** oleh [PMK 11 TAHUN 2025](../pmk/pmk-11-tahun-2025.md), ditetapkan 2025-02-04. Bunyi terbarunya ada di sana.
 (1) Penyerahan Barang Kena Pajak dan/ atau Jasa Kena Pajak
 se bagaimana dimaksud dalam Pasal 4 ayat (1) yang
 dilakukan oleh:

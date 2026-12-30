@@ -21,6 +21,7 @@ hasil_pindai: tidak
 - Diubah dengan PP 9 TAHUN 2022: Perubahan Kedua atas Peraturan Pemerintah Nomor 51 Tahun 2008 tentang Pajak Penghasilan atas Penghasilan dari Usaha Jasa Konstruksi
 
 ## Naskah
+> **Yang sudah berubah.** disisipkan oleh PP 40 TAHUN 2009: Pasal 10A, 10B, 10C; diubah oleh PP 9 TAHUN 2022: Pasal 2-3, 7; disisipkan oleh PP 9 TAHUN 2022: Pasal 10D.
 
 SUSUNAN DALAM SATU NASKAH
 Peraturan Pemerintah tentang Pajak Penghasilan atas

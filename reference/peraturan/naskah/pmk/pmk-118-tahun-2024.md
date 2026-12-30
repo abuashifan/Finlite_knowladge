@@ -25,6 +25,7 @@ hasil_pindai: tidak
 - Diubah dengan PMK 71 TAHUN 2026: Perubahan atas Peraturan Menteri Keuangan Nomor 118 Tahun 2024 tentang Tata Cara Pembetulan, Keberatan, Pengurangan, Penghapusan, dan Pembatalan di Bidang Perpa
 
 ## Naskah
+> **Yang sudah berubah.** diubah oleh PMK 71 TAHUN 2026: Pasal 14, 16, 23, 32, Lampiran; disisipkan oleh PMK 71 TAHUN 2026: Pasal 21A, 27A.
 
 PERATURAN MENTERI KEUANGAN REPUBLIK INDONESIA
 NOMOR 118 TAHUN 2024
@@ -833,6 +834,7 @@ merupakan bagian tidak terpisahkan dari Peraturan
 Menteri ini.
 
 ### Pasal 14
+> **Pasal ini diubah** oleh [PMK 71 TAHUN 2026](../pmk/pmk-71-tahun-2026.md), ditetapkan 2026-09-29. Bunyi terbarunya ada di sana.
 (1) Terhadap pengajuan keberatan yang telah memenuhi
 persyaratan sebagaimana dimaksud dalam Pasal 10
 ayat (2), Direktur Jenderal Pajak menindaklanjuti dengan
@@ -974,6 +976,7 @@ b. dokumen kredit pajak sebagai pengurang pajak
 penghasilan.
 
 ### Pasal 16
+> **Pasal ini diubah** oleh [PMK 71 TAHUN 2026](../pmk/pmk-71-tahun-2026.md), ditetapkan 2026-09-29. Bunyi terbarunya ada di sana.
 (1) Sebelum menerbitkan Surat Keputusan Keberatan,
 Direktur Jenderal Pajak meminta Wajib Pajak untuk hadir
 guna memberikan keterangan atau memperoleh
@@ -1271,6 +1274,7 @@ Pengurangan Denda Administratif
 Pajak Bumi dan Bangunan
 
 ### Pasal 23
+> **Pasal ini diubah** oleh [PMK 71 TAHUN 2026](../pmk/pmk-71-tahun-2026.md), ditetapkan 2026-09-29. Bunyi terbarunya ada di sana.
 (1) Wajib Pajak menyampaikan permohonan pengurangan
 atau penghapusan sanksi administratif termasuk
 pengurangan denda administratif Pajak Bumi dan
@@ -2050,6 +2054,7 @@ Pemberitahuan Pajak Terutang dan Surat Ketetapan Pajak
 Pajak Bumi dan Bangunan yang Tidak Benar
 
 ### Pasal 32
+> **Pasal ini diubah** oleh [PMK 71 TAHUN 2026](../pmk/pmk-71-tahun-2026.md), ditetapkan 2026-09-29. Bunyi terbarunya ada di sana.
 (1) Wajib Pajak menyampaikan permohonan pengurangan
 atau pembatalan Surat Ketetapan Pajak yang tidak benar
 termasuk permohonan pengurangan atau pembatalan

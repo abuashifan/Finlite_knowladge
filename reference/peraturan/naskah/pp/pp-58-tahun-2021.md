@@ -3,7 +3,7 @@ nomor: "PP 58 TAHUN 2021"
 judul: "Perubahan atas Peraturan Pemerintah Nomor 40 Tahun 2015 tentang Penyerahan Air Bersih yang Dibebaskan dari Pengenaan Pajak Pertambahan Nilai"
 jenis: "Peraturan Pemerintah"
 topik: ppn
-status: berlaku
+status: tidak berlaku
 ditetapkan: 2021-04-06
 berlaku_sejak: 2021-04-07
 sumber: https://jdih.kemenkeu.go.id/dok/pp-58-tahun-2021
@@ -21,6 +21,7 @@ hasil_pindai: ya
 - Mengubah PP 40 TAHUN 2015: Penyerahan Air Bersih yang Dibebaskan dari Pengenaan Pajak Pertambahan Nilai
 
 ## Naskah
+> **Sudah tidak berlaku.** Karena: PP 49 TAHUN 2022. JDIH masih menulis "berlaku".
 
 SALINAN
 REPUBLIK TNDONESIA

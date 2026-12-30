@@ -19,6 +19,7 @@ hasil_pindai: tidak
 - Diubah dengan UU 11 TAHUN 2020: Cipta Kerja
 
 ## Naskah
+> **Yang sudah berubah.** UU 11 TAHUN 2020 juga mengubah peraturan ini, naskahnya tidak ada di sini, cek manual.
 
 
 UNDANG-UNDANG REPUBLIK INDONESIA
