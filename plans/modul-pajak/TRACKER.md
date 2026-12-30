@@ -57,9 +57,17 @@ Status: ⬜ belum · 🔄 dikerjakan · ⏸️ menunggu · ✅ selesai dan sudah
 - [x] Retur pembelian mengurangi laporan PPN Masukan di bulan barang dikembalikan (live 2026-12-30, backend PR 80, frontend PR 57)
 - [ ] Retur dari Penerimaan Barang bernilai nol, jadi tidak mengurangi utang maupun PPN Masukan bila penerimaannya sudah ditagih sebagian (ditemukan 2026-12-30, menunggu keputusan)
 - [ ] DPP di laporan PPN Masukan ikut menghitung barang tanpa PPN bila satu tagihan campuran; PPN-nya sudah benar (ditemukan 2026-12-30, belum dikerjakan)
-- [ ] Harga jual sudah termasuk PPN untuk barang ber-PPN biasa 11% (diminta pemilik produk 2026-12-30, dikerjakan nanti). Pembeli
-  tetap membayar harga itu, PPN = 11/111 dari harga, sisanya pendapatan. LPG 3 kg sudah bekerja seperti ini. **Tidak
-  melekat di produk** (pemilik produk, 2026-12-30). Usulan: centang di dokumen, di sebelah Kena PPN; menunggu persetujuan
+- [x] Harga sudah termasuk PPN untuk barang ber-PPN biasa (diminta dan disetujui pemilik produk 2026-12-30; sudah dibuat dan diuji
+  di branch, menunggu merge). **Tidak melekat di produk.**
+  - Penentunya dokumen: setelah "Kena PPN" dicentang ada pilihan harga belum atau sudah termasuk PPN, satu untuk seluruh dokumen,
+    bisa diubah sampai diposting. Berlaku di Penawaran, Pesanan, Faktur Sementara, Faktur Penjualan, Pesanan Pembelian, Faktur Pembelian.
+  - Data kontak hanya memberi isian awal ("Harga dan PPN"); kosong berarti belum termasuk. Impor data tidak memakai isian awal ini.
+  - PPN = harga x tarif/(100+tarif), dibulatkan biasa ke 2 desimal. Contoh 16.000 tarif 11%: PPN 1.585,59, pendapatan 14.414,41,
+    pembeli tetap membayar 16.000. Diskon juga dicatat tanpa PPN.
+  - Pilihan ikut ke dokumen berikutnya; retur mengikuti fakturnya. Pembelian: stok dicatat tanpa PPN bila bisa dikreditkan, harga penuh
+    bila tidak (bukan PKP, atau LPG 3 kg).
+  - LPG 3 kg tidak terpengaruh dan boleh satu faktur dengan LPG 12 kg.
+  - Ikut diperbaiki: di faktur yang berisi LPG 3 kg, barang tanpa PPN tidak lagi ikut terhitung sebagai DPP.
 - [ ] LPG 3 kg di Finlite Kasir (belum diputuskan apakah pangkalan memakai Kasir)
 
 ## Fase 2: PPh final UMKM
