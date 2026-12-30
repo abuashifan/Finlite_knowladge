@@ -121,6 +121,8 @@ Sumber: [Ortax PPh 23](https://ortax.org/ketentuan-pph-23-atas-sewa-mesin-kendar
 |---|---|---|---|
 | PPh 21, 22, 23, 25, 26, 4(2) | Tanggal 15 bulan berikutnya | 20 hari setelah masa pajak berakhir | Teks |
 | PPN | Akhir bulan berikutnya, sebelum lapor | Akhir bulan berikutnya | Teks |
+| SPT Tahunan orang pribadi | - | 3 bulan setelah tahun pajak berakhir (Pasal 169) | Teks |
+| SPT Tahunan badan | - | 4 bulan setelah tahun pajak berakhir (Pasal 169) | Teks |
 
 Setor: PMK 81/2024 Pasal 94. Lapor: Pasal 171. Bila jatuh pada Sabtu, Minggu, libur nasional, pemilu, atau cuti bersama,
 mundur ke hari kerja berikutnya (Pasal 100 dan 173).
