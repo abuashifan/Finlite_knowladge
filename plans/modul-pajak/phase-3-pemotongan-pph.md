@@ -1,6 +1,6 @@
 # Fase 3: Pemotongan PPh 23 dan 4(2)
 
-**Status: selesai di branch 2026-12-30, menunggu merge.** Yang dibangun ada di bagian terakhir.
+**Status: ✅ live 2026-12-30** (backend PR 82, frontend PR 59). Yang dibangun ada di bagian terakhir.
 
 Ada dua arah, dan keduanya perlu.
 

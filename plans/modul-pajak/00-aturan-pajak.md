@@ -44,12 +44,13 @@ PMK 62/PMK.03/2022 Pasal 10. Yang berlaku: PMK 62/2022, diubah PMK 11/2025 Pasal
 | HJE | Harga jual eceran di titik serah agen, sudah termasuk PPN dan margin agen | Teks |
 | Harga jual sama dengan HJE | Selisih nol, PPN nol | Hasil rumus, Artikel |
 | Siapa yang memungut | Hanya yang sudah dikukuhkan PKP. Agen atau pangkalan bukan PKP tidak memungut | Teks |
+| Siapa yang melapor | Agen memungut dari pangkalan dan melaporkannya sebagai PPN Keluaran di Coretax agen | Pemilik produk |
 | Kode transaksi faktur | **05** (Lampiran huruf C) | Teks |
 | Isi faktur | Harga Jual = harga jual agen/pangkalan; DPP = selisihnya; PPN = hasil besaran tertentu | Teks |
 | Saat faktur dibuat | Saat penyerahan, atau saat pembayaran bila dibayar lebih dulu | Teks |
 | Pajak masukan agen/pangkalan | **Tidak dapat dikreditkan** (Pasal 9 ayat 2) | Teks |
 | Bagian subsidi | PPN dibayar pemerintah; fakturnya urusan Badan Usaha, bukan agen | Teks |
-| Pembulatan | Contoh resmi 2022 membulatkan ke bawah (Rp68.001); contoh Ortax 2025 Rp68.002. PER-11/PJ/2025 Pasal 129 menyebut ke rupiah terdekat | **Periksa** di Coretax |
+| Pembulatan | Contoh resmi 2022 membulatkan ke bawah (Rp68.001); contoh Ortax 2025 Rp68.002; PER-11/PJ/2025 Pasal 129 ke rupiah terdekat. **Finlite: pembulatan biasa, dua angka di belakang koma** (Rp68.001,98), diputuskan pemilik produk 2026-12-30. Bisa direvisi | Keputusan pemilik |
 | Ongkos angkut yang ditagih agen ke pangkalan | Aturan umumnya bagian dari Harga Jual, tetapi Harga Jual Agen LPG ditetapkan "pada titik serah Agen" (Pasal 1 angka 11). Apakah ongkos setelah titik serah ikut dihitung, belum jelas | **Periksa** ke konsultan |
 | PMK 53/2025 | Tidak mengubah aturan LPG. Yang diubah hanya Pasal 20 PMK 11/2025, tentang PMK 81/2024 | Teks |
 
@@ -121,6 +122,8 @@ Sumber: [Ortax PPh 23](https://ortax.org/ketentuan-pph-23-atas-sewa-mesin-kendar
 |---|---|---|---|
 | PPh 21, 22, 23, 25, 26, 4(2) | Tanggal 15 bulan berikutnya | 20 hari setelah masa pajak berakhir | Teks |
 | PPN | Akhir bulan berikutnya, sebelum lapor | Akhir bulan berikutnya | Teks |
+| SPT Tahunan orang pribadi | - | 3 bulan setelah tahun pajak berakhir (Pasal 169) | Teks |
+| SPT Tahunan badan | - | 4 bulan setelah tahun pajak berakhir (Pasal 169) | Teks |
 
 Setor: PMK 81/2024 Pasal 94. Lapor: Pasal 171. Bila jatuh pada Sabtu, Minggu, libur nasional, pemilu, atau cuti bersama,
 mundur ke hari kerja berikutnya (Pasal 100 dan 173).

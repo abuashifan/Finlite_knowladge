@@ -12,8 +12,8 @@ Status: ⬜ belum · 🔄 dikerjakan · ⏸️ menunggu · ✅ selesai dan sudah
 | - | Laporan selisih PPN dan PPh, alasan faktur tanpa PPN (paket inti) | ✅ live 2026-12-29 | [PR 78](https://github.com/abuashifan/laravel_backend/pull/78) | [PR 55](https://github.com/abuashifan/react_frontend/pull/55) | ⬜ |
 | 1 | PPN LPG 3 kg | ✅ live 2026-12-29 | [PR 75](https://github.com/abuashifan/laravel_backend/pull/75) | [PR 53](https://github.com/abuashifan/react_frontend/pull/53) | ⬜ |
 | 2 | PPh final UMKM | ✅ live 2026-12-30 | [PR 81](https://github.com/abuashifan/laravel_backend/pull/81) | [PR 58](https://github.com/abuashifan/react_frontend/pull/58) | ⬜ |
-| 3 | Pemotongan PPh 23 dan 4(2) | 🔄 selesai di branch, menunggu merge | - | - | ⬜ |
-| 4 | Kalender dan ekspor Coretax | ⬜ | - | - | ⬜ |
+| 3 | Pemotongan PPh 23 dan 4(2) | ✅ live 2026-12-30 | [PR 82](https://github.com/abuashifan/laravel_backend/pull/82) | [PR 59](https://github.com/abuashifan/react_frontend/pull/59) | ⬜ |
+| 4 | Kalender dan ekspor Coretax | ✅ kalender live 2026-12-30, ekspor ⏸️ menunggu template | [PR 83](https://github.com/abuashifan/laravel_backend/pull/83) | [PR 60](https://github.com/abuashifan/react_frontend/pull/60) | ⬜ |
 | 5 | PPh Badan, 25, 29 | ⬜ | - | - | ⬜ |
 | 6 | PPh 21 | ⬜ | - | - | ⬜ |
 
@@ -41,7 +41,9 @@ Status: ⬜ belum · 🔄 dikerjakan · ⏸️ menunggu · ✅ selesai dan sudah
 ## Fase 1: PPN LPG 3 kg
 
 - [x] Kode faktur, pangkalan bukan PKP, dan PMK 53/2025 sudah dicek (2026-12-29)
-- [ ] Pembulatan Coretax dan ongkos angkut dicek. Pembulatan butuh angka dari satu faktur pajak LPG asli (jumlah tabung, harga jual, HJE, DPP, PPN); identitas ditutup
+- [x] Pembulatan PPN LPG: dibulatkan biasa, dua angka di belakang koma (pemilik produk, 2026-12-30), boleh direvisi
+- [x] Alur: agen memungut dari pangkalan dan melaporkan di Coretax agen (dipastikan pemilik produk 2026-12-30)
+- [ ] Ongkos angkut yang ditagih agen: ikut dasar PPN atau tidak (konsultan)
 - [x] Skema `margin_included` pada pajak
 - [x] Pajak "PPN LPG 3 kg" di daftar tarif, langsung bisa dipilih di produk
 - [x] Jenis PPN sepenuhnya ditentukan produk, tidak lagi dipilih di dokumen atau Pengaturan
@@ -77,8 +79,13 @@ Status: ⬜ belum · 🔄 dikerjakan · ⏸️ menunggu · ✅ selesai dan sudah
 
 ## Fase 4: Kalender dan Coretax
 
+- [x] Kalender per masa pajak: tenggat, status, dan hari libur 2026-2027 dari data
+- [x] Pengingat di Dashboard
+- [x] Setoran semua PPh dan tanda sudah lapor di satu layar
+- [x] Pemeriksaan kelengkapan data bukti potong
+- [x] Diuji otomatis dan dicoba di browser (butir di atas)
+- [ ] Hari libur 2028 (setelah SKB-nya terbit)
 - [ ] Template XML terbaru tersimpan sebagai berkas uji
-- [ ] Kalender dan pengingat
 - [ ] Ekspor XML bukti potong unifikasi dengan pemeriksaan data
 - [ ] Berkas diterima Coretax sungguhan
 
@@ -102,6 +109,8 @@ Status: ⬜ belum · 🔄 dikerjakan · ⏸️ menunggu · ✅ selesai dan sudah
 
 | Tanggal | Catatan |
 |---|---|
+| 2026-12-30 | Pembulatan PPN LPG 3 kg diganti dari ke bawah (rupiah penuh) menjadi pembulatan biasa dua angka di belakang koma. |
+| 2026-12-30 | Fase 3 live. Fase 4 dikerjakan tanpa ekspor XML: kalender, pengingat, setor dan lapor, serta kelengkapan data. Ekspor menunggu template dari pemilik produk. |
 | 2026-12-30 | Fase 3 dikerjakan di backend dan frontend. Kedua contoh di rencana lulus sebagai tes dan dicoba di browser dengan Postgres, termasuk posting, setoran, dan pembatalan bersamaan. |
 | 2026-12-30 | Fase 2 dikerjakan di backend dan frontend. Contoh resmi PP 55/2022 (Tuan R) dan PMK 164/2023 (Nyonya L) lulus sebagai tes. Dicoba di browser dengan Postgres, termasuk posting dan setoran bersamaan. |
 | 2026-12-30 | Aturan Fase 2-6 dicocokkan dengan naskah resmi. Yang masih "Periksa": pembulatan dan ongkos angkut LPG, retur pada omzet UMKM, PPN dalam dasar PPh 23 sewa, evaluasi tarif konstruksi. Template XML Coretax belum diunduh. |
