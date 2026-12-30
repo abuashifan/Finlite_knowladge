@@ -52,7 +52,9 @@ Status: ⬜ belum · 🔄 dikerjakan · ⏸️ menunggu · ✅ selesai dan sudah
 - [x] Laporan PPN dan e-Faktur (kode 05; faktur campuran menjadi dua baris)
 - [x] Contoh hitungan lulus sebagai tes, dicoba di browser
 - [x] Retur mengurangi laporan PPN Keluaran di bulan barang dikembalikan (live 2026-12-30, backend PR 79, frontend PR 56)
-- [ ] Retur pembelian mengurangi laporan PPN Masukan (ditemukan 2026-12-29, belum dikerjakan)
+- [ ] Retur pembelian mengurangi laporan PPN Masukan di bulan barang dikembalikan (selesai di branch 2026-12-30, menunggu merge)
+- [ ] Retur dari Penerimaan Barang bernilai nol, jadi tidak mengurangi utang maupun PPN Masukan bila penerimaannya sudah ditagih sebagian (ditemukan 2026-12-30, menunggu keputusan)
+- [ ] DPP di laporan PPN Masukan ikut menghitung barang tanpa PPN bila satu tagihan campuran; PPN-nya sudah benar (ditemukan 2026-12-30, belum dikerjakan)
 - [ ] LPG 3 kg di Finlite Kasir (belum diputuskan apakah pangkalan memakai Kasir)
 
 ## Fase 2: PPh final UMKM

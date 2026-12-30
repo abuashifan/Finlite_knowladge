@@ -16,6 +16,7 @@ pakai itu untuk mengubah baris "Artikel" dan "Periksa" menjadi "Teks".
 | Uang muka | Faktur pajak dibuat saat pembayaran diterima, walau barang belum dikirim (UU PPN Pasal 13 ayat 1a, PER-11/2025 Pasal 31) | DJP |
 | Terlambat atau tidak membuat faktur | Denda 1% dari DPP, di luar PPN yang ditagih | Artikel |
 | Retur | Mengurangi pajak keluaran penjual saat barang dikembalikan, lewat nota retur elektronik yang dibuat pembeli pada saat itu juga. Nota yang tidak dibuat, tidak lengkap, terlambat, atau tidak disampaikan berarti retur dianggap tidak terjadi (PMK 81/2024 Pasal 286-288) | Teks |
+| Retur bagi pembeli | Mengurangi Pajak Masukan yang sudah dikreditkan. PPN yang tidak dikreditkan mengurangi biaya atau harga pokok (PMK 81/2024 Pasal 286 ayat 1) | Teks |
 | Retur yang diganti barang sama | Dianggap bukan retur (PMK 81/2024 Pasal 286 ayat 4) | Teks |
 | Biaya yang ditagih penjual, termasuk ongkos kirim | Bagian dari Harga Jual, jadi ikut kena PPN: "semua biaya yang diminta ... karena penyerahan Barang Kena Pajak" (UU PPN Pasal 1 angka 18) | Teks |
 
