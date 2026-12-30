@@ -11,7 +11,7 @@ Status: ⬜ belum · 🔄 dikerjakan · ⏸️ menunggu · ✅ selesai dan sudah
 | 0 | Fondasi add-on | ✅ live 2026-12-29 | [PR 77](https://github.com/abuashifan/laravel_backend/pull/77) | [PR 54](https://github.com/abuashifan/react_frontend/pull/54) | tidak perlu |
 | - | Laporan selisih PPN dan PPh, alasan faktur tanpa PPN (paket inti) | ✅ live 2026-12-29 | [PR 78](https://github.com/abuashifan/laravel_backend/pull/78) | [PR 55](https://github.com/abuashifan/react_frontend/pull/55) | ⬜ |
 | 1 | PPN LPG 3 kg | ✅ live 2026-12-29 | [PR 75](https://github.com/abuashifan/laravel_backend/pull/75) | [PR 53](https://github.com/abuashifan/react_frontend/pull/53) | ⬜ |
-| 2 | PPh final UMKM | 🔄 selesai di branch, menunggu merge | - | - | ⬜ |
+| 2 | PPh final UMKM | ✅ live 2026-12-30 | [PR 81](https://github.com/abuashifan/laravel_backend/pull/81) | [PR 58](https://github.com/abuashifan/react_frontend/pull/58) | ⬜ |
 | 3 | Pemotongan PPh 23 dan 4(2) | ⬜ | - | - | ⬜ |
 | 4 | Kalender dan ekspor Coretax | ⬜ | - | - | ⬜ |
 | 5 | PPh Badan, 25, 29 | ⬜ | - | - | ⬜ |
