@@ -6,7 +6,8 @@ Dikumpulkan 2026-12-29. **Bukan nasihat pajak.** Kolom "Kepastian":
 - **Artikel**: dari media atau situs pajak, belum dicocokkan ke naskah.
 - **Periksa**: belum ada sumber yang cukup, wajib dipastikan sebelum fasenya dikerjakan.
 
-Situs pajak.go.id menolak dibaca otomatis dari lingkungan kerja ini, jadi naskahnya perlu dibuka manual.
+Naskah resmi dari JDIH Kemenkeu sekarang tersimpan di [`reference/peraturan/`](../../reference/peraturan/README.md);
+pakai itu untuk mengubah baris "Artikel" dan "Periksa" menjadi "Teks".
 
 ## Faktur pajak PKP
 
@@ -14,7 +15,9 @@ Situs pajak.go.id menolak dibaca otomatis dari lingkungan kerja ini, jadi naskah
 |---|---|---|
 | Uang muka | Faktur pajak dibuat saat pembayaran diterima, walau barang belum dikirim (UU PPN Pasal 13 ayat 1a, PER-11/2025 Pasal 31) | DJP |
 | Terlambat atau tidak membuat faktur | Denda 1% dari DPP, di luar PPN yang ditagih | Artikel |
-| Retur | Dikurangkan di masa pajak saat barang dikembalikan, lewat nota retur elektronik yang dibuat pembeli di Coretax. Nota yang tidak dibuat atau tidak disampaikan dianggap tidak ada retur (PMK 81/2024 Pasal 286-290) | Artikel |
+| Retur | Mengurangi pajak keluaran penjual saat barang dikembalikan, lewat nota retur elektronik yang dibuat pembeli pada saat itu juga. Nota yang tidak dibuat, tidak lengkap, terlambat, atau tidak disampaikan berarti retur dianggap tidak terjadi (PMK 81/2024 Pasal 286-288) | Teks |
+| Retur yang diganti barang sama | Dianggap bukan retur (PMK 81/2024 Pasal 286 ayat 4) | Teks |
+| Biaya yang ditagih penjual, termasuk ongkos kirim | Bagian dari Harga Jual, jadi ikut kena PPN: "semua biaya yang diminta ... karena penyerahan Barang Kena Pajak" (UU PPN Pasal 1 angka 18) | Teks |
 
 Finlite menghitung PPN saat faktur penjualan dibuat, belum saat uang muka diterima.
 
@@ -44,7 +47,7 @@ PMK 62/PMK.03/2022 Pasal 10. Yang berlaku: PMK 62/2022, diubah PMK 11/2025 Pasal
 | Pajak masukan agen/pangkalan | **Tidak dapat dikreditkan** (Pasal 9 ayat 2) | Teks |
 | Bagian subsidi | PPN dibayar pemerintah; fakturnya urusan Badan Usaha, bukan agen | Teks |
 | Pembulatan | Contoh resmi 2022 membulatkan ke bawah (Rp68.001); contoh Ortax 2025 Rp68.002 | **Periksa** di Coretax |
-| Perlakuan pajak ongkos angkut agen | - | **Periksa** |
+| Ongkos angkut yang ditagih agen ke pangkalan | Aturan umumnya bagian dari Harga Jual, tetapi Harga Jual Agen LPG ditetapkan "pada titik serah Agen" (Pasal 1 angka 11). Apakah ongkos setelah titik serah ikut dihitung, belum jelas | **Periksa** ke konsultan |
 | PMK 53/2025 | Tidak mengubah aturan LPG | Artikel (dibaca dari salinan) |
 
 Sumber: [PMK 62/2022, JDIH Kemenkeu](https://jdih.kemenkeu.go.id/dok/62-pmk-03-2022/summary),
@@ -58,26 +61,34 @@ PP 20/2026 mengubah PP 55/2022, berlaku sejak 22 April 2026.
 
 | Aturan | Isi | Kepastian |
 |---|---|---|
-| Tarif | 0,5% dari omzet bulanan | Artikel |
-| Batas omzet | Rp4,8 miliar setahun; digabung suami, istri, dan semua PT perorangan milik mereka | Artikel (2 sumber) |
-| Yang boleh (baru) | Orang pribadi, PT perorangan, koperasi (4 tahun pajak) | Artikel (2 sumber) |
-| CV, firma, PT biasa, BUMDes | Tidak boleh untuk yang baru. Yang sudah memakai hanya menghabiskan sisa jangka waktu lama (CV/firma 4 tahun, PT 3 tahun) | Artikel (2 sumber) |
-| Bebas Rp500 juta pertama | Hanya orang pribadi, per tahun pajak | Artikel |
-| Omzet lewat batas di tengah tahun | Tetap 0,5% sampai akhir tahun itu, tarif umum mulai tahun berikutnya | Artikel |
-| Dasar omzet | Sebelum dikurangi diskon dan potongan | Artikel |
-| Perlakuan retur, jangka waktu PT perorangan | - | **Periksa** |
+| Tarif | 0,5% dari omzet setiap bulan (PP 20/2026 Pasal 56 ayat 2, PP 55/2022 Pasal 60 ayat 1) | Teks |
+| Yang boleh | Orang pribadi, PT perorangan, dan koperasi dengan omzet sampai Rp4,8 miliar setahun (Pasal 57 ayat 1) | Teks |
+| Jangka waktu | Koperasi 4 tahun pajak sejak terdaftar (Pasal 57 ayat 2 huruf f). Orang pribadi dan PT perorangan tidak dibatasi lagi, karena Pasal 59 dihapus | Teks |
+| CV, firma, PT biasa, BUMDes | Tidak termasuk lagi. Yang jangka waktu lamanya belum habis boleh meneruskan sampai habis (Pasal II angka 1 huruf e). Jangka waktu lama (PP 55/2022 Pasal 59): CV, firma, dan BUMDes 4 tahun, PT 3 tahun | Teks |
+| Cara menghitung batas Rp4,8 miliar | Seluruh omzet **tahun sebelumnya**: usaha dan pekerjaan bebas, yang final maupun tidak, termasuk dari luar negeri (Pasal 58 ayat 1) | Teks |
+| Omzet yang digabung | Suami dan istri, ditambah semua PT perorangan yang mereka dirikan (Pasal 58 ayat 2-3) | Teks |
+| Pekerjaan bebas | Tidak boleh: dokter, akuntan, konsultan, pembuat konten, agen asuransi, dan sejenisnya. PT perorangan milik mereka untuk jasa sejenis juga tidak (Pasal 56 ayat 3-4, Pasal 57 ayat 2 huruf b) | Teks |
+| Bebas Rp500 juta pertama | Hanya orang pribadi, dihitung kumulatif sejak awal tahun pajak (PP 55/2022 Pasal 60 ayat 2-3) | Teks |
+| Omzet lewat batas di tengah tahun | Tetap 0,5% sampai akhir tahun itu, tarif umum mulai tahun berikutnya (PP 55/2022 Pasal 61) | Teks |
+| Dasar omzet | Sebelum dikurangi potongan penjualan, potongan tunai, dan potongan sejenis (PP 55/2022 Pasal 60 ayat 4) | Teks |
+| Perlakuan retur | Pasal 60 hanya menyebut potongan, tidak menyebut retur | **Periksa** |
 | Setor | Tanggal 15 bulan berikutnya, KAP-KJS 411128-420 | Artikel |
 
-Sumber: [OnlinePajak](https://www.online-pajak.com/tentang-pph-final/pph-final-umkm-2026-diperpanjang/),
-[Smartlegal](https://smartlegal.id/legal-check-up/2026/06/09/pph-final-umkm-direvisi-pt-cv-dicoret-dari-fasilitas-05/),
-[Kompas](https://money.kompas.com/read/2026/05/31/091202726/aturan-pph-final-umkm-05-persen-direvisi-ini-wajib-pajak-yang-berhak?page=all).
-Naskah: [PP 20/2026](https://www.pajak.go.id/sites/default/files/2026-06/Peraturan%20Pemerintah%20nomor%2020%20Tahun%202026.pdf) (buka manual).
+Peralihan (PP 20/2026 Pasal II): orang pribadi dan PT perorangan yang sekarang memakai 0,5% tetapi kena larangan pekerjaan
+bebas atau penggabungan omzet, hanya boleh meneruskan sampai akhir tahun pajak 2026.
+
+Naskah: [PP 20/2026](../../reference/peraturan/naskah/pp/pp-20-tahun-2026.md),
+[PP 55/2022](../../reference/peraturan/naskah/pp/pp-55-tahun-2022.md) (hasil pindai, angka dicocokkan dengan bunyi hurufnya).
+Artikel: [OnlinePajak](https://www.online-pajak.com/tentang-pph-final/pph-final-umkm-2026-diperpanjang/),
+[Smartlegal](https://smartlegal.id/legal-check-up/2026/06/09/pph-final-umkm-direvisi-pt-cv-dicoret-dari-fasilitas-05/).
 
 ## Pemotongan PPh
 
 | Aturan | Isi | Kepastian |
 |---|---|---|
 | PPh 23 jasa dan sewa selain tanah/bangunan | 2% dari jumlah bruto | Artikel, materi DJP |
+| PPh 22 pembelian LPG oleh agen | 0,3% dari harga sebelum PPN, dipungut penjual, final bagi agen (PMK 81/2024 Pasal 218 dan 225 ayat 2) | Teks |
+| Jasa pengangkutan/ekspedisi | Termasuk jasa yang dipotong PPh 23, kecuali yang diatur Pasal 15 UU PPh (PMK 141/2015 Pasal 1 ayat 6 huruf ba) | Teks |
 | PPh 23 lain (dividen, bunga, royalti) | 15% | Materi DJP |
 | Penerima tanpa NPWP (PPh 23) | Tarif dua kali lipat | Artikel, materi DJP |
 | Dasar tidak termasuk PPN | - | **Periksa** |
