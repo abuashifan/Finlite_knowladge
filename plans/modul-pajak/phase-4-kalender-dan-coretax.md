@@ -1,7 +1,7 @@
 # Fase 4: Kalender pajak dan ekspor Coretax
 
 **Status: butir 1, 2, dan 4 ✅ live 2026-12-30 (backend PR 83, frontend PR 60). Butir 3 untuk
-bukti potong unifikasi sudah dikerjakan 2026-12-30, belum dicoba di Coretax sungguhan. Butir 5 belum.** Yang dibangun ada di bagian terakhir.
+bukti potong unifikasi live 2026-12-30 (backend PR 85, frontend PR 62), belum dicoba di Coretax sungguhan. Butir 5 belum.** Yang dibangun ada di bagian terakhir.
 
 1. **Kalender**: kewajiban per masa pajak dengan status belum dihitung, siap setor, sudah setor, sudah lapor,
    dan pengingat menjelang tenggat. Hari libur diambil dari data, bukan ditulis di kode.
