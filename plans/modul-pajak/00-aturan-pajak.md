@@ -103,6 +103,8 @@ Artikel: [OnlinePajak](https://www.online-pajak.com/tentang-pph-final/pph-final-
 | Penerima tanpa NPWP (PPh 23) | Tarif 100% lebih tinggi, jadi 4% atau 30% (UU PPh Pasal 23 ayat 1a) | Teks |
 | Dasar PPh 23 jasa | Jumlah bruto **tidak termasuk PPN** (PMK 141/2015 Pasal 1 ayat 1) | Teks |
 | Bagian tagihan yang tidak dihitung | Gaji tenaga kerja, pembelian barang, dan talangan ke pihak ketiga, bila ada buktinya. Tanpa bukti, dasarnya seluruh pembayaran (PMK 141/2015 Pasal 1 ayat 3-5) | Teks |
+| Dipotong dari UMKM pemakai 0,5% | 0,5% final bila penjual memberi salinan Surat Keterangan; tanpa itu memakai tarif biasa (PMK 164/2023 Pasal 8) | Teks |
+| Batas setor PPh 23 dan 4(2) | Tanggal 15 bulan berikutnya (PMK 81/2024 Pasal 94 ayat 2) | Teks |
 | Dasar PPh 23 sewa | Naskah yang ada hanya menulis "jumlah bruto". Tidak termasuk PPN tertulis untuk jasa saja | **Periksa** ke konsultan |
 | Kapan PPh 23 dipotong | Akhir bulan dibayarkan, disediakan untuk dibayarkan, atau jatuh tempo, mana yang lebih dulu (PP 94/2010 Pasal 15 ayat 3) | Teks |
 | Sewa tanah/bangunan | PPh final 4(2), 10% dari jumlah bruto (PP 34/2017 Pasal 4) | Teks |
