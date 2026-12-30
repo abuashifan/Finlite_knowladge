@@ -13,6 +13,8 @@ Pemilik produk akan membuka situs DJP dan memberikan templatenya sendiri. Yang d
 
 ## Yang harus dipastikan sebelum mulai
 
+- Hasil pencarian format di internet: [format-impor-coretax.md](format-impor-coretax.md). Faktur keluaran sudah lengkap,
+  bukti potong belum.
 - Template XML terbaru diunduh manual dari situs DJP dan disimpan sebagai berkas uji.
 - Hasil ekspor dicoba oleh pemilik akun Coretax sungguhan. **Tanpa itu fase ini tidak boleh dinyatakan
   selesai**, karena format hanya bisa dibuktikan oleh Coretax sendiri.
