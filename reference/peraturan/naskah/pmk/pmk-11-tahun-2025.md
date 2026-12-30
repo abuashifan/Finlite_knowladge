@@ -64,6 +64,7 @@ pada tanggal 4 Februari 2025.
 - Lampiran Hal 30-31
 
 ## Naskah
+> **Yang sudah berubah.** diubah oleh PMK 53 TAHUN 2025: Pasal 20.
 
 PERATURAN MENTERI KEUANGAN REPUBLIK INDONESIA
 NOMOR 11 TAHUN 2025
@@ -1369,6 +1370,7 @@ Emas Perhiasan yang dimaksudkan untuk
 Menghasilkan Emas Perhiasan.
 
 ### Pasal 20
+> **Pasal ini diubah** oleh [PMK 53 TAHUN 2025](../pmk/pmk-53-tahun-2025.md), ditetapkan 2025-07-25. Bunyi terbarunya ada di sana.
 Beberapa ketentuan dalam Peraturan Menteri Keuangan
 Nomor 81 Tahun 2024 tentang Ketentuan Perpajakan dalam
 Rangka Pelaksanaan Sistem Inti Administrasi Perpajakan

@@ -22,6 +22,7 @@ hasil_pindai: tidak
 - Dicabut sebagian dengan PP 55 TAHUN 2022: Penyesuaian Pengaturan di Bidang Pajak Penghasilan
 
 ## Naskah
+> **Yang sudah berubah.** diubah oleh PP 45 TAHUN 2019: Pasal 29-30; disisipkan oleh PP 45 TAHUN 2019: Pasal 29A, 29C; diubah oleh PP 9 TAHUN 2021: Pasal 1; disisipkan oleh PP 9 TAHUN 2021: Pasal 2A; dicabut oleh PP 55 TAHUN 2022: Pasal 2A; PP 45 TAHUN 2019 juga mengubah peraturan ini, belum terurai: 1. Ketentuan Bab VIII diubah sehingga berbunyi sebagai, cek manual.
 
 
 PERATURAN PEMERINTAH REPUBLIK INDONESIA
@@ -45,6 +46,7 @@ Menetapkan : PERATURAN PEMERINTAH REPUBLIK INDONESIA TENTANG PENGHITUNGAN PENGHA
 ## BAB I
 KETENTUAN UMUM
 ### Pasal 1
+> **Pasal ini diubah** oleh [PP 9 TAHUN 2021](../pp/pp-9-tahun-2021.md), ditetapkan 2021-02-02. Bunyi terbarunya ada di sana.
 Dalam Peraturan Pemerintah ini, yang dimaksud dengan:
 1. Undang-Undang Ketentuan Umum dan Tata Cara Perpajakan adalah Undang-Undang Nomor 6 Tahun 1983 tentang Ketentuan Umum dan Tata Cara Perpajakan sebagaimana telah beberapa kali diubah terakhir dengan Undang-Undang Nomor 16 Tahun 2009 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 5 Tahun 2008 Tentang Perubahan Keempat atas Undang-Undang Nomor 6 Tahun 1983 tentang Ketentuan Umum dan Tata Cara Perpajakan.
 2. Undang-Undang Pajak Penghasilan adalah Undang-Undang Nomor 7 Tahun 1983 tentang Pajak Penghasilan sebagaimana telah beberapa kali diubah terakhir dengan Undang-Undang Nomor 36 Tahun 2008 tentang Perubahan Keempat atas Undang-Undang Nomor 7 Tahun 1983 tentang Pajak Penghasilan.
@@ -196,9 +198,11 @@ c. mendapatkan dan tidak mendapatkan fasilitas perpajakan sebagaimana diatur dal
 FASILITAS PEMBEBASAN ATAU PENGURANGAN
 PAJAK PENGHASILAN BADAN DALAM RANGKA PENANAMAN MODAL
 ### Pasal 29
+> **Pasal ini diubah** oleh [PP 45 TAHUN 2019](../pp/pp-45-tahun-2019.md), ditetapkan 2019-06-25. Bunyi terbarunya ada di sana.
 (1) Kepada Wajib Pajak yang melakukan penanaman modal baru yang merupakan industri pionir, yang tidak mendapatkan fasilitas sebagaimana dimaksud dalam Pasal 31A Undang-Undang Pajak Penghasilan dapat diberikan fasilitas pembebasan atau pengurangan Pajak Penghasilan badan sebagaimana dimaksud dalam Pasal 18 ayat (5) Undang-Undang Nomor 25 Tahun 2007 tentang penanaman Modal.
 (2) Industri pionir sebagaimana dimaksud pada ayat (1) adalah industri yang memiliki keterkaitan yang luas, memberi nilai tambah dan ekstemalitas yang tinggi, memperkenalkan teknologi baru, Berta memiliki nilai strategis bagi perekonomian nasional.
 ### Pasal 30
+> **Pasal ini diubah** oleh [PP 45 TAHUN 2019](../pp/pp-45-tahun-2019.md), ditetapkan 2019-06-25. Bunyi terbarunya ada di sana.
 Ketentuan mengenai pemberian fasilitas pembebasan atau pengurangan Pajak Penghasilan badan sebagaimana dimaksud dalam Pasal 29 diatur dengan Peraturan Menteri Keuangan.
 ## BAB IX
 KETENTUAN LAIN-LAIN

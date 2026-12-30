@@ -15,6 +15,7 @@ hasil_pindai: tidak
 # UU 34 TAHUN 1954: Pemakaian Gelar "Akuntan" ("Accontant")
 
 ## Naskah
+> **Yang sudah berubah.** dicabut oleh UU 5 TAHUN 2011: Pasal 4-5.
 
 
 UNDANG-UNDANG REPUBLIK INDONESIA
@@ -46,8 +47,10 @@ b. ijazah yang diterima sesudah lulus dalam sesuatu ujian lain yang menurut pend
 (3) Menteri Keuangan berhak memberi tugas lain kepada panitia tersebut dalam ayat 1 untuk menjamin kesempurnaan urusan akuntansi c.q. untuk mengatur lebih lanjut urusan akuntansi.
 (4) Tiap-tiap akuntan berijazah mendaftarkan nama untuk dimuat dalam suatu register negara yang diadakan oleh Kementerian Keuangan.
 ### Pasal 4
+> **Pasal ini dicabut** oleh [UU 5 TAHUN 2011](../uu/uu-5-tahun-2011.md), ditetapkan 2011-05-03.
 Menjalankan pekerjaan akuntan dengan memakai nama "kantor akuntan" ("accountantskantoor"), "biro akuntan" (Accountantsbureau") atau nama lain yang memuat perkataan "akuntan" ("accountant") atau "akuntansi" ("accountancy") hanya diijinkan jika pimpinan kantor atau biro tersebut dipegang oleh seorang atau beberapa orang akuntan.
 ### Pasal 5
+> **Pasal ini dicabut** oleh [UU 5 TAHUN 2011](../uu/uu-5-tahun-2011.md), ditetapkan 2011-05-03.
 (1) Barang siapa yang melanggar ketentuan yang tercantum didalam pasal 4 dihukum dengan hukuman kurungan selama-lamanya dua bulan atau denda setinggi-tingginya sepuluh ribu rupiah.
 (2) Perbuatan termaktub dalam ayat 1 adalah pelanggaran.
 ### Pasal 6

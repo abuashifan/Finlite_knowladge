@@ -28,6 +28,7 @@ hasil_pindai: ya
 - Diubah dengan PP 20 TAHUN 2026: Perubahan atas Peraturan Pemerintah Nomor 55 Tahun 2022 tentang Penyesuaian Pengaturan di Bidang Pajak Penghasilan
 
 ## Naskah
+> **Yang sudah berubah.** disisipkan oleh PP 20 TAHUN 2026: Pasal 20A; diubah oleh PP 20 TAHUN 2026: Pasal 56-58; dihapus oleh PP 20 TAHUN 2026: Pasal 59; PP 20 TAHUN 2026 juga mengubah peraturan ini, belum terurai: 1. Setelah Bagian Ketiga Bab IV ditambahkan 1 (satu) bagian, yakni Bagian Keempa, cek manual.
 
 REP1IBUK INDONESIA
 
@@ -2202,6 +2203,7 @@ YANG DITERIMA ATAU DIPEROLEH WAJIB PAJAK
 YANG MEMILIKI PEREDARAN BRUTO TERTENTU
 
 ### Pasal 56
+> **Pasal ini diubah** oleh [PP 20 TAHUN 2026](../pp/pp-20-tahun-2026.md), ditetapkan 2026-04-22. Bunyi terbarunya ada di sana.
 
 (1) Atas penghasilan dari usaha yang diterima atau diperoleh
 Wqiib Pajak dalam negeri yang memiliki peredaran bruto
@@ -2251,6 +2253,7 @@ k. distributor perusahaan pemasaran bedenjang atau
 penjualan langsung dan kegiatan sejenis lainnya.
 
 ### Pasal 57
+> **Pasal ini diubah** oleh [PP 20 TAHUN 2026](../pp/pp-20-tahun-2026.md), ditetapkan 2026-04-22. Bunyi terbarunya ada di sana.
 
 (U Wajib Pajak dalam negeri yang memiliki peredaran bruto
 tertentu yang dikenai Pajak Penghasilan bersifat linal
@@ -2309,6 +2312,7 @@ sebagaimana dimaksud pada ayat (3) diatur dalam
 Peraturan Menteri.
 
 ### Pasal 58
+> **Pasal ini diubah** oleh [PP 20 TAHUN 2026](../pp/pp-20-tahun-2026.md), ditetapkan 2026-04-22. Bunyi terbarunya ada di sana.
 
 (1) Besarnya peredaran bruto tertentu sebagaimana
 dimaksud dalam Pasal 57 ayat (1) merupakan jumlah
@@ -2334,6 +2338,7 @@ ditentukan berdasarkan penggabungan peredaran bruto
 usaha dari suami dan istri.
 
 ### Pasal 59
+> **Pasal ini dihapus** oleh [PP 20 TAHUN 2026](../pp/pp-20-tahun-2026.md), ditetapkan 2026-04-22.
 
 (1) Jangka waktu tertentu pengenaan Pajak Penghasilan yang
 bersifat final sebagaimana dimaksud dalam Pasal 56 ayat

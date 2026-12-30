@@ -69,6 +69,7 @@ pada tanggal 28 Desember 2023.
 - Lampiran hal 23-76.
 
 ## Naskah
+> **Yang sudah berubah.** diubah oleh PMK 45 TAHUN 2025: Lampiran.
 
 MENTERIKEUANGAN
 REPUBLIK INDONESIA

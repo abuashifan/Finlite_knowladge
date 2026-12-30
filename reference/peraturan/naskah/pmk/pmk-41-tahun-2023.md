@@ -56,6 +56,7 @@ tanggal 13 April 2023.
 - Lampiran: halaman 8-10.
 
 ## Naskah
+> **Yang sudah berubah.** diubah oleh PMK 11 TAHUN 2025: Pasal 3.
 
 MENTERIKEUANGAN
 REPUBLIK INDONES!A
@@ -227,6 +228,7 @@ ayat (2) dilakukan sesuai dengan ketentuan peraturan
 perundang-undangan di sektor keuangan.
 
 ### Pasal 3
+> **Pasal ini diubah** oleh [PMK 11 TAHUN 2025](../pmk/pmk-11-tahun-2025.md), ditetapkan 2025-02-04. Bunyi terbarunya ada di sana.
 (1) Pajak Pertambahan Nilai yang terutang atas
 penyerahan Agunan yang diambil alih sebagaimana
 dimaksud dalam Pasal 2 ayat (1) dipungut, disetor, dan

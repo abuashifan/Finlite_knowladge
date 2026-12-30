@@ -3,7 +3,7 @@ nomor: "PP 22 TAHUN 2014"
 judul: "Perubahan atas Peraturan Pemerintah Nomor 41 Tahun 2013 tentang Barang Kena Pajak yang Tergolong Mewah Berupa Kendaraan Bermotor yang Dikenai Pajak Penjualan atas Barang Mewah"
 jenis: "Peraturan Pemerintah"
 topik: ppn
-status: berlaku
+status: tidak berlaku
 ditetapkan: 2014-03-19
 berlaku_sejak: 2014-03-19
 sumber: https://jdih.kemenkeu.go.id/dok/pp-22-tahun-2014
@@ -19,6 +19,7 @@ hasil_pindai: tidak
 - Mengubah PP 41 TAHUN 2013: Barang Kena Pajak yang Tergolong Mewah Berupa Kendaraan Bermotor yang Dikenai Pajak Penjualan atas Barang Mewah
 
 ## Naskah
+> **Sudah tidak berlaku.** Karena: PP 73 TAHUN 2019. JDIH masih menulis "berlaku".
 
 
 PERATURAN PEMERINTAH REPUBLIK INDONESIA

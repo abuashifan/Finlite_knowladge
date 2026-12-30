@@ -105,6 +105,7 @@ pada tanggal 28 April 2023
 - Lampiran halaman 23 – 38
 
 ## Naskah
+> **Yang sudah berubah.** diubah oleh PMK 11 TAHUN 2025: Pasal 14-15; diubah oleh PMK 52 TAHUN 2025: Pasal 5.
 
 MENTER! KEUANGAN
 REPUBLIK INDONESIA
@@ -509,6 +510,7 @@ diperhitungkan sebagai pembayaran Pajak Penghasilan
 dalam tahun berjalan bagi Wajib Pajak yang dipungut.
 
 ### Pasal 5
+> **Pasal ini diubah** oleh [PMK 52 TAHUN 2025](../pmk/pmk-52-tahun-2025.md), ditetapkan 2025-07-25. Bunyi terbarunya ada di sana.
 (1) Pemungutan Pajak Penghasilan Pasal 22 sebagaimana
 dimaksud dalam Pasal 2 ayat (4) tidak dilakukan atas
 penjualan Emas Perhiasan atau emas batangan
@@ -768,6 +770,7 @@ dalam ketentuan peraturan perundang-undangan
 di bidang perpajakan.
 
 ### Pasal 14
+> **Pasal ini diubah** oleh [PMK 11 TAHUN 2025](../pmk/pmk-11-tahun-2025.md), ditetapkan 2025-02-04. Bunyi terbarunya ada di sana.
 (1) Pengusaha Kena Pajak:
 a. Pabrikan Emas Perhiasan; dan
 b. Pedagang Emas Perhiasan,
@@ -911,6 +914,7 @@ sebelum dilakukan penyerahan dari pusat ke cabang
 atau sebaliknya dan/ atau penyerahan ani:arcabang.
 
 ### Pasal 15
+> **Pasal ini diubah** oleh [PMK 11 TAHUN 2025](../pmk/pmk-11-tahun-2025.md), ditetapkan 2025-02-04. Bunyi terbarunya ada di sana.
 (1) Dalam hal Pengusaha Kena Pajak Pabrikan Emas
 Perhiasan dan Pengusaha Kena Pajak Pedagang Emas
 Perhiasan sebagaimana dimaksud dalam

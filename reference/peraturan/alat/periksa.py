@@ -14,3 +14,14 @@ for f in sorted(glob.glob(OUT+'/naskah/*/*.md')):
 print('nomor tidak cocok',len(beda)); [print('  ',*b) for b in beda]
 print('pasal/kata sedikit',len(sedikit)); [print('  ',*b) for b in sedikit]
 print('ocr',ocr)
+
+# fakta yang sudah dicocokkan dengan mata ke naskahnya; harus tetap begitu setelah database diperbarui
+import csv
+ST={(r['peraturan'],r['pasal']):(r['status'],r['oleh']) for r in csv.DictReader(open(OUT+'/pasal.csv'))}
+FAKTA=[('PMK 81 TAHUN 2024','217','dihapus','PMK 54 TAHUN 2025'),('PMK 81 TAHUN 2024','343','dihapus','PMK 53 TAHUN 2025'),('PMK 81 TAHUN 2024','392','diubah','PMK 1 TAHUN 2026'),
+ ('PMK 81 TAHUN 2024','406A','disisipkan','PMK 1 TAHUN 2026'),('PMK 81 TAHUN 2024','286','berlaku',''),('PMK 81 TAHUN 2024','94','berlaku',''),('62/PMK.03/2022','5','diubah','PMK 11 TAHUN 2025'),
+ ('PP 55 TAHUN 2022','59','dihapus','PP 20 TAHUN 2026'),('PP 55 TAHUN 2022','56','diubah','PP 20 TAHUN 2026'),('PP 55 TAHUN 2022','60','berlaku',''),('18/PMK.03/2021','105','dicabut','PMK 15 TAHUN 2025')]
+salah=[(*f,ST.get(f[:2])) for f in FAKTA if ST.get(f[:2])!=f[2:]]
+print('fakta tidak cocok',len(salah)); [print('  ',*b) for b in salah]
+T=list(csv.DictReader(open(OUT+'/data/ter-pph21.csv')))
+print('TER', {k:sum(r['kategori']==k for r in T) for k in 'ABC'}, 'bersambung', all(a['sampai_dengan']==b['di_atas'] for a,b in zip(T,T[1:]) if a['kategori']==b['kategori']))

@@ -3,7 +3,7 @@ nomor: "PP 41 TAHUN 2005"
 judul: "Perubahan Keenam atas Peraturan Pemerintah Nomor 145 Tahun 2000 tentang Kelompok Barang Kena Pajak yang Tergolong Mewah yang Dikenakan Pajak Penjulanan atas Barang Mewah"
 jenis: "Peraturan Pemerintah"
 topik: ppn
-status: berlaku
+status: tidak berlaku
 ditetapkan: 2005-10-25
 berlaku_sejak: 2005-10-25
 sumber: https://jdih.kemenkeu.go.id/dok/pp-41tahun2005
@@ -21,6 +21,7 @@ hasil_pindai: tidak
 - Diubah dengan PP 12 TAHUN 2006: Perubahan Ketujuh atas Peraturan Pemerintah Nomor 145 Tahun 2000 tentang Kelompok Barang Kena Pajak yang Tergolong Mewah yang Dikenakan Pajak Penjualan atas Bar
 
 ## Naskah
+> **Sudah tidak berlaku.** Karena: PP 61 TAHUN 2020. JDIH masih menulis "berlaku".
 
 PERATURAN PEMERINTAH REPUBLIK INDONESIA
 NOMOR 41 TAHUN 2005

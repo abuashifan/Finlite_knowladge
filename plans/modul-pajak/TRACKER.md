@@ -89,7 +89,7 @@ Status: ⬜ belum · 🔄 dikerjakan · ⏸️ menunggu · ✅ selesai dan sudah
 
 ## Fase 6: PPh 21
 
-- [ ] Tabel TER dan PTKP terverifikasi
+- [x] Tabel TER dan PTKP diambil dari naskah resmi dan diuji (2026-12-30), belum dipakai aplikasi
 - [ ] Data karyawan dan impor penghasilan
 - [ ] Hitung bulanan dan masa terakhir
 - [ ] Jurnal, bukti potong, dan izin khusus data gaji
@@ -99,6 +99,7 @@ Status: ⬜ belum · 🔄 dikerjakan · ⏸️ menunggu · ✅ selesai dan sudah
 
 | Tanggal | Catatan |
 |---|---|
+| 2026-12-30 | Aturan Fase 2-6 dicocokkan dengan naskah resmi. Yang masih "Periksa": pembulatan dan ongkos angkut LPG, retur pada omzet UMKM, PPN dalam dasar PPh 23 sewa, evaluasi tarif konstruksi. Template XML Coretax belum diunduh. |
 | 2026-12-29 | Rencana dibuat. Belum ada kode untuk fase mana pun. Rumus PPN LPG dan contoh hitungan LPG diambil dari naskah resmi. |
 | 2026-12-29 | Pemilik produk menjawab empat pertanyaan pertama. Tagihan jasa ditunda untuk dibahas khusus. |
 | 2026-12-29 | Fase 1 dikerjakan di backend dan frontend, contoh resmi Rp68.001 dan Rp16 lulus sebagai tes. PPN pembelian perusahaan bukan PKP sekarang masuk harga pokok. Belum ada: LPG di Finlite Kasir, dan retur di laporan PPN Keluaran. |
