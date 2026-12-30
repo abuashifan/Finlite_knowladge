@@ -1,6 +1,7 @@
 # Format impor Coretax: yang sudah diketahui
 
-Dikumpulkan 2026-12-30 dari halaman pihak ketiga, **bukan dari berkas DJP**, dan belum pernah dicoba di Coretax.
+Faktur keluaran dikumpulkan 2026-12-30 dari halaman pihak ketiga, **bukan dari berkas DJP**. Bukti potong dari berkas DJP.
+Keduanya belum pernah dicoba di Coretax.
 Pakai sebagai bahan awal. Ekspor baru boleh disebut selesai setelah berkasnya diterima Coretax sungguhan.
 
 ## Faktur pajak keluaran: susunan lengkap sudah ditemukan
@@ -27,9 +28,21 @@ Sumber: [Sipajak](https://www.sipajak.com/post/format-xml-faktur-pajak-coretax) 
 [Indotaxnav](https://www.indotaxnav.id/artikel/cara-input-massal-faktur-keluaran-coretax) (template Excel v1.6.1),
 [Ortax, PPN LPG](https://ortax.org/subjek-pilihan/1/bagaimana-perlakuan-ppn-atas-penyerahan-lpg).
 
-## Bukti potong unifikasi (BPPU): susunannya belum ditemukan
+## Bukti potong unifikasi (BPPU): dari berkas DJP
 
-Tidak ada halaman yang memuat nama elemennya. Yang diketahui baru datanya: NPWP pemotong dan penerima, NITKU, masa pajak,
-fasilitas, kode objek pajak, DPP, tarif, dokumen referensi (jenis, nomor, tanggal), dan tanggal pemotongan.
-Yang dibutuhkan adalah berkas DJP bernama **BPU Excel to XML.xlsx**. Kode objek pajaknya sudah ada di
-naskah PER-11/PJ/2025.
+Pemilik produk memberikan `bppu.xml` dan "BPPU Excel to XML v.3" dari situs DJP (2026-12-30). Contoh XML-nya disimpan di
+`laravel_backend/tests/Fixtures/coretax/bppu.xml` dan dipakai tes. `BpuBulk` berisi `TIN` (NPWP pemotong, harus sama dengan
+yang login) dan `ListOfBpu` > `Bpu`, dengan urutan:
+
+| Elemen | Isi |
+|---|---|
+| `TaxPeriodMonth`, `TaxPeriodYear` | Masa pajak, mis. `1` dan `2025` |
+| `CounterpartTin` | NPWP/NIK penerima, 16 angka |
+| `IDPlaceOfBusinessActivityOfIncomeRecipient` | ID TKU penerima, 22 angka |
+| `TaxCertificate` | Fasilitas: `N/A`, `TaxExAr22`, `TaxExAr23`, `TaxExIntDep`, `TaxExIntPhtb`, `DTP`, `PP23` (surat keterangan UMKM), `ETC` |
+| `TaxObjectCode` | Kode objek pajak, mis. `24-104-56` (jasa angkutan) |
+| `TaxBase`, `Rate` | DPP dan tarif, desimal memakai titik. Tarif harus sama dengan kodenya kecuali memakai fasilitas |
+| `Document`, `DocumentNumber`, `DocumentDate` | Dokumen dasar: `PaymentProof`, `CommercialInvoice`, `Contract`, `TaxInvoice`, dan lain-lain. `TaxInvoice` harus cocok dengan faktur pajak yang terdaftar |
+| `IDPlaceOfBusinessActivity` | ID TKU pemotong, 22 angka |
+| `GovTreasurerOpt`, `SP2DNumber` | Hanya instansi pemerintah: `N/A` dan `xsi:nil="true"` |
+| `WithholdingDate` | Tanggal pemotongan, `YYYY-MM-DD`, tidak boleh sebelum masa pajaknya |
