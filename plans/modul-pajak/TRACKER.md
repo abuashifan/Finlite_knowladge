@@ -57,8 +57,8 @@ Status: ⬜ belum · 🔄 dikerjakan · ⏸️ menunggu · ✅ selesai dan sudah
 - [x] Retur pembelian mengurangi laporan PPN Masukan di bulan barang dikembalikan (live 2026-12-30, backend PR 80, frontend PR 57)
 - [ ] Retur dari Penerimaan Barang bernilai nol, jadi tidak mengurangi utang maupun PPN Masukan bila penerimaannya sudah ditagih sebagian (ditemukan 2026-12-30, menunggu keputusan)
 - [ ] DPP di laporan PPN Masukan ikut menghitung barang tanpa PPN bila satu tagihan campuran; PPN-nya sudah benar (ditemukan 2026-12-30, belum dikerjakan)
-- [x] Harga sudah termasuk PPN untuk barang ber-PPN biasa (diminta dan disetujui pemilik produk 2026-12-30; sudah dibuat dan diuji
-  di branch, menunggu merge). **Tidak melekat di produk.**
+- [x] Harga sudah termasuk PPN untuk barang ber-PPN biasa (diminta dan disetujui pemilik produk 2026-12-30, live 2026-12-30, backend
+  PR 84, frontend PR 61). **Tidak melekat di produk.**
   - Penentunya dokumen: setelah "Kena PPN" dicentang ada pilihan harga belum atau sudah termasuk PPN, satu untuk seluruh dokumen,
     bisa diubah sampai diposting. Berlaku di Penawaran, Pesanan, Faktur Sementara, Faktur Penjualan, Pesanan Pembelian, Faktur Pembelian.
   - Data kontak hanya memberi isian awal ("Harga dan PPN"); kosong berarti belum termasuk. Impor data tidak memakai isian awal ini.
