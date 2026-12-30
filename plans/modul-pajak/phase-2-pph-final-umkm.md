@@ -32,8 +32,8 @@ Kantor pajak membandingkan omzet di SPT PPN dengan SPT Tahunan PPh
 bisa dijelaskan. Menunya Laporan > Pajak > Selisih PPN dan PPh.
 
 - Pendapatan di Laba Rugi, lalu penyebabnya satu per satu, sampai dasar PPN di laporan PPN Keluaran:
-  pendapatan di luar faktur, Kasir, retur, diskon pelunasan, faktur tanpa PPN (dengan dan tanpa alasan), faktur yang
-  diretur seluruhnya, LPG 3 kg, dan barang tanpa PPN di faktur kena PPN.
+  pendapatan di luar faktur, Kasir, retur yang tidak mengurangi dasar PPN, diskon pelunasan, faktur tanpa PPN (dengan
+  dan tanpa alasan), LPG 3 kg, dan barang tanpa PPN di faktur kena PPN.
 - Tiap baris punya penjelasan, tanda "Perlu dicek" atau "Biasanya wajar", dan daftar transaksinya.
 - Yang tidak bisa dijelaskan tampil sebagai "Selisih belum terjelaskan", tidak disembunyikan.
 - Uang muka pelanggan dan diskon faktur ditulis sebagai catatan, karena tidak mengubah selisih tetapi bisa mengubah
@@ -41,8 +41,7 @@ bisa dijelaskan. Menunya Laporan > Pajak > Selisih PPN dan PPh.
 - Perusahaan PKP yang melepas centang "Kena PPN" di Faktur Penjualan melihat peringatan singkat dan bisa mengisi
   alasan. Tidak wajib, dan bisa diisi belakangan dari laporan walau faktur sudah diposting.
 
-Batasnya: angkanya dari catatan di Finlite, bukan SPT yang sudah dilaporkan. Retur belum mengurangi laporan PPN
-Keluaran, jadi retur tampil sebagai salah satu penyebab.
+Batasnya: angkanya dari catatan di Finlite, bukan SPT yang sudah dilaporkan.
 
 ## Keadaan kode
 

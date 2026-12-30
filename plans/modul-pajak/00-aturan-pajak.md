@@ -14,12 +14,14 @@ Situs pajak.go.id menolak dibaca otomatis dari lingkungan kerja ini, jadi naskah
 |---|---|---|
 | Uang muka | Faktur pajak dibuat saat pembayaran diterima, walau barang belum dikirim (UU PPN Pasal 13 ayat 1a, PER-11/2025 Pasal 31) | DJP |
 | Terlambat atau tidak membuat faktur | Denda 1% dari DPP, di luar PPN yang ditagih | Artikel |
-| Retur dikurangkan lewat nota retur | - | **Periksa** |
+| Retur | Dikurangkan di masa pajak saat barang dikembalikan, lewat nota retur elektronik yang dibuat pembeli di Coretax. Nota yang tidak dibuat atau tidak disampaikan dianggap tidak ada retur (PMK 81/2024 Pasal 286-290) | Artikel |
 
 Finlite menghitung PPN saat faktur penjualan dibuat, belum saat uang muka diterima.
 
 Sumber: [DJP uang muka dan pelunasan](https://www.pajak.go.id/id/artikel/cara-membuat-faktur-pajak-uang-muka-dan-pelunasan-di-coretax-djp),
-[DDTC denda 1%](https://news.ddtc.co.id/berita/nasional/41642/perhatikan-kesesuaian-faktur-pajak-hati-hati-ada-denda-1-dpp).
+[DDTC denda 1%](https://news.ddtc.co.id/berita/nasional/41642/perhatikan-kesesuaian-faktur-pajak-hati-hati-ada-denda-1-dpp),
+[Pajakku nota retur PMK 81/2024](https://pajakku.com/artikel/tata-cara-pengurangan-ppn-dan-pajak-barang-mewah-berdasarkan-pmk-812024),
+[DDTC isi nota retur](https://news.ddtc.co.id/berita/nasional/1812934/bikin-nota-retur-di-coretax-ini-informasi-yang-wajib-dicantumkan).
 
 ## PPN LPG 3 kg
 
