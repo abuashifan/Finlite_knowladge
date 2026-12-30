@@ -49,7 +49,7 @@ PMK 62/PMK.03/2022 Pasal 10. Yang berlaku: PMK 62/2022, diubah PMK 11/2025 Pasal
 | Saat faktur dibuat | Saat penyerahan, atau saat pembayaran bila dibayar lebih dulu | Teks |
 | Pajak masukan agen/pangkalan | **Tidak dapat dikreditkan** (Pasal 9 ayat 2) | Teks |
 | Bagian subsidi | PPN dibayar pemerintah; fakturnya urusan Badan Usaha, bukan agen | Teks |
-| Pembulatan | Contoh resmi 2022 membulatkan ke bawah (Rp68.001); contoh Ortax 2025 Rp68.002 | **Periksa** di Coretax |
+| Pembulatan | Contoh resmi 2022 membulatkan ke bawah (Rp68.001); contoh Ortax 2025 Rp68.002. PER-11/PJ/2025 Pasal 129 menyebut ke rupiah terdekat | **Periksa** di Coretax |
 | Ongkos angkut yang ditagih agen ke pangkalan | Aturan umumnya bagian dari Harga Jual, tetapi Harga Jual Agen LPG ditetapkan "pada titik serah Agen" (Pasal 1 angka 11). Apakah ongkos setelah titik serah ikut dihitung, belum jelas | **Periksa** ke konsultan |
 | PMK 53/2025 | Tidak mengubah aturan LPG. Yang diubah hanya Pasal 20 PMK 11/2025, tentang PMK 81/2024 | Teks |
 
@@ -76,6 +76,8 @@ PP 20/2026 mengubah PP 55/2022, berlaku sejak 22 April 2026.
 | Dasar omzet | Sebelum dikurangi potongan penjualan, potongan tunai, dan potongan sejenis (PP 55/2022 Pasal 60 ayat 4) | Teks |
 | Perlakuan retur | Pasal 60 hanya menyebut potongan, tidak menyebut retur | **Periksa** |
 | Setor | Tanggal 15 bulan berikutnya, untuk masing-masing tempat usaha (PMK 164/2023 Pasal 7 ayat 2) | Teks |
+| Lapor bulanan | Tidak wajib bila tidak ada yang disetor. Setoran yang sudah mendapat NTPN dianggap sudah dilaporkan (PMK 164/2023 Pasal 7 ayat 4-5) | Teks |
+| Pembulatan | Dasar pajak dan PPh dibulatkan ke rupiah terdekat, 0,50 ke atas naik (PER-11/PJ/2025 Pasal 129) | Teks |
 | Kode setor | KAP 411128, KJS 420 | Artikel, KJS 420 tidak ditemukan di naskah |
 
 Peralihan (PP 20/2026 Pasal II): orang pribadi dan PT perorangan yang sekarang memakai 0,5% tetapi kena larangan pekerjaan

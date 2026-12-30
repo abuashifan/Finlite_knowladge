@@ -11,7 +11,7 @@ Status: ⬜ belum · 🔄 dikerjakan · ⏸️ menunggu · ✅ selesai dan sudah
 | 0 | Fondasi add-on | ✅ live 2026-12-29 | [PR 77](https://github.com/abuashifan/laravel_backend/pull/77) | [PR 54](https://github.com/abuashifan/react_frontend/pull/54) | tidak perlu |
 | - | Laporan selisih PPN dan PPh, alasan faktur tanpa PPN (paket inti) | ✅ live 2026-12-29 | [PR 78](https://github.com/abuashifan/laravel_backend/pull/78) | [PR 55](https://github.com/abuashifan/react_frontend/pull/55) | ⬜ |
 | 1 | PPN LPG 3 kg | ✅ live 2026-12-29 | [PR 75](https://github.com/abuashifan/laravel_backend/pull/75) | [PR 53](https://github.com/abuashifan/react_frontend/pull/53) | ⬜ |
-| 2 | PPh final UMKM | ⬜ | - | - | ⬜ |
+| 2 | PPh final UMKM | 🔄 selesai di branch, menunggu merge | - | - | ⬜ |
 | 3 | Pemotongan PPh 23 dan 4(2) | ⬜ | - | - | ⬜ |
 | 4 | Kalender dan ekspor Coretax | ⬜ | - | - | ⬜ |
 | 5 | PPh Badan, 25, 29 | ⬜ | - | - | ⬜ |
@@ -59,10 +59,11 @@ Status: ⬜ belum · 🔄 dikerjakan · ⏸️ menunggu · ✅ selesai dan sudah
 
 ## Fase 2: PPh final UMKM
 
-- [ ] Kelayakan menurut PP 20/2026
-- [ ] Omzet bulanan dari akun yang ditandai, ditambah omzet luar
-- [ ] Hitung, posting, dan setor
-- [ ] Contoh hitungan lulus sebagai tes, dicoba di browser
+- [x] Kelayakan menurut PP 20/2026: berupa peringatan, tidak mengunci
+- [x] Omzet bulanan dari akun yang ditandai, ditambah omzet luar
+- [x] Hitung, posting, dan setor, dengan penjelasan "Dari Mana Angka Ini?"
+- [x] Contoh hitungan lulus sebagai tes, dicoba di browser
+- [ ] Untuk konsultan: apakah retur penjualan mengurangi omzet (awalnya tidak, bisa diubah pengguna)
 
 ## Fase 3: Pemotongan PPh
 
@@ -99,6 +100,7 @@ Status: ⬜ belum · 🔄 dikerjakan · ⏸️ menunggu · ✅ selesai dan sudah
 
 | Tanggal | Catatan |
 |---|---|
+| 2026-12-30 | Fase 2 dikerjakan di backend dan frontend. Contoh resmi PP 55/2022 (Tuan R) dan PMK 164/2023 (Nyonya L) lulus sebagai tes. Dicoba di browser dengan Postgres, termasuk posting dan setoran bersamaan. |
 | 2026-12-30 | Aturan Fase 2-6 dicocokkan dengan naskah resmi. Yang masih "Periksa": pembulatan dan ongkos angkut LPG, retur pada omzet UMKM, PPN dalam dasar PPh 23 sewa, evaluasi tarif konstruksi. Template XML Coretax belum diunduh. |
 | 2026-12-29 | Rencana dibuat. Belum ada kode untuk fase mana pun. Rumus PPN LPG dan contoh hitungan LPG diambil dari naskah resmi. |
 | 2026-12-29 | Pemilik produk menjawab empat pertanyaan pertama. Tagihan jasa ditunda untuk dibahas khusus. |

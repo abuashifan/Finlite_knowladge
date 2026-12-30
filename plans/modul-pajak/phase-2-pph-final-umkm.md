@@ -51,7 +51,35 @@ Batasnya: angkanya dari catatan di Finlite, bukan SPT yang sudah dilaporkan.
 
 Faktur menjurnal pendapatan **sebelum diskon** dan diskon ke akun terpisah
 (`SalesInvoiceService::invoiceRevenueJournalLines`), dan jurnal Kasir juga memisahkan diskon. Jadi omzet
-sebelum diskon bisa diambil dari kredit akun pendapatan. Yang perlu diperiksa: jurnal balik dan retur.
+sebelum diskon bisa diambil dari kredit akun pendapatan. Retur dan diskon
+pelunasan dikenali dari jenis jurnalnya bila memakai akun penjualan yang sama.
+
+## Yang dibangun (2026-12-30)
+
+Menunya Pajak > PPh Final UMKM. Halaman tahun menampilkan 12 bulan, syarat skema, dan pengaturan omzet. Halaman
+bulan menampilkan rumus langkah demi langkah, peraturan yang dipakai, dan pendapatan yang ikut atau tidak ikut dihitung.
+
+- **Omzet dibaca dari jurnal**, menurut perlakuan akun pendapatan: omzet usaha, sudah kena PPh final lain, bukan hasil
+  usaha, retur, atau potongan. Pilihan awalnya tebakan dari nama akun, dan ditandai "tebakan" sampai disimpan pengguna.
+- **Potongan tidak dikurangkan** (PP 55/2022 Pasal 60). **Retur** tidak disebut peraturan, jadi awalnya tidak
+  dikurangkan dan bisa diubah per tahun.
+- **Isian tambahan per bulan**: omzet di luar Finlite, omzet yang tidak kena 0,5% (mis. LPG 3 kg), dan PPh yang sudah
+  dipotong pembeli.
+- **Kelayakan hanya peringatan.** Yang menahan posting: profil pajak belum diisi atau memakai tarif umum, bulan belum
+  selesai, periode terkunci, dan akun pajak belum dipilih.
+- **Setelah posting**, perubahan tampil sebagai selisih. "Hitung Ulang" mengganti jurnalnya tanpa mengubah setoran.
+- **Tanpa pajak yang harus disetor**, tidak ada jurnal. SPT Masa juga tidak wajib (PMK 164/2023 Pasal 7 ayat 4).
+- **Pembulatan** ke rupiah terdekat (PER-11/PJ/2025 Pasal 129).
+- **Batas setor** tanggal 15, digeser ke Senin bila jatuh di Sabtu atau Minggu. Libur nasional tidak diketahui sistem,
+  jadi hanya ditulis sebagai catatan.
+- Tabel `tax_payments` umum untuk semua jenis pajak, dipakai lagi di Fase 3 dan 4.
+
+Setoran seharusnya per tempat usaha (PMK 164/2023 Pasal 7 ayat 2). Hitungannya satu untuk seluruh perusahaan, dan pengguna
+mencatat beberapa setoran untuk satu bulan.
+
+Batasnya: sistem tidak menggabungkan omzet suami/istri atau perusahaan lain, dan tidak memindahkan kelebihan setor
+ke bulan lain. Pengguna mengisinya sendiri dan diarahkan bertanya ke konsultan. Penjualan LPG 3 kg di faktur memunculkan
+peringatan, tetapi tidak dikeluarkan otomatis karena perlakuannya belum pasti.
 
 ## Contoh hitungan (dijadikan tes)
 
