@@ -18,17 +18,26 @@ Contoh resmi dari Lampiran PMK 62/2022: agen PKP menjual 5.000 tabung ke pangkal
 Rp14.000, HJE Rp12.750.
 
 - Selisih: 5.000 × (14.000 − 12.750) = Rp6.250.000
-- PPN: 6.250.000 × 1,1/101,1 = **Rp68.001**
+- PPN: 6.250.000 × 1,1/101,1 = **Rp68.001,98**. Contoh resminya Rp68.001 karena dibulatkan ke bawah; sejak
+  2026-12-30 Finlite membulatkan biasa ke dua angka di belakang koma.
 - Pangkalan tetap membayar Rp70.000.000, tidak ditambah PPN.
 - Pembanding: bila keliru memakai 11% dari harga, PPN-nya Rp7.700.000.
 
 | Jurnal penjualan | Debit | Kredit |
 |---|---:|---:|
 | Piutang Usaha | 70.000.000 | |
-| Pendapatan Penjualan Gas | | 69.931.999 |
-| PPN Keluaran | | 68.001 |
+| Pendapatan Penjualan Gas | | 69.931.998,02 |
+| PPN Keluaran | | 68.001,98 |
 
-Contoh resmi kedua: pangkalan PKP menjual 1 tabung Rp15.500 dengan harga agen Rp14.000. PPN = **Rp16**.
+### PPN Keluaran dan Masukan agen
+
+- **PPN Keluaran**: polanya sama dengan barang biasa. Uang pangkalan yang dititipkan ke agen, dicatat sebagai
+  utang pajak, bukan beban. Bedanya hanya dikeluarkan dari dalam harga, tidak ditambahkan di atasnya.
+- **PPN Masukan**: polanya **berbeda**. PPN saat agen membeli LPG 3 kg tidak boleh dikreditkan (Pasal 9 ayat 2),
+  jadi masuk harga pokok barang dan tidak mengurangi setoran.
+- PPN Masukan LPG 12 kg dan barang lain yang PPN-nya biasa tetap bisa dikreditkan.
+
+Contoh resmi kedua: pangkalan PKP menjual 1 tabung Rp15.500 dengan harga agen Rp14.000. PPN = **Rp16,32** (contoh resmi: Rp16).
 
 Kasus lain yang harus dites: harga jual sama dengan HJE (PPN 0), harga jual di bawah HJE (PPN 0, bukan
 minus), penjual bukan PKP (tidak ada PPN), dan satu faktur berisi LPG 3 kg dan LPG 12 kg.
@@ -70,5 +79,5 @@ Usulan: **fleksibel**. Skemanya melekat pada **produk**, bukan pada template per
 
 ## Yang harus dipastikan sebelum mulai
 
-- Pembulatan yang dihasilkan Coretax, sebaiknya dari satu faktur LPG sungguhan milik klien.
+- ~~Pembulatan yang dihasilkan Coretax~~: diputuskan dua angka di belakang koma, boleh direvisi nanti.
 - Perlakuan pajak ongkos angkut agen.

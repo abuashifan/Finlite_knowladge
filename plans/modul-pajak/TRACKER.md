@@ -41,7 +41,9 @@ Status: ⬜ belum · 🔄 dikerjakan · ⏸️ menunggu · ✅ selesai dan sudah
 ## Fase 1: PPN LPG 3 kg
 
 - [x] Kode faktur, pangkalan bukan PKP, dan PMK 53/2025 sudah dicek (2026-12-29)
-- [ ] Pembulatan Coretax dan ongkos angkut dicek. Pembulatan butuh angka dari satu faktur pajak LPG asli (jumlah tabung, harga jual, HJE, DPP, PPN); identitas ditutup
+- [x] Pembulatan PPN LPG: dibulatkan biasa, dua angka di belakang koma (pemilik produk, 2026-12-30), boleh direvisi
+- [x] Alur: agen memungut dari pangkalan dan melaporkan di Coretax agen (dipastikan pemilik produk 2026-12-30)
+- [ ] Ongkos angkut yang ditagih agen: ikut dasar PPN atau tidak (konsultan)
 - [x] Skema `margin_included` pada pajak
 - [x] Pajak "PPN LPG 3 kg" di daftar tarif, langsung bisa dipilih di produk
 - [x] Jenis PPN sepenuhnya ditentukan produk, tidak lagi dipilih di dokumen atau Pengaturan
@@ -107,6 +109,7 @@ Status: ⬜ belum · 🔄 dikerjakan · ⏸️ menunggu · ✅ selesai dan sudah
 
 | Tanggal | Catatan |
 |---|---|
+| 2026-12-30 | Pembulatan PPN LPG 3 kg diganti dari ke bawah (rupiah penuh) menjadi pembulatan biasa dua angka di belakang koma. |
 | 2026-12-30 | Fase 3 live. Fase 4 dikerjakan tanpa ekspor XML: kalender, pengingat, setor dan lapor, serta kelengkapan data. Ekspor menunggu template dari pemilik produk. |
 | 2026-12-30 | Fase 3 dikerjakan di backend dan frontend. Kedua contoh di rencana lulus sebagai tes dan dicoba di browser dengan Postgres, termasuk posting, setoran, dan pembatalan bersamaan. |
 | 2026-12-30 | Fase 2 dikerjakan di backend dan frontend. Contoh resmi PP 55/2022 (Tuan R) dan PMK 164/2023 (Nyonya L) lulus sebagai tes. Dicoba di browser dengan Postgres, termasuk posting dan setoran bersamaan. |
