@@ -21,4 +21,23 @@ Omzet Rp10 miliar, laba kena pajak Rp1 miliar:
 
 - ✅ Tutup buku tahunan memindahkan laba ke Laba Ditahan (dikerjakan 2026-12-30). Jurnal penutupnya bertanggal akhir
   tahun dan tidak ikut di laporan laba rugi, jadi hitungan PPh Badan tetap bisa membaca laba tahun yang sudah ditutup.
-- Daftar koreksi fiskal bawaan per jenis akun disetujui konsultan pajak.
+- ⬜ Daftar koreksi fiskal bawaan disetujui konsultan pajak. Dikerjakan lebih dulu atas permintaan pemilik produk; layar
+  menyebut hasilnya perkiraan dan menandai koreksi yang masih tebakan.
+
+## Yang dibangun (2026-12-31)
+
+Menu **Pajak > PPh Badan**, untuk badan usaha dengan skema tarif umum. Empat bagian:
+
+| Bagian | Isi |
+|---|---|
+| Hitungan Setahun | Hasil, hal yang perlu dicek, langkah hitungan dengan dasar hukum, koreksi, rugi tahun lalu, kredit pajak, posting, setoran PPh 29, Excel |
+| Koreksi per Akun | Nilai tiap akun di pembukuan dan menurut pajak |
+| Penyusutan Pajak | Kelompok dan metode tiap aset, selisihnya otomatis jadi koreksi |
+| Angsuran PPh 25 | Angsuran 12 bulan, setoran, dan perkiraan angsuran tahun depan |
+
+- **Posting** membuat jurnal 31 Desember: debit Beban PPh Badan; kredit PPh 23, PPh 22, dan PPh 25 dibayar di muka; sisanya
+  Hutang PPh 29. Lebih bayar tetap di akun pajak dibayar di muka.
+- **Urutan akhir tahun**: posting PPh Badan dulu, baru tutup buku. Bila tahunnya terlanjur ditutup, buka kembali, posting, lalu
+  tutup lagi. Layar Tahun Buku memperingatkan bila PPh Badan belum diposting.
+- **Transaksi berubah setelah posting**: layar menampilkan selisih dan tombol Hitung Ulang, tidak mengubah sendiri.
+- **Di luar cakupan**: orang pribadi dengan tarif umum, bank, BUMN/BUMD, dan perusahaan terbuka, serta ekspor SPT Tahunan ke Coretax.

@@ -13,8 +13,8 @@ Status: ⬜ belum · 🔄 dikerjakan · ⏸️ menunggu · ✅ selesai dan sudah
 | 1 | PPN LPG 3 kg | ✅ live 2026-12-29 | [PR 75](https://github.com/abuashifan/laravel_backend/pull/75) | [PR 53](https://github.com/abuashifan/react_frontend/pull/53) | ⬜ |
 | 2 | PPh final UMKM | ✅ live 2026-12-30 | [PR 81](https://github.com/abuashifan/laravel_backend/pull/81) | [PR 58](https://github.com/abuashifan/react_frontend/pull/58) | ⬜ |
 | 3 | Pemotongan PPh 23 dan 4(2) | ✅ live 2026-12-30 | [PR 82](https://github.com/abuashifan/laravel_backend/pull/82) | [PR 59](https://github.com/abuashifan/react_frontend/pull/59) | ⬜ |
-| 4 | Kalender dan ekspor Coretax | ✅ kalender dan ekspor bukti potong live 2026-12-30, ⏸️ belum dicoba di Coretax sungguhan | [PR 83](https://github.com/abuashifan/laravel_backend/pull/83), [PR 85](https://github.com/abuashifan/laravel_backend/pull/85) | [PR 60](https://github.com/abuashifan/react_frontend/pull/60), [PR 62](https://github.com/abuashifan/react_frontend/pull/62) | ⬜ |
-| 5 | PPh Badan, 25, 29 | ⬜ | - | - | ⬜ |
+| 4 | Kalender dan ekspor Coretax | ✅ live 2026-12-30, dinyatakan selesai oleh pemilik produk 2026-12-31. Uji impor di Coretax menyusul | [PR 83](https://github.com/abuashifan/laravel_backend/pull/83), [PR 85](https://github.com/abuashifan/laravel_backend/pull/85) | [PR 60](https://github.com/abuashifan/react_frontend/pull/60), [PR 62](https://github.com/abuashifan/react_frontend/pull/62) | ⬜ |
+| 5 | PPh Badan, 25, 29 | ✅ live 2026-12-31 | [PR 86](https://github.com/abuashifan/laravel_backend/pull/86) | [PR 63](https://github.com/abuashifan/react_frontend/pull/63) | ⬜ |
 | 6 | PPh 21 | ⬜ | - | - | ⬜ |
 
 ## Menunggu pemilik produk
@@ -98,15 +98,20 @@ Status: ⬜ belum · 🔄 dikerjakan · ⏸️ menunggu · ✅ selesai dan sudah
 - [ ] Hari libur 2028 (setelah SKB-nya terbit)
 - [x] Template XML bukti potong (BPPU) dari pemilik produk tersimpan sebagai berkas uji
 - [x] Ekspor XML bukti potong unifikasi dengan pemeriksaan data, susunannya diuji terhadap contoh DJP dan dicoba di browser
-- [ ] Berkas diterima Coretax sungguhan
+- [ ] Menyusul, tidak menahan fase ini: berkas diimpor ke Coretax sungguhan (pemilik produk belum bisa mengunggah)
 
 ## Fase 5: PPh Badan
 
 - [x] Prasyarat: tutup buku memindahkan laba ke Laba Ditahan (live 2026-12-30, backend PR 85, frontend PR 62)
-- [ ] Koreksi fiskal per akun dan manual
-- [ ] Penyusutan fiskal dan kompensasi rugi
-- [ ] Hitung PPh Badan, kredit pajak, PPh 25, PPh 29
-- [ ] Contoh hitungan lulus sebagai tes, dicoba di browser
+- [x] Koreksi fiskal per akun (tebakan dari nama akun, bisa diubah, bisa sebagian) dan manual dengan alasan
+- [x] Penyusutan fiskal per aset dan kompensasi rugi 5 tahun
+- [x] Hitung PPh Badan (umum dan Pasal 31E), kredit pajak, PPh 25, PPh 29, jurnal, dan setoran
+- [x] PPh 25 dan PPh 29 di Kalender Pajak, peringatan di tutup buku bila PPh Badan belum diposting
+- [x] Kertas kerja Excel untuk konsultan
+- [x] Contoh hitungan lulus sebagai tes, dicoba di browser
+- [ ] Untuk konsultan: daftar koreksi bawaan dan tebakan kelompok aset. Selama belum diperiksa, layar menyebut angkanya perkiraan
+- [ ] Skema PPh di Profil Pajak hanya satu nilai, bukan per tahun. Perusahaan yang pindah dari PPh final ke tarif umum perlu
+  menyelesaikan PPh final Desember sebelum mengganti skema (keterbatasan yang diketahui)
 
 ## Fase 6: PPh 21
 
@@ -120,6 +125,8 @@ Status: ⬜ belum · 🔄 dikerjakan · ⏸️ menunggu · ✅ selesai dan sudah
 
 | Tanggal | Catatan |
 |---|---|
+| 2026-12-31 | Fase 5 dikerjakan di backend dan frontend. Contoh di rencana dan contoh penjelasan UU PPh lulus sebagai tes. Dicoba di browser dengan Postgres: koreksi, penyusutan, rugi, angsuran, posting, hitung ulang, setoran, pembatalan, dan Excel. |
+| 2026-12-31 | Fase 4 dinyatakan selesai atas keputusan pemilik produk. Berkas XML belum pernah diimpor ke Coretax, jadi jangan disebut sudah diterima Coretax. |
 | 2026-12-30 | Tutup buku tahunan sekarang membuat jurnal penutup yang memindahkan laba ke Laba Ditahan. Membuka kembali tahun membatalkan jurnalnya. |
 | 2026-12-30 | Template BPPU diterima dari pemilik produk. Ekspor XML per bulan dikerjakan di halaman Bukti Potong, dengan pilihan kode objek pajak. Belum pernah diimpor ke Coretax sungguhan. |
 | 2026-12-30 | Pembulatan PPN LPG 3 kg diganti dari ke bawah (rupiah penuh) menjadi pembulatan biasa dua angka di belakang koma. |
