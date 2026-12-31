@@ -16,8 +16,8 @@ bukti potong unifikasi live 2026-12-30 (backend PR 85, frontend PR 62), belum di
 - Hasil pencarian format di internet: [format-impor-coretax.md](format-impor-coretax.md). Faktur keluaran sudah lengkap,
   bukti potong mengikuti berkas DJP.
 - Template XML terbaru diunduh manual dari situs DJP dan disimpan sebagai berkas uji.
-- Hasil ekspor dicoba oleh pemilik akun Coretax sungguhan. **Tanpa itu fase ini tidak boleh dinyatakan
-  selesai**, karena format hanya bisa dibuktikan oleh Coretax sendiri.
+- Hasil ekspor dicoba oleh pemilik akun Coretax sungguhan, karena format hanya bisa dibuktikan oleh Coretax sendiri.
+  Pemilik produk memutuskan (2026-12-31) fase ini selesai tanpa menunggu uji itu. Ujinya menyusul.
 - Ekspor e-Faktur yang ada masih CSV. Periksa apakah masih diterima; bila tidak, perbaikannya masuk paket
   inti, bukan add-on.
 
