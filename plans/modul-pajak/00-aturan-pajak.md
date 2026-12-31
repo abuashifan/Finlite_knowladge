@@ -140,6 +140,16 @@ mundur ke hari kerja berikutnya (Pasal 100 dan 173).
 | Penyusutan bangunan | Garis lurus: permanen 20 tahun 5%, tidak permanen 10 tahun 10% (UU PPh Pasal 11 ayat 6) | Teks |
 | Kelompok tiap jenis harta | Daftarnya di Lampiran PMK 72/2023. Yang tidak tercantum memakai kelompok 3 | Teks |
 | Biaya yang tidak boleh dikurangkan | Daftarnya di UU PPh Pasal 9 ayat 1, antara lain pembagian laba, biaya pribadi pemilik, dan sebagian besar dana cadangan | Teks |
+| Pembulatan | Laba kena pajak dibulatkan ke bawah ke ribuan (UU PPh Pasal 17 ayat 4); pajak dibulatkan ke rupiah (PER-11/PJ/2025 Pasal 129) | Teks |
+| Omzet untuk Pasal 31E | Semua pendapatan setelah retur dan potongan, termasuk yang sudah final dan bukan objek pajak (PER-11/PJ/2025, SPT Badan Lampiran 8) | Teks |
+| Biaya untuk pendapatan final | Tidak boleh dikurangkan (PP 94/2010 Pasal 13) | Teks |
+| Mulai penyusutan | Bulan perolehan, tanpa nilai sisa. Bila dijual, sisa nilai bukunya dibebankan di tahun penjualan (UU PPh Pasal 11) | Teks |
+| PPh 25 | (Pajak setahun - kredit pajak pihak lain) / 12. PPh 25 yang sudah dibayar tidak ikut dikurangkan, penghasilan tidak teratur dikeluarkan (UU PPh Pasal 25 ayat 1 dan 6) | Teks |
+| PPh 25 sebelum SPT dilaporkan | Sama dengan Desember tahun lalu (UU PPh Pasal 25 ayat 2) | Teks |
+| PPh 25 tahun pertama | Nol untuk wajib pajak baru (PMK 81/2024 Pasal 237) dan tahun pertama setelah PPh final UMKM (PMK 164/2023 Pasal 16) | Teks |
+| Batas setor PPh 25 | Tanggal 15 bulan berikutnya (PMK 81/2024 Pasal 94). Setoran yang sudah divalidasi dianggap sudah dilaporkan (Pasal 171) | Teks |
+| PPh 29 | Dilunasi sebelum SPT Tahunan dilaporkan (UU PPh Pasal 29) | Teks |
+| Kode koreksi SPT | FPO (penambah) dan FNE (pengurang) diambil dari daftar di PER-11/PJ/2025. Daftar itu untuk SPT orang pribadi; pilihan untuk badan ada di Coretax | Periksa |
 
 Sumber: [DDTC tarif di Coretax](https://news.ddtc.co.id/berita/nasional/1819489/punya-omzet-hingga-rp50-miliar-wp-perlu-pilih-tarif-ini-di-coretax),
 [DDTC diskon 50%](https://news.ddtc.co.id/berita/nasional/1802187/diskon-pph-badan-50-bisa-dimanfaatkan-wp-badan-tanpa-lewat-permohonan).
