@@ -15,7 +15,7 @@ Status: ⬜ belum · 🔄 dikerjakan · ⏸️ menunggu · ✅ selesai dan sudah
 | 3 | Pemotongan PPh 23 dan 4(2) | ✅ live 2026-12-30 | [PR 82](https://github.com/abuashifan/laravel_backend/pull/82) | [PR 59](https://github.com/abuashifan/react_frontend/pull/59) | ⬜ |
 | 4 | Kalender dan ekspor Coretax | ✅ live 2026-12-30, dinyatakan selesai oleh pemilik produk 2026-12-31. Uji impor di Coretax menyusul | [PR 83](https://github.com/abuashifan/laravel_backend/pull/83), [PR 85](https://github.com/abuashifan/laravel_backend/pull/85) | [PR 60](https://github.com/abuashifan/react_frontend/pull/60), [PR 62](https://github.com/abuashifan/react_frontend/pull/62) | ⬜ |
 | 5 | PPh Badan, 25, 29 | ✅ live 2026-12-31 | [PR 86](https://github.com/abuashifan/laravel_backend/pull/86) | [PR 63](https://github.com/abuashifan/react_frontend/pull/63) | ⬜ |
-| 6 | PPh 21 | Selesai dikerjakan 2027-01-01, menunggu digabung ke `main` | - | - | ⬜ |
+| 6 | PPh 21 | ✅ live 2027-01-01 | [PR 87](https://github.com/abuashifan/laravel_backend/pull/87) | [PR 64](https://github.com/abuashifan/react_frontend/pull/64) | ⬜ |
 
 ## Menunggu pemilik produk
 
