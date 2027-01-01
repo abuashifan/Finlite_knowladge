@@ -164,6 +164,11 @@ Sumber: [DDTC tarif di Coretax](https://news.ddtc.co.id/berita/nasional/1819489/
 | PTKP setahun | Diri sendiri Rp54.000.000; kawin +Rp4.500.000; istri yang penghasilannya digabung +Rp54.000.000; tiap tanggungan +Rp4.500.000, paling banyak 3 orang (PMK 101/2016 Pasal 1) | Teks |
 | Tabel TER bulanan lengkap | 125 baris, siap dipakai: [`data/ter-pph21.csv`](../../reference/peraturan/data/ter-pph21.csv). 40 contoh di PMK 168/2023 cocok | Teks |
 | TER harian | Sampai Rp450.000 sehari 0%; sampai Rp2.500.000 0,5% (PP 58/2023 Lampiran D) | Teks |
+| Biaya jabatan | 5% dari bruto, paling banyak Rp500.000 sebulan dan Rp6.000.000 setahun (PMK 168/2023 Pasal 10) | Teks |
+| Upah harian di atas Rp2.500.000 dan bukan pegawai | Tarif Pasal 17 atas 50% dari bruto (PMK 168/2023 Pasal 12) | Teks |
+| Tanpa NIK atau NPWP | Pajaknya 120% (UU PPh Pasal 21 ayat 5a) | Teks |
+| Kelebihan potong setahun | Dikembalikan ke karyawan paling lambat akhir bulan berikutnya, mengurangi setoran perusahaan (PMK 168/2023 Pasal 21) | Teks |
+| Setor dan lapor | Setor tanggal 15, lapor tanggal 20 bulan berikutnya (PMK 81/2024 Pasal 94 dan 171) | Teks |
 
 Sumber: [PMK 168/2023](https://jdih.kemenkeu.go.id/dok/pmk-168-tahun-2023/summary),
 [Leaflet TER DJP](https://pajak.go.id/sites/default/files/2024-02/Leaflet%20PPh%2021%20TER.pdf).

@@ -15,7 +15,7 @@ Status: ⬜ belum · 🔄 dikerjakan · ⏸️ menunggu · ✅ selesai dan sudah
 | 3 | Pemotongan PPh 23 dan 4(2) | ✅ live 2026-12-30 | [PR 82](https://github.com/abuashifan/laravel_backend/pull/82) | [PR 59](https://github.com/abuashifan/react_frontend/pull/59) | ⬜ |
 | 4 | Kalender dan ekspor Coretax | ✅ live 2026-12-30, dinyatakan selesai oleh pemilik produk 2026-12-31. Uji impor di Coretax menyusul | [PR 83](https://github.com/abuashifan/laravel_backend/pull/83), [PR 85](https://github.com/abuashifan/laravel_backend/pull/85) | [PR 60](https://github.com/abuashifan/react_frontend/pull/60), [PR 62](https://github.com/abuashifan/react_frontend/pull/62) | ⬜ |
 | 5 | PPh Badan, 25, 29 | ✅ live 2026-12-31 | [PR 86](https://github.com/abuashifan/laravel_backend/pull/86) | [PR 63](https://github.com/abuashifan/react_frontend/pull/63) | ⬜ |
-| 6 | PPh 21 | ⬜ | - | - | ⬜ |
+| 6 | PPh 21 | ✅ live 2027-01-01 | [PR 87](https://github.com/abuashifan/laravel_backend/pull/87) | [PR 64](https://github.com/abuashifan/react_frontend/pull/64) | ⬜ |
 
 ## Menunggu pemilik produk
 
@@ -115,16 +115,19 @@ Status: ⬜ belum · 🔄 dikerjakan · ⏸️ menunggu · ✅ selesai dan sudah
 
 ## Fase 6: PPh 21
 
-- [x] Tabel TER dan PTKP diambil dari naskah resmi dan diuji (2026-12-30), belum dipakai aplikasi
-- [ ] Data karyawan dan impor penghasilan
-- [ ] Hitung bulanan dan masa terakhir
-- [ ] Jurnal, bukti potong, dan izin khusus data gaji
-- [ ] Contoh resmi DJP lulus sebagai tes, dicoba di browser
+- [x] Tabel TER dan PTKP diambil dari naskah resmi dan diuji (2026-12-30)
+- [x] Data karyawan, gaji bulanan (ketik, salin, Excel), dan gaji sebelum memakai Finlite
+- [x] Hitung bulanan dan masa terakhir, termasuk harian, bukan pegawai, bonus/THR, dan pajak ditanggung perusahaan
+- [x] Jurnal dengan tiga pilihan, setoran, kalender, Excel untuk bukti potong, dan izin khusus data gaji
+- [x] Contoh resmi PMK 168/2023 lulus sebagai tes, dicoba di browser dengan Postgres
+- [ ] Berkas XML Coretax untuk bukti potong PPh 21 (menunggu template BPMP, BP21, dan BPA1 dari pemilik produk)
+- [ ] Untuk konsultan: lihat bagian akhir [rencana fase 6](phase-6-pph-21.md)
 
 ## Catatan kemajuan
 
 | Tanggal | Catatan |
 |---|---|
+| 2027-01-01 | Fase 6 dikerjakan di backend dan frontend. Contoh resmi PMK 168/2023 lulus sebagai tes. Dicoba di browser dengan Postgres: karyawan, gaji, hitungan, Excel, posting dan setoran bersamaan, batal posting, dan kalender. |
 | 2026-12-31 | Fase 5 dikerjakan di backend dan frontend. Contoh di rencana dan contoh penjelasan UU PPh lulus sebagai tes. Dicoba di browser dengan Postgres: koreksi, penyusutan, rugi, angsuran, posting, hitung ulang, setoran, pembatalan, dan Excel. |
 | 2026-12-31 | Fase 4 dinyatakan selesai atas keputusan pemilik produk. Berkas XML belum pernah diimpor ke Coretax, jadi jangan disebut sudah diterima Coretax. |
 | 2026-12-30 | Tutup buku tahunan sekarang membuat jurnal penutup yang memindahkan laba ke Laba Ditahan. Membuka kembali tahun membatalkan jurnalnya. |
