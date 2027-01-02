@@ -1,6 +1,6 @@
 # Rencana perbaikan temuan simulasi
 
-Dibuat 2027-01-02 dari temuan tahap 0 dan 1. **Status: paket A dan B selesai dikerjakan, menunggu merge. C dan D belum.** Status tiap temuan dicatat di
+Dibuat 2027-01-02 dari temuan tahap 0 dan 1. **Status: paket A dan B sudah di-merge 2027-01-02. C dan D belum.** Status tiap temuan dicatat di
 [TRACKER.md](TRACKER.md).
 
 Semua angka di laporan keuangan utama sudah cocok dengan kunci. Yang salah tempat hanya pembagian Arus Kas. Sisanya soal
