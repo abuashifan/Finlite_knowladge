@@ -31,7 +31,7 @@ Status: ⬜ belum · 🔄 dikerjakan · ⏸️ menunggu · ✅ cocok dengan kunc
 | 7 | 6 Jan 2026 | Sedang | Setelah faktur aset diposting, tidak ada petunjuk bahwa kartu aset masih harus dibuat dan dikapitalisasi. Nilainya tertahan di akun perantara 1590 | Buat kartu di Daftar Aset, lalu Kapitalisasi | |
 | 8 | 2 Jan 2026 | Ringan | Daftar Penerimaan Lainnya tidak menampilkan status, jadi draf dan yang sudah diposting tidak bisa dibedakan | Buka dokumennya | |
 | 9 | 6 Jan 2026 | Ringan | Transfer antar rekening sendiri memunculkan peringatan "Sebagian arus kas belum terklasifikasi" dan ikut menambah jumlah kas masuk dan keluar | Abaikan, hasil bersihnya nol | |
-| 10 | 6 Jan 2026 | Ringan | Faktur bertanggal besok atau tahun depan bisa disimpan dan di-Approve, baru ditolak saat Post | - | |
+| 10 | 6 Jan 2026 | Sedang | Faktur Pembelian yang salah tanggal (besok atau tahun depan) bisa disimpan dan di-Approve, baru ditolak saat Post. Setelah itu dokumennya tidak bisa diperbaiki, dihapus, maupun dibatalkan sampai tanggalnya lewat atau tahun sebelumnya ditutup | Tidak ada. Dua dokumen uji (VB-2026-000002 dan VB-2027-000001) tertinggal tanpa jurnal dan dihapus nanti saat tanggalnya lewat | |
 | 11 | 6 Jan 2026 | Ringan | Masih ada tulisan Inggris atau istilah teknis: dialog Kapitalisasi (Amount, Source Type, Source ID), Rekonsiliasi Aset, akun "Fixed Asset Clearing", isi jurnal, dan Aktivitas Terbaru | - | |
 | 12 | 6 Jan 2026 | Ringan | Neraca menaruh PPN Masukan (2140) di antara Bank dan Kendaraan, menampilkan akun bersaldo nol, dan menulis judul "ASET" dua kali | - | |
 | 13 | 2 Jan 2026 | Ringan | Judul grafik Arus Kas di Beranda "3 bulan terakhir", tetapi isinya 6 bulan | - | |
