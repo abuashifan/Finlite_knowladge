@@ -2,7 +2,7 @@
 
 Dibuat 2027-01-02 atas permintaan pemilik produk ("Susun rencana perbaikan", lalu "Simpan di repo Finlite").
 **Status: masuk daftar yang harus diperbaiki (2027-01-02). Tiap perbaikan dibahas dulu dengan pemilik sebelum kodenya ditulis.**
-Belum ada kode, migrasi, atau branch Finlite yang diubah.
+Kemajuan tiap perbaikan ada di bagian [Status](#status).
 
 Skill akuntansi AI ada di repo `Accounting_Skill` (`skills/`, peta datanya di `docs/finlite-peta-data.md`). Skill itu
 membaca bukti transaksi, menentukan jenisnya, lalu mengisi dokumen Finlite lewat REST API. Saat menyusun skill, ditemukan
@@ -18,6 +18,7 @@ Finlite masih tahap pengembangan dan semua transaksinya data uji, jadi perubahan
 | 2027-01-02 | Ongkir pembelian **barang dagangan** masuk harga pokok persediaan, dan Finlite yang diperbaiki. Ongkir pembelian **perlengkapan** (plastik kemasan, ATK) dicatat sebagai beban perlengkapan. |
 | 2027-01-02 | Agent boleh menyimpan draf lewat API, dan **boleh juga memposting**, bukan hanya draf. |
 | 2027-01-02 | Ongkos kirim **tidak boleh ditambahkan ke harga produk di perusahaan agen gas**. Boleh di perdagangan biasa, manufaktur, dan yayasan. |
+| 2027-01-02 | Baris jurnal dan kas yang memakai akun utang atau piutang usaha **wajib** menyebut pemasok atau pelanggannya. Akun utang dan piutang lain-lain **tidak wajib**. Masuk sebagai perbaikan 8. |
 | 2027-01-02 | Urutan kerja: 4, 5, 6, lalu 2, 3, 7, 1 tahap A, 1 tahap B. Ongkir paling akhir karena paling berisiko. |
 
 Keputusan kedua berbeda dengan aturan 1 di [rencana AI agent](../ai-agent/README.md) ("AI tidak pernah menyimpan,
@@ -34,6 +35,7 @@ memposting, atau menghapus"). Aturan itu perlu diubah saat rencana ini disetujui
 | 5 | **Akun pendapatan ongkir** | Ongkir yang ditagih ke pembeli tercatat otomatis di akunnya | Kecil | Rendah |
 | 6 | **Filter nominal** di daftar transaksi | Agent bisa mencari transaksi dengan nominal tertentu | Kecil | Rendah |
 | 7 | **Tempat pertanyaan agent** yang menunggu jawaban klien | Pertanyaan tidak hilang dan bisa dijawab dari Finlite | Sedang | Rendah |
+| 8 | **Pemasok dan pelanggan di baris jurnal dan kas** | Utang atau piutang yang dicatat lewat jurnal ikut masuk kartu dan umur utang piutang | Sedang sampai besar | Sedang: menyentuh jurnal, pelunasan, dan laporan utang piutang |
 
 Ada satu koreksi untuk peta data skill: Faktur Pembelian saat ini **menolak** baris selain barang stok dan aset tetap
 (`PURCHASE_BILL_LINE_CLASSIFICATION_REQUIRED`). Jadi ongkir dari pemasok sekarang tidak bisa ditulis di faktur sama sekali,
@@ -63,12 +65,13 @@ Perbaikan dikerjakan sesi coding di lingkungan khusus Finlite, dengan perintah d
 
 | # | Perbaikan | Status |
 |---|---|---|
-| 4, 5, 6 | Paket kecil | Belum mulai |
+| 4, 5, 6 | Paket kecil | Selesai dikerjakan, menunggu merge: [laravel_backend#93](https://github.com/abuashifan/laravel_backend/pull/93), lalu [react_frontend#70](https://github.com/abuashifan/react_frontend/pull/70) |
 | 2 | Agent menyimpan dan memposting | Belum mulai |
 | 3 | Tempat bukti | Belum mulai |
 | 7 | Pertanyaan agent | Belum mulai |
 | 1A | Ongkir pembelian, faktur langsung | Belum mulai |
 | 1B | Ongkir pembelian, sisanya | Belum mulai |
+| 8 | Pemasok dan pelanggan di jurnal dan kas | Belum mulai. Tempatnya di urutan kerja belum diputuskan |
 
 ## Pilihan yang perlu diputuskan
 
@@ -82,6 +85,8 @@ Perbaikan dikerjakan sesi coding di lingkungan khusus Finlite, dengan perintah d
 | 6 | Pertanyaan agent disimpan di Finlite atau di saluran agent (Telegram)? | **Di Finlite**, supaya klien bisa menjawab dari aplikasi dan jawabannya tersimpan bersama transaksinya |
 | 7 | Pendapatan ongkir dicatat lewat barang jasa "Ongkos Kirim" atau kolom ongkir khusus di faktur? | **Barang jasa**, yang sudah bisa jalan sekarang. Finlite cukup menambah akun dan pemetaannya |
 | 8 | Ongkir yang datang setelah sebagian barang terjual? | Bagian untuk barang yang masih ada **menaikkan harga pokok**, bagian untuk barang yang sudah terjual **langsung ke HPP** (tahap B) |
+| 9 | Perbaikan 8 dikerjakan kapan? | **Setelah paket kecil, sebelum perbaikan 2.** Utang dari jurnal sudah bisa salah sekarang, dan agent nanti juga menulis jurnal |
+| 10 | Mengurangi utang lewat jurnal atau kas harus memilih fakturnya? | **Ya.** Tanpa itu sisa per faktur tidak berubah, dan faktur yang sama bisa terbayar dua kali |
 
 ---
 
@@ -203,7 +208,8 @@ dengan akun pendapatan ongkir sudah bisa dipakai sekarang.
 `6112 Beban Angkut Penjualan`, tetapi belum punya pendapatan ongkir.
 
 **Usulan.** Tambah akun "Pendapatan Ongkos Kirim" di template, pemetaan `sales.shipping_revenue`, dan barang jasa
-"Ongkos Kirim" saat perusahaan baru dibuat. Perusahaan yang sudah ada menambahnya lewat Pengaturan.
+"Ongkos Kirim" saat perusahaan baru memilih template Perdagangan Umum. Perusahaan yang sudah ada menambah akun dan barang
+jasanya sendiri di Master Data. Pemetaannya tidak tampil di Pengaturan, karena faktur memakai akun di barang jasanya.
 
 Apakah ongkir yang ditagih ke pembeli ikut omzet PPh final dan kena PPN masih ditanyakan ke konsultan pajak. Perbaikan ini
 tidak menunggu jawaban itu.
@@ -223,6 +229,38 @@ Finlite.
 **Usulan.** Daftar "Pertanyaan dari asisten" per perusahaan. Tiap pertanyaan menunjuk bukti atau draf yang ditanyakan, berisi
 pilihan jawaban bila ada, dan berstatus menunggu, terjawab, atau batal. Klien menjawab dari Finlite, lalu agent membaca
 jawabannya lewat API dan melanjutkan pencatatan.
+
+## 8. Pemasok dan pelanggan di baris jurnal dan kas
+
+Diminta pemilik pada 2027-01-02. Contohnya: perlengkapan kantor dibeli secara kredit dan dicatat lewat Jurnal Umum. Perlengkapan
+di debit, utang usaha di kredit, lalu nama pemasoknya diisi di baris utang itu.
+
+**Yang belum ada.**
+
+- Baris jurnal tidak punya tempat untuk pemasok atau pelanggan.
+- Pembayaran Lainnya dan Penerimaan Lainnya punya satu kontak untuk seluruh dokumen. Kontak itu tidak sampai ke kartu utang.
+- Kartu utang, umur utang, dan daftar utang terbuka hanya dibaca dari faktur, pembayaran, pemakaian uang muka, dan retur. Begitu
+  juga piutang.
+- Jurnal ke akun utang usaha tetap diterima. Akibatnya saldo buku besar berubah, kartu pemasok tidak, dan tab Rekonsiliasi
+  menampilkan selisih.
+
+**Usulan.**
+
+1. **Penanda di akun.** Tiap akun punya pilihan "Wajib diisi": pemasok, pelanggan, atau tidak ada. Akun yang dipetakan sebagai Akun
+   Hutang dan Akun Piutang otomatis ditandai. Akun lain, misalnya utang atau piutang lain-lain, tidak ditandai, dan pemilik bisa
+   mengubahnya di Daftar Akun.
+2. **Isian di baris.** Saat akun yang ditandai dipilih di Jurnal Umum, Pembayaran Lainnya, atau Penerimaan Lainnya, baris itu meminta
+   pemasok atau pelanggan. Tanpa itu dokumen tidak bisa diposting. Di akun lain isian ini tidak muncul.
+3. **Utangnya bisa dilunasi.** Utang yang dicatat lewat jurnal tampil di kartu pemasok, umur utang, dan daftar utang terbuka, lalu bisa
+   dipilih di Pembayaran Pembelian. Piutang sama, lewat Penerimaan Penjualan.
+4. **Pengurangan utang lewat jurnal atau kas** memilih faktur atau utang mana yang dikurangi, supaya sisa per dokumen tetap benar.
+5. **Void** jurnal membatalkan utangnya. Kalau sebagian sudah dibayar, pembayarannya harus dibatalkan dulu.
+
+Jurnal lama tidak diubah. Baris lama di akun utang atau piutang yang belum punya nama ditampilkan sebagai "Tanpa pemasok" atau "Tanpa
+pelanggan", supaya selisih di Rekonsiliasi bisa dijelaskan.
+
+Perbaikan ini juga memberi jalan untuk tagihan jasa dan perlengkapan yang dibeli kredit. Faktur Pembelian menolaknya, dan perubahan
+di Faktur Pembelian sedang ditunda pemilik.
 
 ## Cek ulang kode (2027-01-02, backend `404ca75`, frontend `0cc49ba`)
 
@@ -339,6 +377,20 @@ Tahap B:
 
 - `app/Shared/Api/AppliesListQuery.php`: filter `amount_min` dan `amount_max`, dengan kolom nominal per model
   (`grand_total`, `amount`, atau `total_amount`), mengikuti pola [list-query-pushdown](../list-query-pushdown/README.md).
+
+### 8. Pemasok dan pelanggan di baris jurnal dan kas
+
+- Migrasi tenant: `chart_of_accounts.subledger_type` (`vendor`, `customer`, atau null) dan `contact_id` (nullable, index) di
+  `journal_entry_lines`, `cash_payment_lines`, `cash_receipt_lines`. Isi awal `subledger_type` dari pemetaan
+  `purchase.accounts_payable` dan `sales.accounts_receivable`.
+- Aturan wajib diperiksa saat posting, bukan hanya di form, dan hanya untuk baris yang ditulis pengguna. Jurnal yang dibuat otomatis
+  dari faktur atau pembayaran tidak ikut diperiksa, karena pemasoknya sudah ada di dokumennya.
+- Sumber baru untuk `APSubsidiaryLedgerService` dan `ARSubsidiaryLedgerService`: baris jurnal yang punya `contact_id`. Keduanya sudah
+  dipakai kartu, umur, utang terbuka, dan `APReconciliationService`/`ARReconciliationService`.
+- Pelunasan: `vendor_payment_lines` dan `sales_receipt_lines` sekarang hanya menunjuk faktur. Perlu cara menunjuk utang dari jurnal,
+  dan sisa utangnya dihitung dari situ.
+- Impor jurnal, pembayaran gaji, aset tetap, dan Workspace juga membuat jurnal atau kas. Semuanya dicek supaya tidak tertolak.
+- Tes: kartu sama dengan buku besar setelah jurnal, bayar sebagian, lunas, dan void, untuk utang dan piutang.
 
 ### 7. Pertanyaan agent
 
