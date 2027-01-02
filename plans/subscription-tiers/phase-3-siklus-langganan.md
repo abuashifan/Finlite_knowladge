@@ -66,6 +66,8 @@ Tabelnya efektif kosong, jadi **sekarang waktu termurah untuk mengubahnya**.
 
 ### 2b. Siklus: bulanan atau tahunan, tidak ada yang lain
 
+> **Diganti 2027-01-02:** semua langganan sekarang per tahun. Bagian ini riwayat.
+
 *"Client hanya bisa memilih pembayaran per bulan atau per tahun."*
 
 Enum tertutup dua nilai: `monthly` | `yearly`. Bukan jumlah hari, bukan jumlah
