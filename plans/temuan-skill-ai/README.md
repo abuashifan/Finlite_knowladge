@@ -26,9 +26,11 @@ saja aturan yang memang sengaja dibuat dari awal. Tiap temuan diakhiri pertanyaa
 | T8 | Mode `draft_approve_post` tidak menahan dokumen kas | Sebagian | |
 | T9 | Jadwal penyusutan tetap setelah sebagian aset dilepas | Dokumen rancangan menulis cara lain | |
 | T10 | Jurnal Umum menolak akun utang, piutang, dan akun berbuku pembantu lain | Ada, dengan tes | |
+| T11 | Dokumen kas selalu tersimpan sebagai draf, juga di posting otomatis | Sebagian | |
+| T12 | Jurnal Umum langsung terposting walau persetujuan diwajibkan di `simple_auto_post` | Tidak ditemukan | |
 
 Nomor di [peta data skill](https://github.com/abuashifan/accounting_skill/blob/main/docs/finlite-peta-data.md): T1 sampai T9 = 21 sampai
-29. T10 berkaitan dengan nomor 12.
+29, T11 = 30, T12 = 31. T10 berkaitan dengan nomor 12.
 
 ## T1. Rekonsiliasi Bank selalu berstatus draf
 
@@ -137,7 +139,7 @@ Nomor di [peta data skill](https://github.com/abuashifan/accounting_skill/blob/m
 - **Tanda disengaja:** dokumen rancangan menulis cara yang berbeda dari kode: "Future depreciation after partial disposal uses the
   remaining depreciable basis" (`docs/implementation_plans/fixed-assets-implementation-plan.md`, juga di dokumen konteksnya). Tes yang ada
   menguji pelepasan seluruh aset; untuk pelepasan sebagian tidak ditemukan.
-- **Untuk skill:** pelepasan aset diserahkan ke orang.
+- **Untuk skill:** pelepasan sebagian aset ditandai untuk ditanyakan dulu.
 - **Pertanyaan:** apakah aturannya berubah setelah dokumen rancangan itu ditulis?
 
 ## T10. Jurnal Umum menolak akun utang, piutang, dan akun berbuku pembantu lain
@@ -151,3 +153,27 @@ Nomor di [peta data skill](https://github.com/abuashifan/accounting_skill/blob/m
   Jurnal Umum. Kode yang dibaca menunjukkan larangannya ada.
 - **Untuk skill:** pembelian kredit di luar modul pembelian memakai akun utang lain, bukan utang usaha.
 - **Pertanyaan:** nanti, saat baris jurnal bisa membawa pemasok atau pelanggan (perbaikan 8), apakah larangan ini tetap berlaku?
+
+## T11. Dokumen kas selalu tersimpan sebagai draf, juga di posting otomatis
+
+- **Yang terjadi sekarang:** di `simple_auto_post`, faktur, penerimaan, pembayaran, retur, Penyesuaian Stok, dan Jurnal Umum langsung
+  terposting saat disimpan. Pembayaran Lainnya, Penerimaan Lainnya, dan Transfer Bank tetap tersimpan sebagai draf dan butuh langkah
+  posting terpisah. Ketiganya tidak membaca pengaturan posting perusahaan.
+- **Dilihat di:** `create` dan `post` di `CashPaymentService`, `CashReceiptService`, dan `BankTransferService`, dibandingkan dengan
+  `shouldAutoPostOnCreateAccountingWorkflow` di modul penjualan dan pembelian.
+- **Tanda disengaja:** tes modul kas menguji alur buat lalu posting (`test_can_create_and_post_cash_payment_and_journal_is_created`, dan
+  tes yang sama untuk penerimaan dan transfer). [Rencana perbaikan](../perbaikan-untuk-skill-ai/README.md) juga sudah mencatat perilaku
+  ini di rincian perbaikan 2. Alasannya tidak ditemukan tertulis.
+- **Untuk skill:** di perusahaan posting otomatis, agent langsung memanggil posting sesudah menyimpan.
+- **Pertanyaan:** apakah dokumen kas memang sengaja selalu lewat draf dulu, walau perusahaannya memakai posting otomatis?
+
+## T12. Jurnal Umum langsung terposting walau persetujuan diwajibkan di `simple_auto_post`
+
+- **Yang terjadi sekarang:** sakelar persetujuan (`approval_enabled`) bisa menyala bersama mode `simple_auto_post`. Dalam keadaan itu
+  dokumen penjualan, pembelian, dan Penyesuaian Stok tersimpan sebagai draf, sedangkan Jurnal Umum langsung terposting.
+- **Dilihat di:** `JournalEntryService` (saat membuat jurnal, hanya mode dan `auto_post_transactions` yang dibaca), dibandingkan dengan
+  `HandlesSalesDocuments`, `HandlesPurchaseDocuments`, dan `StockAdjustmentService`, yang juga membaca `approval_enabled`.
+- **Tanda disengaja:** tes jurnal menguji persetujuan di mode `draft_approve_post`. Gabungan di atas tidak ditemukan di tes atau dokumen
+  yang dibaca.
+- **Untuk skill:** agent mengikuti Finlite, jadi jurnalnya dikirim dan langsung terposting.
+- **Pertanyaan:** apakah persetujuan memang hanya dimaksudkan untuk Jurnal Umum di mode `draft_approve_post`?

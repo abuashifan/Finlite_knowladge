@@ -90,7 +90,7 @@ Perbaikan dikerjakan sesi coding di lingkungan khusus Finlite, dengan perintah d
 | # | Pertanyaan | Saran |
 |---|---|---|
 | 1 | Ongkir dibagi ke barang menurut apa? | **Menurut nilai barang** (harga setelah diskon). Lebih adil untuk barang murah dan mahal dalam satu nota. Pilihan per faktur tetap disediakan: nilai atau jumlah barang |
-| 2 | Agent boleh memposting dokumen apa saja? | Faktur, penerimaan dan pembayaran, serta Pembayaran/Penerimaan Lainnya. **Jurnal Umum tetap draf**, karena tidak ada pemeriksaan otomatis atas akunnya |
+| 2 | Agent boleh memposting dokumen apa saja? | **Diputuskan pemilik, 2027-01-02:** semua jenis transaksi, termasuk Jurnal Umum. Agent mengikuti pengaturan perusahaan: di `simple_auto_post` langsung terposting, di `draft_then_post` dan `draft_approve_post` menjadi draf |
 | 3 | Ada batas nominal posting agent? | Ya, **diatur per perusahaan** (misalnya di atas Rp5.000.000 disimpan sebagai draf). Kosong berarti tanpa batas |
 | 4 | Agent boleh void atau menghapus? | **Tidak.** Void dan hapus tetap oleh orang. Agent cukup memberi tahu kalau ada yang salah |
 | 5 | Berkas bukti disimpan di mana? | Penyimpanan berkas di luar server (S3 atau yang sejenis, misalnya Cloudflare R2). Server Render tidak menyimpan berkas setelah deploy. **Ini berbayar**, jadi keputusannya di pemilik |
