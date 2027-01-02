@@ -1,7 +1,8 @@
 # Temuan saat menyusun skill akuntansi AI
 
 Dibuat 2 Januari 2027 atas permintaan pemilik produk. **Ini daftar temuan, bukan daftar perbaikan.** Sebagian atau semuanya bisa
-saja aturan yang memang sengaja dibuat dari awal. Tiap temuan diakhiri pertanyaan untuk memastikannya.
+saja aturan yang memang sengaja dibuat dari awal. Tiap temuan diakhiri pertanyaan untuk memastikannya, kecuali yang sudah
+diputuskan pemilik: **T11, urgent**.
 
 - **Asalnya:** ditemukan saat menyusun skill jurnal, rekonsiliasi bank, dan tutup bulan (tahap 5) di repo
   [accounting_skill](https://github.com/abuashifan/accounting_skill/blob/main/skills/README.md).
@@ -16,6 +17,7 @@ saja aturan yang memang sengaja dibuat dari awal. Tiap temuan diakhiri pertanyaa
 
 | # | Temuan | Tanda disengaja | Keputusan pemilik |
 |---|---|---|---|
+| **T11** | **URGENT:** Pembayaran Lainnya, Penerimaan Lainnya, dan Transfer Bank tidak ikut posting otomatis | Alasannya tidak ditemukan tertulis | **2 Jan 2027: harus langsung terposting** |
 | T1 | Rekonsiliasi Bank selalu berstatus draf | Sebagian | |
 | T2 | Penyusutan bulan yang sudah ditutup tidak diposting menyusul | Sebagian | |
 | T3 | Dokumen yang sudah dicentang di Rekonsiliasi Bank bisa dibatalkan | Tidak ditemukan | |
@@ -26,11 +28,63 @@ saja aturan yang memang sengaja dibuat dari awal. Tiap temuan diakhiri pertanyaa
 | T8 | Mode `draft_approve_post` tidak menahan dokumen kas | Sebagian | |
 | T9 | Jadwal penyusutan tetap setelah sebagian aset dilepas | Dokumen rancangan menulis cara lain | |
 | T10 | Jurnal Umum menolak akun utang, piutang, dan akun berbuku pembantu lain | Ada, dengan tes | |
-| T11 | Dokumen kas selalu tersimpan sebagai draf, juga di posting otomatis | Sebagian | |
 | T12 | Jurnal Umum langsung terposting walau persetujuan diwajibkan di `simple_auto_post` | Tidak ditemukan | |
 
 Nomor di [peta data skill](https://github.com/abuashifan/accounting_skill/blob/main/docs/finlite-peta-data.md): T1 sampai T9 = 21 sampai
 29, T11 = 30, T12 = 31. T10 berkaitan dengan nomor 12.
+
+## T11. URGENT: dokumen kas tidak ikut posting otomatis
+
+**Diputuskan pemilik, 2 Januari 2027:** perilaku ini salah. Pembayaran Lainnya, Penerimaan Lainnya, dan Transfer Bank harus langsung
+terposting bila perusahaannya memakai posting otomatis.
+
+- **Yang terjadi sekarang:** di perusahaan dengan mode `simple_auto_post`, ketiga dokumen itu tetap tersimpan sebagai draf. Jurnalnya baru
+  ada setelah posting dipanggil terpisah (`PATCH /api/cash-bank/.../{id}/post`). Akibatnya uang yang keluar, masuk, atau dipindahkan
+  belum tercatat di buku besar sampai ada yang menekan posting.
+- **Yang diharapkan:** mengikuti pengaturan perusahaan seperti dokumen lain. Di `simple_auto_post` tanpa kewajiban persetujuan, menyimpan
+  berarti langsung terposting. Di `draft_then_post`, `draft_approve_post`, atau saat `approval_enabled` menyala, tetap draf.
+
+**Letaknya di kode** (`laravel_backend`, `404ca75`)
+
+| Dokumen | Berkas | Fungsi `create` |
+|---|---|---|
+| Pembayaran Lainnya | `app/Modules/CashBank/Services/CashPaymentService.php` | baris 82, `'status' => 'draft'` lalu langsung selesai |
+| Penerimaan Lainnya | `app/Modules/CashBank/Services/CashReceiptService.php` | baris 86, sama |
+| Transfer Bank | `app/Modules/CashBank/Services/BankTransferService.php` | baris 78, sama |
+
+Ketiganya tidak membaca pengaturan posting perusahaan di mana pun.
+
+**Cara modul lain melakukannya**
+
+- Penjualan: `SalesReceiptService::create` menyimpan draf, lalu di transaksi database yang sama memanggil `post()` bila
+  `shouldAutoPostOnCreateAccountingWorkflow()` bernilai benar. Fungsi itu ada di
+  `app/Modules/Sales/Services/Concerns/HandlesSalesDocuments.php`.
+- Pembelian: pola yang sama di `VendorPaymentService::create` dan `HandlesPurchaseDocuments.php`.
+- Syaratnya: `approval_enabled` mati, mode `simple_auto_post`, dan `auto_post_transactions` menyala.
+
+**Yang ikut terkait**
+
+- **Pencairan Workspace memakai fungsi yang sama.** `WorkspaceDisbursementService` memanggil `CashPaymentService::create` saat QC disetujui,
+  dan QC hanya bisa dibuka lagi selama kas keluarnya masih draf atau sudah dibatalkan (`WORKSPACE_QC_CANNOT_REOPEN`). Keputusan di atas
+  belum membahas pencairan ini, jadi perlu ditanyakan ke pemilik: ikut langsung terposting, atau tetap draf?
+- **Peringatan anggaran** untuk Pembayaran Lainnya sekarang dikirim di jawaban endpoint posting (`CashPaymentController::post`), bukan di
+  jawaban saat menyimpan.
+- **Memanggil posting dua kali aman.** `post()` ketiganya mengembalikan dokumen apa adanya bila statusnya sudah `posted`, tanpa jurnal
+  kedua.
+
+**Cara memeriksa hasilnya**
+
+1. Perusahaan `simple_auto_post`, persetujuan mati: simpan masing-masing dari ketiga dokumen. Statusnya langsung `posted`, `journal_entry_id`
+   terisi, dan jurnalnya tepat satu serta seimbang.
+2. `draft_then_post`, `draft_approve_post`, dan `simple_auto_post` dengan persetujuan menyala: ketiganya tetap `draft`, tanpa jurnal.
+3. Panggil posting lagi pada dokumen yang sudah terposting: tidak ada jurnal kedua.
+4. Tanggal di bulan yang sudah ditutup, di `simple_auto_post`: ditolak, dan tidak ada draf yang tertinggal.
+5. Pembayaran Lainnya dengan PPh yang dipotong: catatan pemotongannya terbentuk satu kali.
+6. Saldo kas dan bank di laporan berubah tanpa langkah posting tambahan.
+7. Pencairan Workspace berjalan sesuai jawaban pemilik untuk pertanyaan di atas.
+
+**Untuk skill:** selama belum berubah, agent memposting sesudah menyimpan. Agent membaca status di jawabannya dulu, dan hanya memposting
+bila masih `draft`, jadi skill tetap benar sesudah Finlite berubah.
 
 ## T1. Rekonsiliasi Bank selalu berstatus draf
 
@@ -153,19 +207,6 @@ Nomor di [peta data skill](https://github.com/abuashifan/accounting_skill/blob/m
   Jurnal Umum. Kode yang dibaca menunjukkan larangannya ada.
 - **Untuk skill:** pembelian kredit di luar modul pembelian memakai akun utang lain, bukan utang usaha.
 - **Pertanyaan:** nanti, saat baris jurnal bisa membawa pemasok atau pelanggan (perbaikan 8), apakah larangan ini tetap berlaku?
-
-## T11. Dokumen kas selalu tersimpan sebagai draf, juga di posting otomatis
-
-- **Yang terjadi sekarang:** di `simple_auto_post`, faktur, penerimaan, pembayaran, retur, Penyesuaian Stok, dan Jurnal Umum langsung
-  terposting saat disimpan. Pembayaran Lainnya, Penerimaan Lainnya, dan Transfer Bank tetap tersimpan sebagai draf dan butuh langkah
-  posting terpisah. Ketiganya tidak membaca pengaturan posting perusahaan.
-- **Dilihat di:** `create` dan `post` di `CashPaymentService`, `CashReceiptService`, dan `BankTransferService`, dibandingkan dengan
-  `shouldAutoPostOnCreateAccountingWorkflow` di modul penjualan dan pembelian.
-- **Tanda disengaja:** tes modul kas menguji alur buat lalu posting (`test_can_create_and_post_cash_payment_and_journal_is_created`, dan
-  tes yang sama untuk penerimaan dan transfer). [Rencana perbaikan](../perbaikan-untuk-skill-ai/README.md) juga sudah mencatat perilaku
-  ini di rincian perbaikan 2. Alasannya tidak ditemukan tertulis.
-- **Untuk skill:** di perusahaan posting otomatis, agent langsung memanggil posting sesudah menyimpan.
-- **Pertanyaan:** apakah dokumen kas memang sengaja selalu lewat draf dulu, walau perusahaannya memakai posting otomatis?
 
 ## T12. Jurnal Umum langsung terposting walau persetujuan diwajibkan di `simple_auto_post`
 
