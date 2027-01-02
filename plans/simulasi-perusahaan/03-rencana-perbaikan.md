@@ -1,6 +1,6 @@
 # Rencana perbaikan temuan simulasi
 
-Dibuat 2027-01-02 dari temuan tahap 0 dan 1. **Status: paket A dan B sudah di-merge 2027-01-02. C dan D belum.** Status tiap temuan dicatat di
+Dibuat 2027-01-02 dari temuan tahap 0 dan 1. **Status: paket A dan B sudah di-merge 2027-01-02. C, D, dan E belum.** Status tiap temuan dicatat di
 [TRACKER.md](TRACKER.md).
 
 Semua angka di laporan keuangan utama sudah cocok dengan kunci. Yang salah tempat hanya pembagian Arus Kas. Sisanya soal
@@ -14,8 +14,9 @@ alur kerja, izin, dan tampilan.
 | **B. Aset tetap** | Umur aset, beli aset lewat faktur, kartu aset, arus kas investasi | 1, 2, 5, 7, 14 | Backend, frontend |
 | **C. Izin dan Beranda** | Beranda tanpa izin, daftar pilihan kosong | 3, 6, 13, 15 | Backend, frontend |
 | **D. Laporan dan bahasa** | Kolom status, transfer kas, urutan Neraca, istilah Inggris | 8, 9, 11, 12 | Backend, frontend |
+| **E. Temuan triwulan 1** | Hubungan antar dokumen, isian yang hilang, stok ganda, PPN bulanan, perkiraan PPh Badan | 17-22, 26 | Backend, frontend |
 
-Urutan pengerjaan A, B, C, D. Tiap paket menjadi satu PR per repo dan bisa dirilis sendiri. Tidak ada yang membutuhkan migrasi
+Urutan semula A, B, C, D. Paket E diusulkan didahulukan. Tiap paket menjadi satu PR per repo dan bisa dirilis sendiri. Tidak ada yang membutuhkan migrasi
 database.
 
 ## A. Dokumen dan alur
@@ -127,6 +128,20 @@ Judul grafik diubah menjadi "6 bulan terakhir", sesuai isinya.
 | 9 | Transfer antar rekening sendiri menjadi baris tersendiri, tidak memunculkan peringatan, dan tidak menambah jumlah kas masuk dan keluar. Saldo per rekening tetap menampilkannya |
 | 12 | Neraca diurutkan menurut kode akun, judul tidak dobel, dan akun bersaldo nol disembunyikan. PPN Masukan (2140) tetap di Aset |
 | 11 | Terjemahkan Kapitalisasi, Rekonsiliasi Aset, Aktivitas Terbaru, dan keterangan jurnal baru. Nama "Fixed Asset Clearing" di template menjadi "Perantara Aset Tetap". Jurnal dan akun yang sudah ada tidak diubah |
+
+## E. Temuan triwulan 1
+
+Temuan 20 disetujui dan dikerjakan 2027-01-02, belum di-merge. Yang lain masih usulan. Temuan ringan 23-25 menyusul di
+paket D.
+
+| Temuan | Penyebab | Perbaikan |
+|---|---|---|
+| 20 | Formulir faktur tidak mengirim hubungan barisnya ke dokumen asal, lalu server mengganti semua baris dengan kiriman itu | Server mempertahankan hubungan baris yang sudah ada, dan formulir ikut mengirimkannya. Semua dokumen yang bisa dibuat dari dokumen lain diperiksa. Faktur yang telanjur terputus perlu dicari dan disambungkan lagi |
+| 26 | Faktur tanpa Pengiriman atau Penerimaan di kepalanya selalu menggerakkan stok, walaupun pesanannya sudah dikirim atau diterima | Faktur dari pesanan hanya menggerakkan stok untuk jumlah yang belum dikirim atau diterima. Dialog tidak menawarkan pesanan yang barangnya sudah bergerak, tetapi menawarkan pengiriman atau penerimaannya |
+| 18 | Tombol status tidak menyimpan isian layar | Tombol status menyimpan dulu, seperti tombol Post. Dikerjakan **setelah** 20, karena menyimpan lebih sering juga memutus hubungan lebih sering |
+| 19, 21 | Akun PPN dilindungi dari jurnal manual, dan kelebihan PPN tidak dibawa ke bulan berikutnya | Kelebihan bulan lalu ikut dihitung di Kalender Pajak, lalu ada tombol untuk menutup PPN satu bulan yang membuat jurnalnya. Bulan sebelum perusahaan mulai mencatat tidak ditagih |
+| 22 | Laba sampai hari ini dikurangi penyusutan pajak setahun | Selama tahun berjalan, penyusutan pajak dihitung sampai bulan ini saja |
+| 17 | Tombol tampil tanpa melihat izin Konversi | Tombol disembunyikan bila tidak ada izinnya, dan pesannya memakai bahasa Indonesia |
 
 ## Cara memeriksa setiap paket
 
