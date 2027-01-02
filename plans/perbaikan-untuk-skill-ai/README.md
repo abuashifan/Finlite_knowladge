@@ -1,7 +1,8 @@
 # Rencana perbaikan Finlite untuk skill akuntansi AI
 
 Dibuat 2027-01-02 atas permintaan pemilik produk ("Susun rencana perbaikan", lalu "Simpan di repo Finlite").
-**Status: usulan untuk dibahas. Belum ada kode, migrasi, atau branch Finlite yang diubah.**
+**Status: masuk daftar yang harus diperbaiki (2027-01-02). Tiap perbaikan dibahas dulu dengan pemilik sebelum kodenya ditulis.**
+Belum ada kode, migrasi, atau branch Finlite yang diubah.
 
 Skill akuntansi AI ada di repo `Accounting_Skill` (`skills/`, peta datanya di `docs/finlite-peta-data.md`). Skill itu
 membaca bukti transaksi, menentukan jenisnya, lalu mengisi dokumen Finlite lewat REST API. Saat menyusun skill, ditemukan
@@ -16,6 +17,8 @@ Finlite masih tahap pengembangan dan semua transaksinya data uji, jadi perubahan
 |---|---|
 | 2027-01-02 | Ongkir pembelian **barang dagangan** masuk harga pokok persediaan, dan Finlite yang diperbaiki. Ongkir pembelian **perlengkapan** (plastik kemasan, ATK) dicatat sebagai beban perlengkapan. |
 | 2027-01-02 | Agent boleh menyimpan draf lewat API, dan **boleh juga memposting**, bukan hanya draf. |
+| 2027-01-02 | Ongkos kirim **tidak boleh ditambahkan ke harga produk di perusahaan agen gas**. Boleh di perdagangan biasa, manufaktur, dan yayasan. |
+| 2027-01-02 | Urutan kerja: 4, 5, 6, lalu 2, 3, 7, 1 tahap A, 1 tahap B. Ongkir paling akhir karena paling berisiko. |
 
 Keputusan kedua berbeda dengan aturan 1 di [rencana AI agent](../ai-agent/README.md) ("AI tidak pernah menyimpan,
 memposting, atau menghapus"). Aturan itu perlu diubah saat rencana ini disetujui. Dokumen ai-agent belum diubah.
@@ -49,6 +52,8 @@ tercatat. Perbaikan 1 juga menutup masalah ini.
    belakangan karena paling berisiko, dan skill pembelian (tahap 2) menunggu ini.
 6. **Perbaikan 1, tahap B.** Ongkir di faktur dari Penerimaan Barang, ongkir dari jasa kirim terpisah, dan ongkir yang
    datang setelah barang terjual.
+
+Sampai perbaikan 1 selesai, ongkir pembelian dicatat lewat Pembayaran Lainnya.
 
 Kalau ongkir pembelian mau didahulukan, tahap A bisa naik ke nomor 1. Paket kecil tidak bergantung padanya.
 
@@ -98,7 +103,28 @@ Contoh: beli 100 barang Rp1.000.000 dengan ongkir Rp50.000. Harga pokoknya Rp10.
 
 Ongkir itu baru menjadi beban lewat HPP saat barangnya terjual.
 
-**Tahap A** (dikerjakan dulu): faktur pembelian langsung, tanpa Penerimaan Barang. **Tahap B**: faktur dari Penerimaan Barang
+**Tidak berlaku untuk agen gas.** Di perusahaan agen gas, bagian Biaya tambahan tidak ditampilkan dan server juga menolaknya.
+Ongkir agen gas tetap dicatat terpisah, tidak pernah masuk harga produk. Jenis usahanya bisa dibaca dari template akun yang dipakai
+saat perusahaan dibuat. Di jenis usaha lain fitur ini tersedia:
+
+- **Perdagangan biasa:** seperti contoh di atas.
+- **Manufaktur:** ongkir pembelian bahan baku bisa masuk harga bahan bakunya. Finlite baru punya susunan akun manufaktur dan belum
+  punya pencatatan produksi, jadi ongkir itu belum bisa mengalir sampai ke harga pokok barang jadi.
+- **Yayasan:** untuk barang yang disimpan sebagai stok. Belum ada template akun yayasan, jadi sekarang memakai template lain atau
+  Kosong.
+
+**PPN-nya** (ditanyakan pemilik 2027-01-02):
+
+- **Ongkir ditagih pemasok di faktur yang sama:** ikut dasar PPN, karena semua biaya yang diminta penjual termasuk Harga Jual (UU PPN
+  Pasal 1 angka 18, lihat [aturan pajak](../modul-pajak/00-aturan-pajak.md)). Di contoh atas PPN Masukannya 11% x Rp1.050.000 =
+  Rp115.500.
+- **Ongkir dari jasa kirim lain** (tahap B): PPN barang dihitung dari harga barang saja. PPN ongkirnya mengikuti faktur jasa kirim
+  itu, karena tarifnya bisa berbeda. Karena itu tiap baris biaya punya PPN sendiri, tidak disalin dari barangnya.
+- **Harga pokok tidak berisi PPN** bila PPN-nya dikreditkan. Bila tidak dikreditkan, misalnya perusahaan bukan PKP, PPN barang dan
+  PPN ongkir ikut masuk harga pokok.
+- **PPN penjualan tidak berubah:** dihitung dari harga jual, tidak dari harga pokok.
+
+**Tahap A**: faktur pembelian langsung, tanpa Penerimaan Barang. **Tahap B**: faktur dari Penerimaan Barang
 (barangnya sudah masuk stok duluan), ongkir dari jasa kirim yang menagih terpisah, dan ongkir yang datang setelah sebagian
 barang terjual. Tahap B butuh jenis mutasi stok baru yang hanya mengubah nilai, tanpa mengubah jumlah barang. Sampai tahap B
 ada, faktur dari Penerimaan Barang yang berisi biaya tambahan ditolak dengan pesan yang jelas.
@@ -197,6 +223,19 @@ Finlite.
 **Usulan.** Daftar "Pertanyaan dari asisten" per perusahaan. Tiap pertanyaan menunjuk bukti atau draf yang ditanyakan, berisi
 pilihan jawaban bila ada, dan berstatus menunggu, terjawab, atau batal. Klien menjawab dari Finlite, lalu agent membaca
 jawabannya lewat API dan melanjutkan pencatatan.
+
+## Cek ulang kode (2027-01-02, backend `404ca75`, frontend `0cc49ba`)
+
+Isi rencana masih sesuai dengan kode. Tambahan yang ditemukan:
+
+- **4.** Pesanan Penjualan sudah punya nomor PO pelanggan (`customer_po_number`) dan ikut dicari. Faktur Penjualan, Penerimaan
+  Lainnya, Pembayaran Lainnya, dan Penerimaan Penjualan belum punya kolom seperti itu. Formulir layar juga belum punya cara umum
+  untuk peringatan yang butuh konfirmasi, jadi bagian itu harus dibuat.
+- **5.** Template Agen Gas sudah punya akun 4130 Pendapatan Jasa Antar. Di Perdagangan Umum kode 4130 masih kosong, jadi bisa
+  dipakai. Kunci pemetaannya belum ada di kedua template.
+- **6.** Kolom nominalnya `grand_total` di faktur dan `amount` di dokumen kas. Jurnal Umum menyimpan nilainya di baris, jadi perlu
+  cara sendiri.
+- **1.** Perbaikan temuan simulasi 20 dan 26 mengubah `VendorBillService` setelah rencana ini ditulis. Nomor barisnya bisa bergeser.
 
 ---
 

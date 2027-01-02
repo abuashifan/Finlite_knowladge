@@ -14,10 +14,11 @@ alur kerja, izin, dan tampilan.
 | **B. Aset tetap** | Umur aset, beli aset lewat faktur, kartu aset, arus kas investasi | 1, 2, 5, 7, 14 | Backend, frontend |
 | **C. Izin dan Beranda** | Beranda tanpa izin, daftar pilihan kosong | 3, 6, 13, 15 | Backend, frontend |
 | **D. Laporan dan bahasa** | Kolom status, transfer kas, urutan Neraca, istilah Inggris | 8, 9, 11, 12 | Backend, frontend |
-| **E. Temuan triwulan 1** | Hubungan antar dokumen, isian yang hilang, stok ganda, PPN bulanan, perkiraan PPh Badan | 17-22, 26 | Backend, frontend |
+| **E. Temuan triwulan 1 dan 2** | Hubungan antar dokumen, isian yang hilang, stok ganda, PPN bulanan, perkiraan PPh Badan, opname, void | 17-22, 26-28 | Backend, frontend |
+| **F. Untuk skill AI** | Tujuh hal yang belum ada di Finlite, termasuk ongkir pembelian | S1-S7 | Lihat [perbaikan-untuk-skill-ai](../perbaikan-untuk-skill-ai/README.md) |
 
-Urutan semula A, B, C, D. Paket E diusulkan didahulukan. Tiap paket menjadi satu PR per repo dan bisa dirilis sendiri. Tidak ada yang membutuhkan migrasi
-database.
+Urutan semula A, B, C, D. Paket E diusulkan didahulukan. Tiap paket menjadi satu PR per repo dan bisa dirilis sendiri. Paket A sampai E tidak
+membutuhkan migrasi kolom baru, sedangkan paket F membutuhkannya.
 
 ## A. Dokumen dan alur
 
@@ -129,9 +130,9 @@ Judul grafik diubah menjadi "6 bulan terakhir", sesuai isinya.
 | 12 | Neraca diurutkan menurut kode akun, judul tidak dobel, dan akun bersaldo nol disembunyikan. PPN Masukan (2140) tetap di Aset |
 | 11 | Terjemahkan Kapitalisasi, Rekonsiliasi Aset, Aktivitas Terbaru, dan keterangan jurnal baru. Nama "Fixed Asset Clearing" di template menjadi "Perantara Aset Tetap". Jurnal dan akun yang sudah ada tidak diubah |
 
-## E. Temuan triwulan 1
+## E. Temuan triwulan 1 dan 2
 
-Temuan 20 dan 26 sudah live 2027-01-02. Yang lain masih usulan. Temuan ringan 23-25 menyusul di
+Temuan 20 dan 26 sudah live 2027-01-02. Yang lain masih usulan. Temuan ringan 23-25 dan 29 menyusul di
 paket D.
 
 | Temuan | Penyebab | Perbaikan |
@@ -142,6 +143,8 @@ paket D.
 | 19, 21 | Akun PPN dilindungi dari jurnal manual, dan kelebihan PPN tidak dibawa ke bulan berikutnya | Kelebihan bulan lalu ikut dihitung di Kalender Pajak, lalu ada tombol untuk menutup PPN satu bulan yang membuat jurnalnya. Bulan sebelum perusahaan mulai mencatat tidak ditagih |
 | 22 | Laba sampai hari ini dikurangi penyusutan pajak setahun | Selama tahun berjalan, penyusutan pajak dihitung sampai bulan ini saja |
 | 17 | Tombol tampil tanpa melihat izin Konversi | Tombol disembunyikan bila tidak ada izinnya, dan pesannya memakai bahasa Indonesia |
+| 27 | Jumlah fisik disimpan per baris, sedangkan tombol "Tandai Selesai Hitung" hanya memeriksa bahwa kotaknya terisi di layar | Tombol itu menyimpan semua baris dulu. Server menolak bila masih ada baris kosong. Opname yang belum difinalisasi bisa dibuka lagi untuk diperbaiki |
+| 28 | Lima belas formulir tidak menangani penolakan dari server saat Void | Satu penanganan bersama di dialog Void, sehingga semua formulir menampilkan alasannya |
 
 ## Cara memeriksa setiap paket
 
