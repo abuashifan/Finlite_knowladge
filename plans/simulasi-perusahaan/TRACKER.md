@@ -4,9 +4,9 @@ Status: ⬜ belum · 🔄 dikerjakan · ⏸️ menunggu · ✅ cocok dengan kunc
 
 | Tahap | Titik periksa | Status | Catatan |
 |---|---|---|---|
-| Rencana dan kunci jawaban | - | ⏸️ | Menunggu persetujuan pemilik produk |
-| 0. Persiapan | Jam tampil benar | ⬜ | |
-| 1. Pendirian | TP1 | ⬜ | |
+| Rencana dan kunci jawaban | - | ✅ | Disetujui pemilik produk 2027-01-02 |
+| 0. Persiapan | Jam tampil benar | ✅ | Backend `ffe35f9`, frontend `16d3266`. Formulir, nomor dokumen, dan jurnal memakai tanggal simulasi. Kode backend tidak memakai jam Postgres |
+| 1. Pendirian | TP1 | ✅ | Semua akun sama dengan kunci. 12 laporan dan semua tab Rekonsiliasi dibaca. Umur pikap menunggu keputusan (temuan 1) |
 | 2-3. Triwulan 1 2026 | TP2 | ⬜ | |
 | 2-3. Triwulan 2 2026 | TP3 | ⬜ | |
 | 2-3. Triwulan 3 2026 | TP4 | ⬜ | |
@@ -22,9 +22,40 @@ Status: ⬜ belum · 🔄 dikerjakan · ⏸️ menunggu · ✅ cocok dengan kunc
 
 | # | Tanggal simulasi | Tingkat | Temuan | Jalan keluar | Diperbaiki di |
 |---|---|---|---|---|---|
+| 1 | 6 Jan 2026 | Sedang | Umur aset hanya bisa 4, 8, 10, 16, atau 20 tahun. Skenario memakai pikap 5 tahun | Sementara diisi 4 tahun. Kunci belum diubah | |
+| 2 | 6 Jan 2026 | Sedang | Aset yang dibeli lewat Faktur Pembelian masuk Arus Kas **Operasional**, seharusnya Investasi. Jumlah kas totalnya tetap benar | Tidak ada | |
+| 3 | 6 Jan 2026 | Sedang | Pengguna tanpa izin dashboard disambut kotak merah "Dashboard gagal dimuat" dan tulisan "Backend belum menyediakan endpoint" setiap kali masuk | Beri izin dashboard | |
+| 4 | 6 Jan 2026 | Sedang | Mode "Draft lalu Post" dipilih, tetapi Faktur Pembelian tetap harus di-Approve dulu sebelum Post | Klik Approve, lalu Post | |
+| 5 | 6 Jan 2026 | Sedang | "Tambah Item" di Faktur Pembelian selalu membuka pemilih produk, jadi baris aset kedua tidak bisa langsung ditambah | Pilih produk apa saja, lalu ubah barisnya menjadi Aset | |
+| 6 | 6 Jan 2026 | Sedang | Petugas Pembelian tanpa izin Aktiva Tetap mendapat daftar kategori aset kosong tanpa penjelasan | Beri izin "Kategori & pengaturan aktiva: Lihat" | |
+| 7 | 6 Jan 2026 | Sedang | Setelah faktur aset diposting, tidak ada petunjuk bahwa kartu aset masih harus dibuat dan dikapitalisasi. Nilainya tertahan di akun perantara 1590 | Buat kartu di Daftar Aset, lalu Kapitalisasi | |
+| 8 | 2 Jan 2026 | Ringan | Daftar Penerimaan Lainnya tidak menampilkan status, jadi draf dan yang sudah diposting tidak bisa dibedakan | Buka dokumennya | |
+| 9 | 6 Jan 2026 | Ringan | Transfer antar rekening sendiri memunculkan peringatan "Sebagian arus kas belum terklasifikasi" dan ikut menambah jumlah kas masuk dan keluar | Abaikan, hasil bersihnya nol | |
+| 10 | 6 Jan 2026 | Ringan | Faktur bertanggal besok atau tahun depan bisa disimpan dan di-Approve, baru ditolak saat Post | - | |
+| 11 | 6 Jan 2026 | Ringan | Masih ada tulisan Inggris atau istilah teknis: dialog Kapitalisasi (Amount, Source Type, Source ID), Rekonsiliasi Aset, akun "Fixed Asset Clearing", isi jurnal, dan Aktivitas Terbaru | - | |
+| 12 | 6 Jan 2026 | Ringan | Neraca menaruh PPN Masukan (2140) di antara Bank dan Kendaraan, menampilkan akun bersaldo nol, dan menulis judul "ASET" dua kali | - | |
+| 13 | 2 Jan 2026 | Ringan | Judul grafik Arus Kas di Beranda "3 bulan terakhir", tetapi isinya 6 bulan | - | |
+
+## Uji penolakan
+
+| Perbuatan | Hasil |
+|---|---|
+| Transaksi Januari 2027 sebelum 2026 ditutup | ✅ Ditolak saat Post |
+| Transaksi bertanggal besok | ✅ Ditolak saat Post |
+| Nomor faktur pemasok yang sama dua kali | ✅ Ditolak, pesannya menyebut dokumen yang lama |
+| Peran Penjualan membuka data gaji | ✅ Ditolak |
+| Peran Pemeriksa membuat kontak | ✅ Ditolak |
+| Yang lain | ⬜ Di tahap berikutnya |
+
+## Sesudah simulasi selesai
+
+- **Template hak akses per peran** (permintaan pemilik, 2027-01-02): saat mengundang pengguna, pilih peran lalu centangnya terisi.
+  Hanya titik awal, bukan aturan, dan tetap bisa diubah bebas. Bahannya lima peran yang dipakai di simulasi ini, termasuk
+  temuan 3 dan 6.
 
 ## Catatan
 
 | Tanggal | Catatan |
 |---|---|
 | 2027-01-02 | Rencana, skenario, dan kunci jawaban dibuat. Kunci dihitung dengan skrip di luar Finlite: semua jurnal seimbang, kas tidak pernah minus, dan semua akun nol di akhir. Simulasinya belum dijalankan. |
+| 2027-01-02 | Tahap 0 dan 1 dijalankan di server sementara. Petugas lima peran diundang lewat layar Undangan dengan izin berbeda. Semua transaksi dikerjakan lewat layar. |
