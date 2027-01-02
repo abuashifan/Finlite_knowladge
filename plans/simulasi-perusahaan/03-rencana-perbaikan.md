@@ -14,7 +14,7 @@ alur kerja, izin, dan tampilan.
 | **B. Aset tetap** | Umur aset, beli aset lewat faktur, kartu aset, arus kas investasi | 1, 2, 5, 7, 14 | Backend, frontend |
 | **C. Izin dan Beranda** | Beranda tanpa izin, daftar pilihan kosong | 3, 6, 13, 15 | Backend, frontend |
 | **D. Laporan dan bahasa** | Kolom status, transfer kas, urutan Neraca, istilah Inggris | 8, 9, 11, 12 | Backend, frontend |
-| **E. Temuan triwulan 1** | Hubungan antar dokumen, isian yang hilang, PPN bulanan, perkiraan PPh Badan | 17-22 | Backend, frontend |
+| **E. Temuan triwulan 1** | Hubungan antar dokumen, isian yang hilang, stok ganda, PPN bulanan, perkiraan PPh Badan | 17-22, 26 | Backend, frontend |
 
 Urutan semula A, B, C, D. Paket E diusulkan didahulukan. Tiap paket menjadi satu PR per repo dan bisa dirilis sendiri. Tidak ada yang membutuhkan migrasi
 database.
@@ -131,12 +131,13 @@ Judul grafik diubah menjadi "6 bulan terakhir", sesuai isinya.
 
 ## E. Temuan triwulan 1
 
-Usulan, belum disetujui. Temuan 20 didahulukan karena bisa membuat utang atau piutang ganda. Temuan ringan 23-25 menyusul di
+Temuan 20 disetujui dan dikerjakan 2027-01-02, belum di-merge. Yang lain masih usulan. Temuan ringan 23-25 menyusul di
 paket D.
 
 | Temuan | Penyebab | Perbaikan |
 |---|---|---|
 | 20 | Formulir faktur tidak mengirim hubungan barisnya ke dokumen asal, lalu server mengganti semua baris dengan kiriman itu | Server mempertahankan hubungan baris yang sudah ada, dan formulir ikut mengirimkannya. Semua dokumen yang bisa dibuat dari dokumen lain diperiksa. Faktur yang telanjur terputus perlu dicari dan disambungkan lagi |
+| 26 | Faktur tanpa Pengiriman atau Penerimaan di kepalanya selalu menggerakkan stok, walaupun pesanannya sudah dikirim atau diterima | Faktur dari pesanan hanya menggerakkan stok untuk jumlah yang belum dikirim atau diterima. Dialog tidak menawarkan pesanan yang barangnya sudah bergerak, tetapi menawarkan pengiriman atau penerimaannya |
 | 18 | Tombol status tidak menyimpan isian layar | Tombol status menyimpan dulu, seperti tombol Post. Dikerjakan **setelah** 20, karena menyimpan lebih sering juga memutus hubungan lebih sering |
 | 19, 21 | Akun PPN dilindungi dari jurnal manual, dan kelebihan PPN tidak dibawa ke bulan berikutnya | Kelebihan bulan lalu ikut dihitung di Kalender Pajak, lalu ada tombol untuk menutup PPN satu bulan yang membuat jurnalnya. Bulan sebelum perusahaan mulai mencatat tidak ditagih |
 | 22 | Laba sampai hari ini dikurangi penyusutan pajak setahun | Selama tahun berjalan, penyusutan pajak dihitung sampai bulan ini saja |
