@@ -16,9 +16,12 @@ Status: ⬜ belum · 🔄 dikerjakan · ⏸️ menunggu · ✅ selesai dan sudah
 | 4 | Kalender dan ekspor Coretax | ✅ live 2026-12-30, dinyatakan selesai oleh pemilik produk 2026-12-31. Uji impor di Coretax menyusul | [PR 83](https://github.com/abuashifan/laravel_backend/pull/83), [PR 85](https://github.com/abuashifan/laravel_backend/pull/85) | [PR 60](https://github.com/abuashifan/react_frontend/pull/60), [PR 62](https://github.com/abuashifan/react_frontend/pull/62) | ⬜ |
 | 5 | PPh Badan, 25, 29 | ✅ live 2026-12-31 | [PR 86](https://github.com/abuashifan/laravel_backend/pull/86) | [PR 63](https://github.com/abuashifan/react_frontend/pull/63) | ⬜ |
 | 6 | PPh 21 | ✅ live 2027-01-01 | [PR 87](https://github.com/abuashifan/laravel_backend/pull/87) | [PR 64](https://github.com/abuashifan/react_frontend/pull/64) | ⬜ |
+| - | Panduan Mulai dan tanda "sudah dibayar sebelumnya" | 🔄 selesai di branch, belum di `main` | - | - | tidak perlu |
 
 ## Menunggu pemilik produk
 
+- [ ] Langganan add-on bulanan atau tahunan saja (Fase 0). Sekarang bisa keduanya, jadi client bisa berlangganan sebulan di akhir
+  tahun dan menghitung pajak setahun. Setelah habis, hitungan bulan baru juga masih terbaca; yang terkunci hanya mengisi dan posting
 - [ ] Harga dan lama masa coba add-on (Fase 0)
 - [ ] Konsultan pajak pemeriksa (Fase 1-6)
 - [x] Laporan selisih PPN dan PPh, serta peringatan dan alasan (tidak wajib) bila PKP menjual tanpa PPN: disetujui 2026-12-29
@@ -37,6 +40,7 @@ Status: ⬜ belum · 🔄 dikerjakan · ⏸️ menunggu · ✅ selesai dan sudah
 - [x] Pemetaan akun `tax.*` dan akun di template COA
 - [x] Menu Pajak, layar "Aktifkan add-on", bagian add-on di admin
 - [x] Tes wajib fase ini, dicoba di browser
+- [x] Panduan Mulai untuk client yang berlangganan di tengah atau akhir tahun (diminta pemilik produk 2027-01-02)
 
 ## Fase 1: PPN LPG 3 kg
 
@@ -76,6 +80,7 @@ Status: ⬜ belum · 🔄 dikerjakan · ⏸️ menunggu · ✅ selesai dan sudah
 - [x] Omzet bulanan dari akun yang ditandai, ditambah omzet luar
 - [x] Hitung, posting, dan setor, dengan penjelasan "Dari Mana Angka Ini?"
 - [x] Contoh hitungan lulus sebagai tes, dicoba di browser
+- [x] Tanda "Sudah Dibayar Sebelumnya" untuk bulan yang pajaknya sudah dibayar dan dicatat di luar menu Pajak
 - [ ] Untuk konsultan: apakah retur penjualan mengurangi omzet (awalnya tidak, bisa diubah pengguna)
 
 ## Fase 3: Pemotongan PPh
@@ -127,6 +132,7 @@ Status: ⬜ belum · 🔄 dikerjakan · ⏸️ menunggu · ✅ selesai dan sudah
 
 | Tanggal | Catatan |
 |---|---|
+| 2027-01-02 | Panduan Mulai dan tanda "Sudah Dibayar Sebelumnya" dikerjakan di backend dan frontend. Dicoba di browser dengan Postgres untuk skema UMKM dan tarif umum, termasuk menandai dan memposting bulan yang sama secara bersamaan. |
 | 2027-01-01 | Fase 6 dikerjakan di backend dan frontend. Contoh resmi PMK 168/2023 lulus sebagai tes. Dicoba di browser dengan Postgres: karyawan, gaji, hitungan, Excel, posting dan setoran bersamaan, batal posting, dan kalender. |
 | 2026-12-31 | Fase 5 dikerjakan di backend dan frontend. Contoh di rencana dan contoh penjelasan UU PPh lulus sebagai tes. Dicoba di browser dengan Postgres: koreksi, penyusutan, rugi, angsuran, posting, hitung ulang, setoran, pembatalan, dan Excel. |
 | 2026-12-31 | Fase 4 dinyatakan selesai atas keputusan pemilik produk. Berkas XML belum pernah diimpor ke Coretax, jadi jangan disebut sudah diterima Coretax. |
