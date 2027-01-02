@@ -72,6 +72,9 @@ bulan menampilkan rumus langkah demi langkah, peraturan yang dipakai, dan pendap
 - **Pembulatan** ke rupiah terdekat (PER-11/PJ/2025 Pasal 129).
 - **Batas setor** tanggal 15, digeser ke Senin bila jatuh di Sabtu atau Minggu. Libur nasional tidak diketahui sistem,
   jadi hanya ditulis sebagai catatan.
+- **Sudah Dibayar Sebelumnya** (2027-01-02): bulan yang pajaknya sudah dibayar dan dicatat sebelum memakai menu Pajak cukup
+  ditandai. Tidak ada jurnal, jadi pajaknya tidak tercatat dua kali dan tetap bisa dipakai setelah tutup buku. Bulan itu tidak
+  bisa diposting sampai tandanya dihapus. Jumlah yang berbeda dari hitungan Finlite tampil sebagai peringatan.
 - Tabel `tax_payments` umum untuk semua jenis pajak, dipakai lagi di Fase 3 dan 4.
 
 Setoran seharusnya per tempat usaha (PMK 164/2023 Pasal 7 ayat 2). Hitungannya satu untuk seluruh perusahaan, dan pengguna

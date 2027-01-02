@@ -50,6 +50,18 @@ Hasil: client bisa membeli add-on Pajak, menunya muncul, dan aturan pajak tersim
 - Kunci pemetaan akun dicari dari nama akun, tidak dari kode, supaya COA lama tidak salah pasang.
 - PPh 21 belum ada di katalog aturan; tabelnya diisi di Fase 6.
 
+## Panduan Mulai (2027-01-02)
+
+Menu Pajak > Panduan Mulai, untuk client yang membeli add-on di tengah atau akhir tahun. Pajak dihitung dari pembukuan
+setahun, bukan dari tanggal langganan, jadi yang dibutuhkan adalah daftar hal yang belum diisi.
+
+- Statusnya dibaca dari data, tidak dicentang pengguna: beres, perlu dikerjakan, perlu dicek, atau info. Tidak ada langkah
+  yang mengunci layar lain.
+- Langkahnya mengikuti skema PPh dan izin pengguna: profil, akun pajak, tahun buku, lalu omzet dan bulan yang lewat (UMKM)
+  atau angsuran, kredit pajak, rugi, dan koreksi (tarif umum), lalu gaji karyawan.
+- Januari sampai April dibuka di tahun lalu bila ada jurnalnya, karena SPT Tahunannya biasanya belum dilaporkan.
+- Tahun pajak yang dipilih sekarang sama di semua halaman Pajak.
+
 ## Tes wajib
 
 - Tanpa add-on: izin tulis pajak ditolak, termasuk untuk owner. Dengan add-on: terbuka.
