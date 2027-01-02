@@ -2,8 +2,9 @@
 
 > **Agent: baca file ini, lalu [01-skenario.md](01-skenario.md), [02-kunci-jawaban.md](02-kunci-jawaban.md), dan
 > [TRACKER.md](TRACKER.md).** Status hanya dicatat di TRACKER.
+> Perbaikan temuannya direncanakan di [03-rencana-perbaikan.md](03-rencana-perbaikan.md).
 
-Dibuat 2027-01-02 atas permintaan pemilik produk. **Status: rencana, simulasinya belum dijalankan.**
+Dibuat 2027-01-02 atas permintaan pemilik produk. **Status: tahap 0 dan 1 selesai.**
 
 ## Tujuan
 
