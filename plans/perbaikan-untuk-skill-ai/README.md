@@ -91,7 +91,7 @@ Perbaikan dikerjakan sesi coding di lingkungan khusus Finlite, dengan perintah d
 |---|---|---|
 | 1 | Ongkir dibagi ke barang menurut apa? | **Menurut nilai barang** (harga setelah diskon). Lebih adil untuk barang murah dan mahal dalam satu nota. Pilihan per faktur tetap disediakan: nilai atau jumlah barang |
 | 2 | Agent boleh memposting dokumen apa saja? | **Diputuskan pemilik, 2027-01-02:** semua jenis transaksi, termasuk Jurnal Umum. Agent mengikuti pengaturan perusahaan: di `simple_auto_post` langsung terposting, di `draft_then_post` dan `draft_approve_post` menjadi draf |
-| 3 | Ada batas nominal posting agent? | Ya, **diatur per perusahaan** (misalnya di atas Rp5.000.000 disimpan sebagai draf). Kosong berarti tanpa batas |
+| 3 | Ada batas nominal posting agent? | **Diputuskan pemilik, 2027-01-02:** tidak ada. Agent tidak punya aturan posting sendiri, baik batas nominal maupun jenis dokumen |
 | 4 | Agent boleh void atau menghapus? | **Tidak.** Void dan hapus tetap oleh orang. Agent cukup memberi tahu kalau ada yang salah |
 | 5 | Berkas bukti disimpan di mana? | Penyimpanan berkas di luar server (S3 atau yang sejenis, misalnya Cloudflare R2). Server Render tidak menyimpan berkas setelah deploy. **Ini berbayar**, jadi keputusannya di pemilik |
 | 6 | Pertanyaan agent disimpan di Finlite atau di saluran agent (Telegram)? | **Di Finlite**, supaya klien bisa menjawab dari aplikasi dan jawabannya tersimpan bersama transaksinya |
@@ -167,21 +167,18 @@ void) dan peran khusus bisa dibuat. Setiap dokumen mencatat `created_by` dan `po
 - Cara masuk untuk agent. Token sekarang hanya terbit dari login pengguna biasa.
 - Pilihan "simpan sebagai draf" lewat API di semua mode.
 - Tanda yang jelas bahwa dokumen dibuat atau diposting oleh agent, beserta alasannya.
-- Aturan perusahaan tentang apa yang boleh diposting agent.
 
 **Usulan.**
 
 1. **Pengguna agent per perusahaan.** Pemilik membuatnya di Pengaturan. Pengguna ini tidak bisa login lewat layar, hanya
    memakai token API yang diterbitkan pemilik, punya masa berlaku, dan bisa dicabut kapan saja. Hak aksesnya lewat peran
    "Asisten AI" yang bisa diatur seperti peran lain.
-2. **Pilihan simpan draf.** Semua endpoint pembuatan dokumen menerima `save_as_draft: true`. Agent memakainya saat ragu,
-   di atas batas nominal, atau untuk dokumen yang tidak boleh ia posting.
-3. **Aturan posting agent** di Pengaturan perusahaan: boleh memposting atau tidak, jenis dokumen, dan batas nominal. Kalau
-   aturan tidak mengizinkan, dokumen otomatis tersimpan sebagai draf dan jawaban API menyebut alasannya.
-4. **Tanda agent.** Dokumen menyimpan asal pembuatannya (orang, impor, agent). Jejak audit mencatat bahwa pelakunya agent,
+2. **Pilihan simpan draf.** Semua endpoint pembuatan dokumen menerima `save_as_draft: true`. Sejak agent
+   mengikuti pengaturan posting perusahaan, skill tidak memakainya lagi, jadi dibahas dulu apakah masih diperlukan.
+3. **Tanda agent.** Dokumen menyimpan asal pembuatannya (orang, impor, agent). Jejak audit mencatat bahwa pelakunya agent,
    nama skill, tingkat keyakinan, dan bukti yang dipakai. Daftar transaksi bisa disaring "dibuat oleh agent", dan formulir
    menampilkan labelnya.
-5. **Koreksi.** Dokumen yang salah di-void atau dikembalikan ke draf oleh orang, dengan alur yang sudah ada. Agent tidak
+4. **Koreksi.** Dokumen yang salah di-void atau dikembalikan ke draf oleh orang, dengan alur yang sudah ada. Agent tidak
    diberi izin void dan hapus.
 
 **Pengaruh ke data lama.** Tidak ada. Dokumen lama dianggap dibuat orang.
@@ -404,10 +401,10 @@ Tahap B:
   diterima `SalesInvoiceService::create()` dan `VendorBillService::create()`. Perlu diseragamkan: semua `create()` dokumen
   transaksi menerima opsi yang sama, dan controller meneruskan `save_as_draft` dari request.
 - Pembayaran Lainnya dan Penerimaan Lainnya (`CashPaymentService`, `CashReceiptService`) selalu tersimpan sebagai draf dan
-  diposting lewat `PATCH .../{id}/post`. Untuk dokumen ini agent memanggil posting terpisah, dengan aturan posting yang sama.
+  diposting lewat `PATCH .../{id}/post`. Untuk dokumen ini agent memanggil posting terpisah, mengikuti pengaturan posting perusahaan.
 - Rute posting memakai izin `*.approve` (misalnya `PATCH /sales/invoices/{id}/post` memakai `sales.invoices.approve`). Di mode
-  `simple_auto_post`, pengguna dengan izin `create` saja ikut memposting. Untuk agent, aturan posting (poin 3 di atas) dicek
-  di satu tempat sebelum auto-post: bila tidak lolos, dokumen dipaksa draf.
+  `simple_auto_post`, pengguna dengan izin `create` saja ikut memposting. Agent mengikuti aturan yang sama dengan
+  pengguna lain.
 - Pengguna agent: kolom `users.is_agent` (atau tabel `company_agents`), token Sanctum dengan ability baru
   `TokenAbility::AGENT` (di `app/Shared/Auth/TokenAbility.php`) yang lolos `company.access` hanya untuk satu perusahaan,
   `expires_at` wajib. Login biasa menolak pengguna agent. Endpoint: buat agent, terbitkan token, cabut token.
@@ -415,9 +412,7 @@ Tahap B:
   sudah ada di sebagian tabel. Saran kolom, supaya bisa disaring dan diindeks.
 - Jejak audit: `tenant_audit_logs` sudah punya `user_id` dan `metadata`. Tambah `actor_type` (`user`, `agent`, `system`).
   Metadata dari request: `agent_skill`, `agent_confidence`, `attachment_id`.
-- Pengaturan: kolom di pengaturan akuntansi perusahaan (`agent_posting_enabled`, `agent_posting_max_amount`,
-  `agent_posting_document_types` json).
-- Frontend: halaman Pengaturan > Asisten AI (agent, token, aturan posting), label "Dibuat asisten" di formulir, dan filter
+- Frontend: halaman Pengaturan > Asisten AI (agent, token), label "Dibuat asisten" di formulir, dan filter
   asal di daftar.
 
 ### 3. Lampiran

@@ -50,8 +50,8 @@ Cara kerja:
 
 7. Setelah tiap perbaikan di-merge:
    - perbarui tabel "Status" di README rencana;
-   - untuk perbaikan 2, ubah juga aturan 1 di plans/ai-agent/README.md sesuai keputusanku: agent boleh menyimpan draf
-     dan memposting lewat API;
+   - untuk perbaikan 2, ubah juga aturan 1 di plans/ai-agent/README.md sesuai keputusanku: agent boleh menyimpan
+     dan memposting lewat API, mengikuti pengaturan posting perusahaan, tanpa batas nominal atau jenis dokumen khusus agent;
    - beri tahu aku apa yang berubah, supaya skill di repo Accounting_Skill (docs/finlite-peta-data.md) bisa disesuaikan.
 
 Mulai dengan membaca rencana dan kodenya, lalu ajukan pembahasan untuk paket kecil (perbaikan 4, 5, 6).
