@@ -1,0 +1,296 @@
+# Rencana perbaikan Finlite untuk skill akuntansi AI
+
+Dibuat 2027-01-02 atas permintaan pemilik produk ("Susun rencana perbaikan", lalu "Simpan di repo Finlite").
+**Status: usulan untuk dibahas. Belum ada kode, migrasi, atau branch Finlite yang diubah.**
+
+Skill akuntansi AI ada di repo `Accounting_Skill` (`skills/`, peta datanya di `docs/finlite-peta-data.md`). Skill itu
+membaca bukti transaksi, menentukan jenisnya, lalu mengisi dokumen Finlite lewat REST API. Saat menyusun skill, ditemukan
+beberapa hal yang belum ada di Finlite. Dokumen ini berisi rencana menambalnya.
+
+Semua yang ditulis di sini dibaca dari kode `laravel_backend` dan `react_frontend` cabang `main` per 2 Januari 2027.
+Finlite masih tahap pengembangan dan semua transaksinya data uji, jadi perubahan tabel tidak perlu memindahkan data lama.
+
+## Keputusan pemilik produk yang sudah ada
+
+| Tanggal | Keputusan |
+|---|---|
+| 2027-01-02 | Ongkir pembelian **barang dagangan** masuk harga pokok persediaan, dan Finlite yang diperbaiki. Ongkir pembelian **perlengkapan** (plastik kemasan, ATK) dicatat sebagai beban perlengkapan. |
+| 2027-01-02 | Agent boleh menyimpan draf lewat API, dan **boleh juga memposting**, bukan hanya draf. |
+
+Keputusan kedua berbeda dengan aturan 1 di [rencana AI agent](../ai-agent/README.md) ("AI tidak pernah menyimpan,
+memposting, atau menghapus"). Aturan itu perlu diubah saat rencana ini disetujui. Dokumen ai-agent belum diubah.
+
+## Ringkasan
+
+| # | Perbaikan | Untuk apa | Besar kerja | Risiko |
+|---|---|---|---|---|
+| 1 | **Ongkir pembelian masuk harga pokok barang** | Harga pokok dan HPP barang dagangan benar | Besar | Tinggi: menyentuh stok, harga rata-rata, dan jurnal |
+| 2 | **Agent bisa menyimpan draf dan memposting** | Skill bisa mencatat sendiri, tetap jelas mana buatan agent | Sedang | Sedang: menyangkut izin |
+| 3 | **Tempat menyimpan bukti** (foto, PDF) beserta sidik berkasnya | Bukti yang sama tidak dicatat dua kali, bukti bisa dibuka dari transaksinya | Sedang sampai besar | Sedang: butuh tempat simpan berkas berbayar |
+| 4 | **Kolom nomor bukti asli** di Faktur Penjualan dan dokumen kas | Nomor nota asli atau nomor pesanan marketplace punya tempat sendiri | Kecil | Rendah |
+| 5 | **Akun pendapatan ongkir** | Ongkir yang ditagih ke pembeli tercatat otomatis di akunnya | Kecil | Rendah |
+| 6 | **Filter nominal** di daftar transaksi | Agent bisa mencari transaksi dengan nominal tertentu | Kecil | Rendah |
+| 7 | **Tempat pertanyaan agent** yang menunggu jawaban klien | Pertanyaan tidak hilang dan bisa dijawab dari Finlite | Sedang | Rendah |
+
+Ada satu koreksi untuk peta data skill: Faktur Pembelian saat ini **menolak** baris selain barang stok dan aset tetap
+(`PURCHASE_BILL_LINE_CLASSIFICATION_REQUIRED`). Jadi ongkir dari pemasok sekarang tidak bisa ditulis di faktur sama sekali,
+dan harus dicatat lewat Pembayaran Lainnya. Kalau pemasok menagih ongkir bersama barang secara kredit, utang ongkirnya belum
+tercatat. Perbaikan 1 juga menutup masalah ini.
+
+## Urutan yang disarankan
+
+1. **Paket kecil dulu (perbaikan 4, 5, 6).** Masing-masing kecil, tidak menyentuh stok atau jurnal, dan langsung dipakai
+   skill penjualan yang sudah jadi. Bisa satu PR backend dan satu PR frontend.
+2. **Perbaikan 2 (agent menyimpan dan memposting).** Semua skill butuh ini sebelum dicoba di perusahaan uji.
+3. **Perbaikan 1 (ongkir pembelian), tahap A.** Ongkir di faktur pembelian langsung (tanpa Penerimaan Barang). Ini yang
+   paling sering terjadi di usaha kecil. Skill pembelian (tahap 2) menunggu ini.
+4. **Perbaikan 3 (tempat bukti).** Setelah tempat simpan berkas dipilih. Rencana AI agent fase 2 juga butuh ini, jadi
+   dikerjakan sekali untuk keduanya.
+5. **Perbaikan 7 (pertanyaan agent).**
+6. **Perbaikan 1, tahap B.** Ongkir di faktur dari Penerimaan Barang, ongkir dari jasa kirim terpisah, dan ongkir yang
+   datang setelah barang terjual.
+
+Kalau ongkir pembelian tetap mau didahulukan, urutan 3 bisa naik ke nomor 1. Paket kecil tidak bergantung padanya.
+
+## Pilihan yang perlu diputuskan
+
+| # | Pertanyaan | Saran |
+|---|---|---|
+| 1 | Ongkir dibagi ke barang menurut apa? | **Menurut nilai barang** (harga setelah diskon). Lebih adil untuk barang murah dan mahal dalam satu nota. Pilihan per faktur tetap disediakan: nilai atau jumlah barang |
+| 2 | Agent boleh memposting dokumen apa saja? | Faktur, penerimaan dan pembayaran, serta Pembayaran/Penerimaan Lainnya. **Jurnal Umum tetap draf**, karena tidak ada pemeriksaan otomatis atas akunnya |
+| 3 | Ada batas nominal posting agent? | Ya, **diatur per perusahaan** (misalnya di atas Rp5.000.000 disimpan sebagai draf). Kosong berarti tanpa batas |
+| 4 | Agent boleh void atau menghapus? | **Tidak.** Void dan hapus tetap oleh orang. Agent cukup memberi tahu kalau ada yang salah |
+| 5 | Berkas bukti disimpan di mana? | Penyimpanan berkas di luar server (S3 atau yang sejenis, misalnya Cloudflare R2). Server Render tidak menyimpan berkas setelah deploy. **Ini berbayar**, jadi keputusannya di pemilik |
+| 6 | Pertanyaan agent disimpan di Finlite atau di saluran agent (Telegram)? | **Di Finlite**, supaya klien bisa menjawab dari aplikasi dan jawabannya tersimpan bersama transaksinya |
+| 7 | Pendapatan ongkir dicatat lewat barang jasa "Ongkos Kirim" atau kolom ongkir khusus di faktur? | **Barang jasa**, yang sudah bisa jalan sekarang. Finlite cukup menambah akun dan pemetaannya |
+| 8 | Ongkir yang datang setelah sebagian barang terjual? | Bagian untuk barang yang masih ada **menaikkan harga pokok**, bagian untuk barang yang sudah terjual **langsung ke HPP** (tahap B) |
+
+---
+
+## 1. Ongkir pembelian masuk harga pokok barang
+
+**Yang belum ada.** Faktur Pembelian hanya punya baris barang stok dan aset tetap. Harga pokok barang dihitung dari
+harga baris setelah diskon. Tidak ada tempat untuk biaya tambahan seperti ongkir, asuransi, atau bongkar muat.
+
+**Usulan.** Faktur Pembelian mendapat bagian baru **Biaya tambahan**. Tiap baris berisi keterangan, jenis (ongkir, asuransi,
+bongkar muat, lainnya), dan nominal. Finlite membagi total biaya tambahan ke baris barang stok, menurut nilai atau jumlah.
+Di formulir terlihat bagian ongkir tiap barang dan harga pokok per unit yang baru.
+
+Contoh: beli 100 barang Rp1.000.000 dengan ongkir Rp50.000. Harga pokoknya Rp10.500 per barang. Jurnalnya:
+
+| Akun | Debit | Kredit |
+|---|---|---|
+| Persediaan | 1.050.000 | |
+| Utang Usaha | | 1.050.000 |
+
+Ongkir itu baru menjadi beban lewat HPP saat barangnya terjual.
+
+**Tahap A** (dikerjakan dulu): faktur pembelian langsung, tanpa Penerimaan Barang. **Tahap B**: faktur dari Penerimaan Barang
+(barangnya sudah masuk stok duluan), ongkir dari jasa kirim yang menagih terpisah, dan ongkir yang datang setelah sebagian
+barang terjual. Tahap B butuh jenis mutasi stok baru yang hanya mengubah nilai, tanpa mengubah jumlah barang. Sampai tahap B
+ada, faktur dari Penerimaan Barang yang berisi biaya tambahan ditolak dengan pesan yang jelas.
+
+**Pengaruh ke data dan jurnal lama.** Tidak ada. Kolom baru bernilai nol untuk faktur lama, dan faktur yang sudah diposting
+tidak dihitung ulang. Void faktur sudah membalik jurnal dan mutasi stoknya menurut sumber, jadi ongkirnya ikut terbalik.
+Retur pembelian keluar dengan harga rata-rata saat itu, yang sudah termasuk ongkir.
+
+**Risiko.** Paling tinggi di rencana ini, karena menyentuh harga rata-rata bergerak dan nilai persediaan di buku besar.
+Nilai di kartu stok dan saldo akun persediaan wajib tetap sama. Perlu tes penuh di CI sebelum merge.
+
+## 2. Agent bisa menyimpan draf dan memposting
+
+**Yang sudah ada.** Semua dokumen transaksi punya status draf dan posting. Di mode `simple_auto_post` (bawaan), menyimpan
+berarti langsung memposting. Kode sudah punya opsi dalam `suppress_auto_post` yang membuat dokumen tetap draf, tetapi hanya
+dipakai impor dan faktur tanpa harga, belum bisa dipilih lewat API. Izin sudah dipisah (lihat, buat, ubah, setujui/posting,
+void) dan peran khusus bisa dibuat. Setiap dokumen mencatat `created_by` dan `posted_by`, dan jejak audit mencatat pengguna.
+
+**Yang belum ada.**
+
+- Cara masuk untuk agent. Token sekarang hanya terbit dari login pengguna biasa.
+- Pilihan "simpan sebagai draf" lewat API di semua mode.
+- Tanda yang jelas bahwa dokumen dibuat atau diposting oleh agent, beserta alasannya.
+- Aturan perusahaan tentang apa yang boleh diposting agent.
+
+**Usulan.**
+
+1. **Pengguna agent per perusahaan.** Pemilik membuatnya di Pengaturan. Pengguna ini tidak bisa login lewat layar, hanya
+   memakai token API yang diterbitkan pemilik, punya masa berlaku, dan bisa dicabut kapan saja. Hak aksesnya lewat peran
+   "Asisten AI" yang bisa diatur seperti peran lain.
+2. **Pilihan simpan draf.** Semua endpoint pembuatan dokumen menerima `save_as_draft: true`. Agent memakainya saat ragu,
+   di atas batas nominal, atau untuk dokumen yang tidak boleh ia posting.
+3. **Aturan posting agent** di Pengaturan perusahaan: boleh memposting atau tidak, jenis dokumen, dan batas nominal. Kalau
+   aturan tidak mengizinkan, dokumen otomatis tersimpan sebagai draf dan jawaban API menyebut alasannya.
+4. **Tanda agent.** Dokumen menyimpan asal pembuatannya (orang, impor, agent). Jejak audit mencatat bahwa pelakunya agent,
+   nama skill, tingkat keyakinan, dan bukti yang dipakai. Daftar transaksi bisa disaring "dibuat oleh agent", dan formulir
+   menampilkan labelnya.
+5. **Koreksi.** Dokumen yang salah di-void atau dikembalikan ke draf oleh orang, dengan alur yang sudah ada. Agent tidak
+   diberi izin void dan hapus.
+
+**Pengaruh ke data lama.** Tidak ada. Dokumen lama dianggap dibuat orang.
+
+**Risiko.** Token agent yang bocor bisa memposting transaksi. Karena itu token berumur terbatas, bisa dicabut, hanya untuk
+satu perusahaan, dan izinnya dibatasi peran.
+
+## 3. Tempat menyimpan bukti
+
+**Yang belum ada.** Finlite tidak menyimpan berkas apa pun selain berkas impor, dan berkas impor ada di disk server. Di Render
+disk itu kosong lagi setiap deploy. Cek bukti ganda berdasarkan sidik berkas belum bisa dilakukan di Finlite.
+
+**Usulan.** Tabel lampiran yang bisa ditempelkan ke dokumen mana pun. Saat diunggah, Finlite menghitung sidik berkas (SHA-256).
+Kalau sidik yang sama sudah ada, jawaban API menyebut dokumen yang memakainya. Berkas disimpan di penyimpanan luar server
+(pilihan 5), dihitung ke kuota penyimpanan paket, dan dihapus mengikuti aturan masa simpan. Formulir dokumen mendapat bagian
+Lampiran untuk melihat dan menambah bukti.
+
+**Pengaruh ke data lama.** Tidak ada.
+
+**Risiko.** Foto nota bisa berisi data pribadi. Aturan data pribadi di [rencana AI agent](../ai-agent/00-data-dan-keamanan.md)
+berlaku juga di sini.
+
+## 4. Kolom nomor bukti asli
+
+**Yang belum ada.** Faktur Pembelian sudah punya nomor faktur pemasok (`vendor_invoice_number`, unik per pemasok). Faktur
+Penjualan, Penerimaan Lainnya, dan Pembayaran Lainnya belum punya tempat untuk nomor nota asli atau nomor pesanan marketplace.
+Sekarang skill menulisnya di catatan.
+
+**Usulan.** Kolom `external_reference` di dokumen-dokumen itu, ikut dicari di kotak pencarian. Kalau nomor yang sama sudah
+dipakai untuk pelanggan yang sama, Finlite memberi peringatan yang butuh konfirmasi, tidak menolak.
+
+## 5. Akun pendapatan ongkir
+
+**Yang sudah ada.** Faktur Penjualan bisa berisi barang jasa dengan akun penjualannya sendiri, jadi barang jasa "Ongkos Kirim"
+dengan akun pendapatan ongkir sudah bisa dipakai sekarang.
+
+**Yang belum ada.** Pemetaan akun `sales.shipping_revenue` dan akunnya di template Perdagangan Umum. Template itu sudah punya
+`6112 Beban Angkut Penjualan`, tetapi belum punya pendapatan ongkir.
+
+**Usulan.** Tambah akun "Pendapatan Ongkos Kirim" di template, pemetaan `sales.shipping_revenue`, dan barang jasa
+"Ongkos Kirim" saat perusahaan baru dibuat. Perusahaan yang sudah ada menambahnya lewat Pengaturan.
+
+Apakah ongkir yang ditagih ke pembeli ikut omzet PPh final dan kena PPN masih ditanyakan ke konsultan pajak. Perbaikan ini
+tidak menunggu jawaban itu.
+
+## 6. Filter nominal
+
+**Yang belum ada.** Daftar transaksi bisa disaring menurut kata, status, dan tanggal, tetapi tidak menurut nominal.
+
+**Usulan.** Filter `amount_min` dan `amount_max` di aturan daftar bersama, memakai kolom total tiap dokumen. Di layar
+daftar, filter ini bisa ditambahkan ke panel filter yang sudah ada.
+
+## 7. Tempat pertanyaan agent
+
+**Yang belum ada.** Saat bukti kurang jelas, agent perlu bertanya ke klien. Pertanyaan itu sekarang tidak tersimpan di
+Finlite.
+
+**Usulan.** Daftar "Pertanyaan dari asisten" per perusahaan. Tiap pertanyaan menunjuk bukti atau draf yang ditanyakan, berisi
+pilihan jawaban bila ada, dan berstatus menunggu, terjawab, atau batal. Klien menjawab dari Finlite, lalu agent membaca
+jawabannya lewat API dan melanjutkan pencatatan.
+
+---
+
+## Rincian teknis
+
+Bagian ini untuk yang mengerjakan kodenya.
+
+### 1. Biaya tambahan pembelian
+
+Titik kode yang terlibat:
+
+- `app/Modules/Purchase/Services/PurchaseCalculationService.php`: `calculateDocument()`. Sudah ada preseden yang mirip: PPN
+  tidak dapat dikreditkan ditambahkan ke `subtotal_after_discount` baris (`withTaxInCost`), sehingga stok, jurnal, dan retur
+  ikut membacanya.
+- `app/Shared/Costing/NetUnitCost.php`: harga pokok per unit = nilai baris setelah diskon dokumen / jumlah.
+- `app/Modules/Inventory/Services/InventoryPurchaseIntegrationService.php`: `createPurchaseInFromVendorBill()` memakai
+  `NetUnitCost`. `createPurchaseInFromGoodsReceipt()` menilai stok dari harga Pesanan Pembelian.
+- `app/Modules/Purchase/Services/VendorBillService.php`: `billDebitJournalLines()` mengelompokkan debit per akun persediaan,
+  interim (bila dari Penerimaan Barang), atau kliring aset tetap. `withDraftPurchaseExpenseSnapshots()` menolak baris non-stok.
+- `app/Modules/Inventory/Services/AverageCostService.php`: rata-rata bergerak, tidak perlu diubah untuk tahap A.
+
+Tahap A:
+
+- Migrasi tenant: tabel `vendor_bill_charges` (`vendor_bill_id`, `description`, `charge_type`, `amount`, `tax_id`,
+  `tax_rate`, `tax_amount`, `sort_order`); kolom `vendor_bills.charge_allocation_method` (`value`|`quantity`, default
+  `value`) dan `vendor_bills.charges_total` (default 0); kolom `vendor_bill_lines.allocated_charge_amount` (default 0).
+- Perhitungan: setelah diskon dokumen, total biaya dibagi ke baris stok saja (bukan aset tetap), sisa pembulatan ke baris
+  terakhir. `allocated_charge_amount` ditambahkan ke nilai yang dibaca `NetUnitCost` dan `billDebitJournalLines`. PPN atas
+  ongkir masuk `tax_total` seperti PPN barang. `grand_total` termasuk biaya.
+- Aset tetap: ongkir untuk baris aset tetap lebih tepat masuk harga perolehan aset. Di tahap A, biaya hanya dibagi ke baris
+  stok. Faktur yang hanya berisi aset tetap ditolak bila ada biaya tambahan.
+- Faktur dengan `goods_receipt_id` atau baris `goods_receipt_line_id` dan `charges_total > 0`: tolak dengan kode
+  `PURCHASE_CHARGE_REQUIRES_DIRECT_BILL` sampai tahap B.
+- Request: `StoreVendorBillRequest`, `UpdateVendorBillRequest` menerima `charges.*`. Resource faktur mengembalikan biaya dan
+  alokasi per baris. Impor faktur pembelian (`VendorBillImportCommitter`) menyusul, tidak wajib di tahap A.
+- Frontend: `src/modules/purchase/pages/VendorBillFormPage.tsx`, bagian Biaya tambahan di bawah baris barang, pilihan dasar
+  pembagian, dan kolom baca-saja "Ongkir" dan "Harga pokok/unit" per baris. Angka dari jawaban preview backend, bukan dihitung
+  di frontend.
+- Tes: tambahan di tes Purchase dan Inventory. Nilai kartu stok = saldo akun persediaan; void membalik keduanya; retur
+  memakai rata-rata yang sudah termasuk ongkir; PPN tidak dapat dikreditkan dan biaya tambahan bersamaan. Jalankan workflow
+  tes penuh di branch sebelum merge (menyentuh jurnal dan stok).
+
+Tahap B:
+
+- Jenis mutasi stok baru yang hanya mengubah nilai (`cost_adjustment`), yang menambah `total_value` tanpa mengubah jumlah.
+  Bila stok sisa lebih kecil dari jumlah yang dibeli, bagian untuk barang yang sudah keluar dijurnal ke akun HPP.
+- Faktur dari Penerimaan Barang: biaya didebit ke persediaan (bukan interim), dengan mutasi `cost_adjustment`.
+- Dokumen "Biaya Tambahan Pembelian" terpisah untuk jasa kirim lain: kontak pemasoknya sendiri (utang ke jasa kirim),
+  menunjuk satu atau beberapa faktur pembelian, dan memakai pembagian yang sama.
+
+### 2. Agent menyimpan dan memposting
+
+- `shouldAutoPostOnCreateAccountingWorkflow()` ada di `Sales/Services/Concerns/HandlesSalesDocuments.php`,
+  `Purchase/Services/Concerns/HandlesPurchaseDocuments.php` dan `JournalEntryService`. Opsi `suppress_auto_post` sudah
+  diterima `SalesInvoiceService::create()` dan `VendorBillService::create()`. Perlu diseragamkan: semua `create()` dokumen
+  transaksi menerima opsi yang sama, dan controller meneruskan `save_as_draft` dari request.
+- Pembayaran Lainnya dan Penerimaan Lainnya (`CashPaymentService`, `CashReceiptService`) selalu tersimpan sebagai draf dan
+  diposting lewat `PATCH .../{id}/post`. Untuk dokumen ini agent memanggil posting terpisah, dengan aturan posting yang sama.
+- Rute posting memakai izin `*.approve` (misalnya `PATCH /sales/invoices/{id}/post` memakai `sales.invoices.approve`). Di mode
+  `simple_auto_post`, pengguna dengan izin `create` saja ikut memposting. Untuk agent, aturan posting (poin 3 di atas) dicek
+  di satu tempat sebelum auto-post: bila tidak lolos, dokumen dipaksa draf.
+- Pengguna agent: kolom `users.is_agent` (atau tabel `company_agents`), token Sanctum dengan ability baru
+  `TokenAbility::AGENT` (di `app/Shared/Auth/TokenAbility.php`) yang lolos `company.access` hanya untuk satu perusahaan,
+  `expires_at` wajib. Login biasa menolak pengguna agent. Endpoint: buat agent, terbitkan token, cabut token.
+- Asal dokumen: kolom `origin` (`manual`, `import`, `agent`, `pos`) di tabel dokumen transaksi, atau cukup di `metadata` yang
+  sudah ada di sebagian tabel. Saran kolom, supaya bisa disaring dan diindeks.
+- Jejak audit: `tenant_audit_logs` sudah punya `user_id` dan `metadata`. Tambah `actor_type` (`user`, `agent`, `system`).
+  Metadata dari request: `agent_skill`, `agent_confidence`, `attachment_id`.
+- Pengaturan: kolom di pengaturan akuntansi perusahaan (`agent_posting_enabled`, `agent_posting_max_amount`,
+  `agent_posting_document_types` json).
+- Frontend: halaman Pengaturan > Asisten AI (agent, token, aturan posting), label "Dibuat asisten" di formulir, dan filter
+  asal di daftar.
+
+### 3. Lampiran
+
+- Tabel tenant `document_attachments`: `attachable_type`, `attachable_id` (boleh kosong sampai ditempelkan), `file_name`,
+  `mime_type`, `size_bytes`, `sha256` (diindeks), `disk`, `path`, `uploaded_by`, `source` (`upload`, `agent`), `deleted_at`.
+- Endpoint: `POST /api/attachments` (multipart), `GET /api/attachments?sha256=...`, `PATCH /api/attachments/{id}/attach`,
+  `GET /api/attachments/{id}/download` (URL bertanda, berumur pendek).
+- Disk: `config/filesystems.php` sudah punya disk `s3`, tinggal diisi (S3 atau R2 yang kompatibel). Jangan memakai disk
+  `local` di Render.
+- Kuota: `app/Shared/Subscription/StorageQuotaService.php` dan `storage:measure` ikut menghitung ukuran lampiran.
+- Dipakai bersama [ai-agent fase 2](../ai-agent/phase-2-baca-nota.md).
+
+### 4. Nomor bukti asli
+
+- Migrasi: `external_reference` (string 190, nullable, index) di `sales_invoices`, `cash_receipts`, `cash_payments`.
+  `sales_receipts` dicek saat dikerjakan.
+- Masukkan ke kolom pencarian daftar (`AppliesListQuery`). Peringatan 409 `requires_confirmation` bila nomor yang sama sudah
+  ada untuk kontak yang sama.
+- Frontend: satu kolom isian di `SalesInvoiceFormPage.tsx` dan formulir kas.
+
+### 5. Pendapatan ongkir
+
+- `config/account_mappings.php`: kunci `sales.shipping_revenue` (jenis `revenue`, tidak wajib).
+- `config/coa_templates.php` template `trading`: akun baru, misalnya `4130 Pendapatan Ongkos Kirim` (kode dipastikan tidak
+  bentrok).
+- Saat setup perusahaan: barang jasa "Ongkos Kirim" (non-stok) dengan `sales_account_id` ke akun itu.
+
+### 6. Filter nominal
+
+- `app/Shared/Api/AppliesListQuery.php`: filter `amount_min` dan `amount_max`, dengan kolom nominal per model
+  (`grand_total`, `amount`, atau `total_amount`), mengikuti pola [list-query-pushdown](../list-query-pushdown/README.md).
+
+### 7. Pertanyaan agent
+
+- Tabel tenant `agent_questions`: `subject_type`, `subject_id`, `question`, `options` (json), `status`, `answer`,
+  `asked_by`, `answered_by`, `answered_at`.
+- Endpoint: daftar, buat (pengguna agent), jawab (pengguna biasa), batalkan.
+- Frontend: kotak "Pertanyaan dari asisten" di Beranda dan halamannya sendiri.
