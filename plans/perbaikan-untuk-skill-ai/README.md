@@ -40,33 +40,35 @@ Ada satu koreksi untuk peta data skill: Faktur Pembelian saat ini **menolak** ba
 dan harus dicatat lewat Pembayaran Lainnya. Kalau pemasok menagih ongkir bersama barang secara kredit, utang ongkirnya belum
 tercatat. Perbaikan 1 juga menutup masalah ini.
 
+## Urutan yang disarankan
+
+1. **Paket kecil dulu (perbaikan 4, 5, 6).** Masing-masing kecil, tidak menyentuh stok atau jurnal, dan langsung dipakai
+   skill penjualan yang sudah jadi.
+2. **Perbaikan 2 (agent menyimpan dan memposting).** Semua skill butuh ini sebelum dicoba di perusahaan uji.
+3. **Perbaikan 3 (tempat bukti).** Setelah tempat simpan berkas dipilih. Rencana AI agent fase 2 juga butuh ini, jadi
+   dikerjakan sekali untuk keduanya.
+4. **Perbaikan 7 (pertanyaan agent).**
+5. **Perbaikan 1 (ongkir pembelian), tahap A.** Ongkir di faktur pembelian langsung (tanpa Penerimaan Barang). Ditaruh
+   belakangan karena paling berisiko, dan skill pembelian (tahap 2) menunggu ini.
+6. **Perbaikan 1, tahap B.** Ongkir di faktur dari Penerimaan Barang, ongkir dari jasa kirim terpisah, dan ongkir yang
+   datang setelah barang terjual.
+
+Sampai perbaikan 1 selesai, ongkir pembelian dicatat lewat Pembayaran Lainnya.
+
+Kalau ongkir pembelian mau didahulukan, tahap A bisa naik ke nomor 1. Paket kecil tidak bergantung padanya.
+
+Perbaikan dikerjakan sesi coding di lingkungan khusus Finlite, dengan perintah di [PROMPT.md](PROMPT.md).
+
 ## Status
 
-⬜ belum · 💬 dibahas · 🔄 dikerjakan · 👀 PR menunggu ditinjau · ✅ sudah di-merge
-
-| Urutan | Perbaikan | Status | PR |
-|---|---|---|---|
-| 1 | Paket kecil: 4 nomor bukti asli, 5 akun pendapatan ongkir, 6 filter nominal | ⬜ | |
-| 2 | 2. Agent menyimpan dan memposting | ⬜ | |
-| 3 | 3. Tempat bukti | ⬜ | |
-| 4 | 7. Pertanyaan agent | ⬜ | |
-| 5 | 1. Ongkir pembelian, tahap A | ⬜ | |
-| 6 | 1. Ongkir pembelian, tahap B | ⬜ | |
-
-Urutan ini dari pemilik (2027-01-02) dan menggantikan usulan awal, yang menaruh ongkir tahap A di nomor 3. Akibatnya skill pembelian
-menunggu lebih lama. Sampai perbaikan 1 selesai, ongkir pembelian dicatat lewat Pembayaran Lainnya.
-
-## Cara kerja (dari pemilik, 2027-01-02)
-
-1. Satu perbaikan per giliran. Cek ulang kodenya, jelaskan dengan bahasa sederhana, ajukan pilihannya, lalu **tunggu jawaban
-   pemilik** sebelum menulis kode.
-2. Satu perbaikan satu branch dari `main` terbaru di tiap repo. Buka PR saat siap ditinjau. **Pemilik yang merge.**
-3. Migrasi hanya menambah tabel atau kolom. Dokumen dan jurnal yang sudah diposting tidak dihitung ulang atau diubah.
-   Nilai kartu stok harus sama dengan saldo akun persediaan. Void membalik semua efeknya.
-4. Tes lokal untuk modul yang diubah, ditambah tes baru. Perbaikan 1 dan 2 juga memakai tes penuh di branch.
-5. Tanya dulu sebelum memilih layanan berbayar atau mengubah pengaturan Render, Neon, atau production.
-6. Setelah di-merge: perbarui tabel Status, ubah aturan 1 di [rencana AI agent](../ai-agent/README.md) (untuk perbaikan 2), dan
-   beri tahu pemilik apa yang berubah supaya peta data skill disesuaikan.
+| # | Perbaikan | Status |
+|---|---|---|
+| 4, 5, 6 | Paket kecil | Belum mulai |
+| 2 | Agent menyimpan dan memposting | Belum mulai |
+| 3 | Tempat bukti | Belum mulai |
+| 7 | Pertanyaan agent | Belum mulai |
+| 1A | Ongkir pembelian, faktur langsung | Belum mulai |
+| 1B | Ongkir pembelian, sisanya | Belum mulai |
 
 ## Pilihan yang perlu diputuskan
 
