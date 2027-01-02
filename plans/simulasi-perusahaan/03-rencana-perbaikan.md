@@ -1,6 +1,6 @@
 # Rencana perbaikan temuan simulasi
 
-Dibuat 2027-01-02 dari temuan tahap 0 dan 1. **Status: rencana, belum ada kode yang diubah.** Status tiap temuan dicatat di
+Dibuat 2027-01-02 dari temuan tahap 0 dan 1. **Status: paket A dan B selesai dikerjakan, menunggu merge. C dan D belum.** Status tiap temuan dicatat di
 [TRACKER.md](TRACKER.md).
 
 Semua angka di laporan keuangan utama sudah cocok dengan kunci. Yang salah tempat hanya pembagian Arus Kas. Sisanya soal
@@ -146,6 +146,8 @@ Simulasi lalu dilanjutkan dari cadangan sebelum kartu aset dibuat, dan commit ba
 antara tahap. Template hak akses tetap dikerjakan setelah semua simulasi selesai.
 
 ## Yang perlu diputuskan pemilik
+
+Disetujui 2027-01-02 lewat "Kerjakan paket A dan B": ketiga saran di bawah dipakai.
 
 | # | Pertanyaan | Saran |
 |---|---|---|
