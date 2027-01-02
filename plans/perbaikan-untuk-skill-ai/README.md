@@ -2,7 +2,7 @@
 
 Dibuat 2027-01-02 atas permintaan pemilik produk ("Susun rencana perbaikan", lalu "Simpan di repo Finlite").
 **Status: masuk daftar yang harus diperbaiki (2027-01-02). Tiap perbaikan dibahas dulu dengan pemilik sebelum kodenya ditulis.**
-Belum ada kode, migrasi, atau branch Finlite yang diubah.
+Kemajuan tiap perbaikan ada di bagian [Status](#status).
 
 Skill akuntansi AI ada di repo `Accounting_Skill` (`skills/`, peta datanya di `docs/finlite-peta-data.md`). Skill itu
 membaca bukti transaksi, menentukan jenisnya, lalu mengisi dokumen Finlite lewat REST API. Saat menyusun skill, ditemukan
@@ -19,8 +19,10 @@ Finlite masih tahap pengembangan dan semua transaksinya data uji, jadi perubahan
 | 2027-01-02 | Agent boleh menyimpan draf lewat API, dan **boleh juga memposting**, bukan hanya draf. |
 | 2027-01-02 | Ongkos kirim **tidak boleh ditambahkan ke harga produk di perusahaan agen gas**. Boleh di perdagangan biasa, manufaktur, dan yayasan. |
 | 2027-01-02 | Urutan kerja: 4, 5, 6, lalu 2, 3, 7, 1 tahap A, 1 tahap B. Ongkir paling akhir karena paling berisiko. |
-| 2027-01-02 | Baris Jurnal Umum dan pengeluaran kas yang memakai akun utang atau piutang harus bisa diisi pemasok atau pelanggan, supaya masuk buku besar pembantu (perbaikan 8). Urutannya setelah perbaikan 2. |
+| 2027-01-02 | Baris Jurnal Umum dan pengeluaran kas yang memakai akun utang atau piutang harus bisa diisi pemasok atau pelanggan, supaya masuk buku besar pembantu (perbaikan 8). Untuk akun utang dan piutang **usaha** isiannya **wajib**, sedangkan untuk utang dan piutang **lain-lain tidak wajib**. |
+| 2027-01-02 | Perbaikan 8 dikerjakan **langsung setelah paket kecil**, sebelum perbaikan 2. Menggantikan urutan yang tertulis sebelumnya. |
 | 2027-01-02 | Tiga perbaikan stok yang ditemukan saat menyusun skill persediaan masuk rencana ini (perbaikan 9, 10, 11). Urutannya masih usulan. |
+| 2027-01-02 | Di perusahaan posting otomatis tidak ada dokumen yang tersimpan sebagai draf ([T11](../temuan-skill-ai/README.md)), termasuk kas keluar dari Workspace dan Penerimaan Barang. Penerimaan dan Pengiriman Barang wajib punya gudang di semua mode. |
 
 Keputusan kedua berbeda dengan aturan 1 di [rencana AI agent](../ai-agent/README.md) ("AI tidak pernah menyimpan,
 memposting, atau menghapus"). Aturan itu perlu diubah saat rencana ini disetujui. Dokumen ai-agent belum diubah.
@@ -50,9 +52,9 @@ tercatat. Perbaikan 1 juga menutup masalah ini.
 
 1. **Paket kecil dulu (perbaikan 4, 5, 6).** Masing-masing kecil, tidak menyentuh stok atau jurnal, dan langsung dipakai
    skill penjualan yang sudah jadi.
-2. **Perbaikan 2 (agent menyimpan dan memposting).** Semua skill butuh ini sebelum dicoba di perusahaan uji.
-3. **Perbaikan 8 (pemasok atau pelanggan di jurnal dan kas).** Tidak menyentuh stok dan HPP. Skill pembelian butuh ini untuk
+2. **Perbaikan 8 (pemasok atau pelanggan di jurnal dan kas).** Tidak menyentuh stok dan HPP. Skill pembelian butuh ini untuk
    perlengkapan yang dibeli kredit lewat Jurnal Umum.
+3. **Perbaikan 2 (agent menyimpan dan memposting).** Semua skill butuh ini sebelum dicoba di perusahaan uji.
 4. **Perbaikan 9, 10, lalu 11 (nilai stok).** Urutan ini usulan, belum diputuskan pemilik. Ketiganya salah hitung atau
    penolakan yang bisa dialami semua pengguna, bukan hanya agent. Harus selesai sebelum perbaikan 1, karena ongkir membuat harga
    pokok tiap pembelian makin sering berbeda.
@@ -74,9 +76,10 @@ Perbaikan dikerjakan sesi coding di lingkungan khusus Finlite, dengan perintah d
 
 | # | Perbaikan | Status |
 |---|---|---|
-| 4, 5, 6 | Paket kecil | Belum mulai |
+| 4, 5, 6 | Paket kecil | Selesai dikerjakan, menunggu merge: [laravel_backend#93](https://github.com/abuashifan/laravel_backend/pull/93), lalu [react_frontend#70](https://github.com/abuashifan/react_frontend/pull/70) |
+| T11 | Semua dokumen langsung terposting di mode posting otomatis, dan gudang wajib | Selesai dikerjakan di PR yang sama dengan paket kecil, menunggu merge |
+| 8 | Pemasok atau pelanggan di jurnal dan kas | Sedang dibahas |
 | 2 | Agent menyimpan dan memposting | Belum mulai |
-| 8 | Pemasok atau pelanggan di jurnal dan kas | Belum mulai |
 | 9 | Retur penjualan saat stok habis | Belum mulai |
 | 10 | Stok opname barang berstok nol | Belum mulai |
 | 11 | Harga pokok setelah pembelian dibatalkan atau diubah | Belum mulai |
@@ -97,10 +100,11 @@ Perbaikan dikerjakan sesi coding di lingkungan khusus Finlite, dengan perintah d
 | 6 | Pertanyaan agent disimpan di Finlite atau di saluran agent (Telegram)? | **Di Finlite**, supaya klien bisa menjawab dari aplikasi dan jawabannya tersimpan bersama transaksinya |
 | 7 | Pendapatan ongkir dicatat lewat barang jasa "Ongkos Kirim" atau kolom ongkir khusus di faktur? | **Barang jasa**, yang sudah bisa jalan sekarang. Finlite cukup menambah akun dan pemetaannya |
 | 8 | Ongkir yang datang setelah sebagian barang terjual? | Bagian untuk barang yang masih ada **menaikkan harga pokok**, bagian untuk barang yang sudah terjual **langsung ke HPP** (tahap B) |
-| 9 | Utang dari Jurnal Umum dilunasi lewat Pembayaran Pemasok? | Tahap pertama: masuk buku pembantu, saldo per pemasok, dan umur utang sebagai tagihan tersendiri, lalu dilunasi lewat Jurnal Umum atau Pembayaran Lainnya ke pemasok yang sama. Pembayaran Pemasok yang bisa memilih tagihan dari jurnal menyusul. Sama untuk piutang |
+| 9 | Utang dari Jurnal Umum dilunasi lewat Pembayaran Pemasok? | Tahap pertama: masuk buku pembantu, saldo per pemasok, dan umur utang sebagai tagihan tersendiri, lalu dilunasi lewat Jurnal Umum atau Pembayaran Lainnya ke pemasok yang sama. Pembayaran Pemasok yang bisa memilih tagihan dari jurnal menyusul. Sama untuk piutang. **Pilihan lain yang disarankan sesi coding:** langsung bisa dipilih di Pembayaran Pembelian dan Penerimaan Penjualan, supaya pengguna melunasi semua utang dari satu tempat |
 | 10 | Barang retur masuk stok dengan harga pokok yang mana? | **Harga pokok saat barang itu dijual**, untuk semua retur. Sekarang memakai rata-rata saat retur, sehingga HPP yang berbalik bisa berbeda dengan HPP yang dulu dicatat |
 | 11 | Barang yang ditemukan saat opname padahal stoknya nol dinilai berapa? | **Harga pokok terakhir barang itu**, terisi otomatis dan bisa diganti. Kalau belum pernah ada harganya, wajib diisi orang |
 | 12 | Pembelian dibatalkan setelah sebagian barangnya terjual: selisih nilainya ke mana? | HPP yang sudah diposting tidak diubah. Selama masih ada stok, selisihnya **tetap di nilai stok**. Kalau stoknya jadi nol, sisanya **masuk HPP** |
+| 13 | Mengurangi utang atau piutang lewat jurnal atau kas harus memilih fakturnya? | **Ya.** Tanpa itu sisa per faktur tidak berubah, dan faktur yang sama bisa terbayar dua kali |
 
 ---
 
@@ -219,7 +223,8 @@ dengan akun pendapatan ongkir sudah bisa dipakai sekarang.
 `6112 Beban Angkut Penjualan`, tetapi belum punya pendapatan ongkir.
 
 **Usulan.** Tambah akun "Pendapatan Ongkos Kirim" di template, pemetaan `sales.shipping_revenue`, dan barang jasa
-"Ongkos Kirim" saat perusahaan baru dibuat. Perusahaan yang sudah ada menambahnya lewat Pengaturan.
+"Ongkos Kirim" saat perusahaan baru memilih template Perdagangan Umum. Perusahaan yang sudah ada menambah akun dan barang
+jasanya sendiri di Master Data. Pemetaannya tidak tampil di Pengaturan, karena faktur memakai akun di barang jasanya.
 
 Apakah ongkir yang ditagih ke pembeli ikut omzet PPh final dan kena PPN masih ditanyakan ke konsultan pajak. Perbaikan ini
 tidak menunggu jawaban itu.
@@ -251,8 +256,10 @@ diisi pemasok atau pelanggan, supaya masuk buku besar pembantu.
 - Pembayaran Lainnya dan Penerimaan Lainnya punya satu kontak di kepala dokumen, tetapi barisnya tidak.
 - Buku pembantu utang, umur utang, dan daftar tagihan terbuka hanya dibentuk dari dokumen pembelian (faktur, pembayaran,
   uang muka, retur). Buku pembantu piutang sama, dari dokumen penjualan. Jurnal Umum dan dokumen kas tidak ikut dibaca.
-- Tidak ada larangan memakai akun utang atau piutang di Jurnal Umum dan dokumen kas. Akibatnya saldo akun di buku besar bisa
-  berbeda dari jumlah buku pembantu, dan bedanya baru terlihat di rekonsiliasi utang/piutang.
+- Jurnal Umum **menolak** akun yang dipetakan sebagai Akun Utang dan Akun Piutang, dengan pesan bahasa Inggris (dicek ulang di kode
+  2027-01-02). Akun persediaan, uang muka, perantara penerimaan barang, dan PPN ditolak dengan aturan yang sama.
+- Pembayaran Lainnya dan Penerimaan Lainnya **menerima** akun itu tanpa pemeriksaan. Akibatnya saldo akun di buku besar bisa berbeda
+  dari jumlah buku pembantu, dan bedanya baru terlihat di rekonsiliasi utang/piutang.
 
 **Usulan.**
 
@@ -458,6 +465,8 @@ Tahap B:
 - Migrasi tenant: `chart_of_accounts.subsidiary_type` (null | `payable` | `receivable`), diisi dari pemetaan
   `purchase.accounts_payable`, `sales.accounts_receivable`, dan `ap_account_id`/`ar_account_id` yang sudah dipakai dokumen;
   `contact_id` (nullable, index) di `journal_entry_lines`, `cash_payment_lines`, dan `cash_receipt_lines`.
+- `JournalValidationService::validateNoControlAccounts()` sekarang menolak delapan pemetaan. `sales.accounts_receivable` dan
+  `purchase.accounts_payable` dikeluarkan dari larangan dan diganti aturan wajib `contact_id`. Enam yang lain tetap ditolak.
 - Validasi di `JournalEntryService`, `CashPaymentService`, `CashReceiptService`: baris dengan akun kontrol wajib
   `contact_id`, dan kontaknya harus pemasok (`payable`) atau pelanggan (`receivable`). Kode galat baru, misalnya
   `CONTROL_ACCOUNT_CONTACT_REQUIRED`. Jurnal yang dibuat dokumen kas menyalin `contact_id` baris.
@@ -468,6 +477,10 @@ Tahap B:
   `getSubsidiaryBalance` di layanan rekonsiliasi.
 - Frontend: formulir Jurnal Umum dan formulir kas, kolom kontak yang muncul bila akun baris ditandai akun kontrol; kolom tanda
   akun kontrol di bagan akun.
+- Aturan wajib diperiksa saat posting juga, dan hanya untuk baris yang ditulis pengguna. Jurnal otomatis dari faktur, pembayaran, gaji,
+  dan aset tetap tidak ikut diperiksa. Impor jurnal dan Workspace dicek supaya tidak tertolak tanpa penjelasan.
+- Pelunasan: `vendor_payment_lines` dan `sales_receipt_lines` sekarang hanya menunjuk faktur. Bila pilihan 9 memakai Pembayaran
+  Pembelian, keduanya perlu cara menunjuk baris jurnal, dan void jurnal ditolak selama sudah ada yang dibayar.
 - Tes: jurnal ke akun utang tanpa pemasok ditolak; dengan pemasok, muncul di buku pembantu dan umur utang; rekonsiliasi buku
   besar dan buku pembantu tetap nol selisih; jurnal dari faktur tidak muncul dua kali. Sama untuk piutang.
 

@@ -14,8 +14,8 @@ react_frontend, lalu ikuti aturannya (cara menjalankan tes, PR, dan larangan mem
 Cara kerja:
 
 1. Kerjakan satu perbaikan per giliran, dengan urutan di bagian "Urutan yang disarankan":
-   paket kecil (4, 5, 6), lalu 2 (agent menyimpan dan memposting), lalu 8 (pemasok atau pelanggan di baris Jurnal Umum
-   dan dokumen kas yang memakai akun utang/piutang), lalu 9, 10, 11 (nilai stok: retur saat stok habis, opname barang
+   paket kecil (4, 5, 6), lalu 8 (pemasok atau pelanggan di baris Jurnal Umum dan dokumen kas yang memakai akun
+   utang/piutang), lalu 2 (agent menyimpan dan memposting), lalu 9, 10, 11 (nilai stok: retur saat stok habis, opname barang
    berstok nol, harga pokok setelah pembelian dibatalkan atau diubah), lalu 3 (tempat bukti), lalu 7 (pertanyaan agent),
    lalu 1 tahap A, dan terakhir 1 tahap B. Perbaikan 9, 10, 11 harus selesai sebelum perbaikan 1. Ongkir pembelian ditaruh paling akhir karena paling berisiko.
    Kalau aku minta urutan lain, ikuti permintaanku.
