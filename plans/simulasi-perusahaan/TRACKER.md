@@ -51,6 +51,21 @@ Status: ⬜ belum · 🔄 dikerjakan · ⏸️ menunggu · ✅ cocok dengan kunc
 
 Penyebab dan cara memperbaikinya: [03-rencana-perbaikan.md](03-rencana-perbaikan.md).
 
+### Dari rencana skill akuntansi AI
+
+Ditambahkan atas permintaan pemilik (2027-01-02). Bukan hasil simulasi, tetapi ikut harus diperbaiki. Rincian, cara kerja, dan
+statusnya hanya dicatat di [perbaikan-untuk-skill-ai](../perbaikan-untuk-skill-ai/README.md). Urutan pengerjaan dari atas ke bawah.
+
+| # | Yang belum ada di Finlite | Akibatnya |
+|---|---|---|
+| S4 | Kolom nomor bukti asli di Faktur Penjualan dan dokumen kas | Nomor nota atau pesanan marketplace hanya bisa ditulis di catatan |
+| S5 | Akun Pendapatan Ongkos Kirim di Perdagangan Umum, beserta pemetaannya | Ongkir yang ditagih ke pembeli harus diatur sendiri |
+| S6 | Filter nominal di daftar transaksi | Transaksi tidak bisa dicari menurut jumlahnya |
+| S2 | Cara agent menyimpan draf dan memposting, dengan tanda dan batasnya | Skill belum bisa mencatat sendiri |
+| S3 | Tempat menyimpan bukti transaksi | Bukti tidak bisa dibuka dari transaksinya, dan bukti ganda tidak ketahuan |
+| S7 | Tempat pertanyaan agent | Pertanyaan agent ke client tidak tersimpan |
+| S1 | Ongkir pembelian masuk harga pokok. **Hanya perdagangan biasa, tidak untuk agen gas** | Harga pokok terlalu rendah, dan ongkir dari pemasok tidak bisa ditulis di Faktur Pembelian |
+
 ## Uji penolakan
 
 | Perbuatan | Hasil |

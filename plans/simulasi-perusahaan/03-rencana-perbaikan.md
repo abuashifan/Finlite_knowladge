@@ -15,9 +15,10 @@ alur kerja, izin, dan tampilan.
 | **C. Izin dan Beranda** | Beranda tanpa izin, daftar pilihan kosong | 3, 6, 13, 15 | Backend, frontend |
 | **D. Laporan dan bahasa** | Kolom status, transfer kas, urutan Neraca, istilah Inggris | 8, 9, 11, 12 | Backend, frontend |
 | **E. Temuan triwulan 1** | Hubungan antar dokumen, isian yang hilang, stok ganda, PPN bulanan, perkiraan PPh Badan | 17-22, 26 | Backend, frontend |
+| **F. Untuk skill AI** | Tujuh hal yang belum ada di Finlite, termasuk ongkir pembelian | S1-S7 | Lihat [perbaikan-untuk-skill-ai](../perbaikan-untuk-skill-ai/README.md) |
 
-Urutan semula A, B, C, D. Paket E diusulkan didahulukan. Tiap paket menjadi satu PR per repo dan bisa dirilis sendiri. Tidak ada yang membutuhkan migrasi
-database.
+Urutan semula A, B, C, D. Paket E diusulkan didahulukan. Tiap paket menjadi satu PR per repo dan bisa dirilis sendiri. Paket A sampai E tidak
+membutuhkan migrasi kolom baru, sedangkan paket F membutuhkannya.
 
 ## A. Dokumen dan alur
 
