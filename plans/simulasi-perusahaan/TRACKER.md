@@ -35,6 +35,10 @@ Status: ⬜ belum · 🔄 dikerjakan · ⏸️ menunggu · ✅ cocok dengan kunc
 | 11 | 6 Jan 2026 | Ringan | Masih ada tulisan Inggris atau istilah teknis: dialog Kapitalisasi (Amount, Source Type, Source ID), Rekonsiliasi Aset, akun "Fixed Asset Clearing", isi jurnal, dan Aktivitas Terbaru | - | |
 | 12 | 6 Jan 2026 | Ringan | Neraca menaruh PPN Masukan (2140) di antara Bank dan Kendaraan, menampilkan akun bersaldo nol, dan menulis judul "ASET" dua kali | - | |
 | 13 | 2 Jan 2026 | Ringan | Judul grafik Arus Kas di Beranda "3 bulan terakhir", tetapi isinya 6 bulan | - | |
+| 14 | 6 Jan 2026 | Sedang | Kartu aset tidak terhubung ke baris faktur asalnya, jadi bisa dikapitalisasi dua kali dan fakturnya bisa di-void. **Dari kode, belum dicoba** | - | |
+| 15 | 6 Jan 2026 | Ringan | Daftar pilihan hanya menampilkan 10 pertama tanpa memberi tahu masih ada yang lain | Ketik namanya | |
+
+Penyebab dan cara memperbaikinya: [03-rencana-perbaikan.md](03-rencana-perbaikan.md).
 
 ## Uji penolakan
 
@@ -59,3 +63,4 @@ Status: ⬜ belum · 🔄 dikerjakan · ⏸️ menunggu · ✅ cocok dengan kunc
 |---|---|
 | 2027-01-02 | Rencana, skenario, dan kunci jawaban dibuat. Kunci dihitung dengan skrip di luar Finlite: semua jurnal seimbang, kas tidak pernah minus, dan semua akun nol di akhir. Simulasinya belum dijalankan. |
 | 2027-01-02 | Tahap 0 dan 1 dijalankan di server sementara. Petugas lima peran diundang lewat layar Undangan dengan izin berbeda. Semua transaksi dikerjakan lewat layar. |
+| 2027-01-02 | Rencana perbaikan 15 temuan ditulis atas permintaan pemilik. Simulasi berhenti di TP1 sampai urutannya diputuskan. |
