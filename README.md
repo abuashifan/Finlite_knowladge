@@ -55,7 +55,7 @@ dan hasil yang diharapkan.
 
 ## Plans
 
-- **[Perbaikan untuk skill akuntansi AI](plans/perbaikan-untuk-skill-ai/README.md)**: tujuh perbaikan supaya skill di repo `Accounting_Skill` bisa jalan penuh (ongkir pembelian masuk harga pokok, agent menyimpan dan memposting, lampiran bukti, dan lainnya). Usulan, menunggu dibahas.
+- **[Perbaikan untuk skill akuntansi AI](plans/perbaikan-untuk-skill-ai/README.md)**: delapan perbaikan supaya skill di repo `Accounting_Skill` bisa jalan penuh (ongkir pembelian masuk harga pokok, agent menyimpan dan memposting, pemasok/pelanggan di jurnal, lampiran bukti, dan lainnya). Usulan, menunggu dibahas.
 - **[Sistem Konsultan](plans/konsultan-pajak/README.md)**: Finlite sebagai konsultan pajak, keuangan, dan akuntansi. Baru database peraturannya; menunggu keputusan soal izin konsultan dan tahap pertama.
 - **[Laravel Modularization](plans/laravel-modularization/README.md)** — Rencana detail refactoring backend Laravel ke arsitektur modular (`app/Shared/` + `app/Modules/`), 9 fase (0–8), mapping file eksplisit per fase, dirancang untuk dieksekusi lintas sesi. ✅ SELESAI 2026-07-08. **Mulai dari `plans/laravel-modularization/README.md` (index + progress ledger).**
   - `plans/laravel-modularization-plan.md` — versi ringkas lama (deprecated, digantikan folder di atas).

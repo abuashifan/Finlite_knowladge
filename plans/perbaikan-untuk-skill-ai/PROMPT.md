@@ -14,8 +14,9 @@ react_frontend, lalu ikuti aturannya (cara menjalankan tes, PR, dan larangan mem
 Cara kerja:
 
 1. Kerjakan satu perbaikan per giliran, dengan urutan di bagian "Urutan yang disarankan":
-   paket kecil (4, 5, 6), lalu 2 (agent menyimpan dan memposting), lalu 3 (tempat bukti), lalu 7 (pertanyaan agent),
-   lalu 1 tahap A, dan terakhir 1 tahap B. Ongkir pembelian ditaruh paling akhir karena paling berisiko.
+   paket kecil (4, 5, 6), lalu 8 (pemasok atau pelanggan di baris Jurnal Umum dan dokumen kas yang memakai akun
+   utang/piutang), lalu 2 (agent menyimpan dan memposting), lalu 3 (tempat bukti), lalu 7 (pertanyaan agent), lalu 1 tahap A,
+   dan terakhir 1 tahap B. Ongkir pembelian ditaruh paling akhir karena paling berisiko.
    Kalau aku minta urutan lain, ikuti permintaanku.
 
 2. Sebelum menulis kode untuk satu perbaikan, bahas dulu denganku:
@@ -36,7 +37,7 @@ Cara kerja:
 
 5. Tes sebelum merge:
    - jalankan tes lokal untuk modul yang diubah, dan tambahkan tes baru untuk perilaku baru;
-   - untuk perbaikan 1 dan 2 (menyentuh stok, jurnal, dan izin), jalankan juga workflow tes penuh di branch lewat
+   - untuk perbaikan 1, 2, dan 8 (menyentuh stok, jurnal, izin, dan laporan utang/piutang), jalankan juga workflow tes penuh di branch lewat
      workflow_dispatch;
    - jangan bilang tes hijau sebelum run untuk commit terbaru selesai dan sukses.
 
