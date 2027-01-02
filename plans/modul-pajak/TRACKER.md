@@ -16,12 +16,12 @@ Status: ⬜ belum · 🔄 dikerjakan · ⏸️ menunggu · ✅ selesai dan sudah
 | 4 | Kalender dan ekspor Coretax | ✅ live 2026-12-30, dinyatakan selesai oleh pemilik produk 2026-12-31. Uji impor di Coretax menyusul | [PR 83](https://github.com/abuashifan/laravel_backend/pull/83), [PR 85](https://github.com/abuashifan/laravel_backend/pull/85) | [PR 60](https://github.com/abuashifan/react_frontend/pull/60), [PR 62](https://github.com/abuashifan/react_frontend/pull/62) | ⬜ |
 | 5 | PPh Badan, 25, 29 | ✅ live 2026-12-31 | [PR 86](https://github.com/abuashifan/laravel_backend/pull/86) | [PR 63](https://github.com/abuashifan/react_frontend/pull/63) | ⬜ |
 | 6 | PPh 21 | ✅ live 2027-01-01 | [PR 87](https://github.com/abuashifan/laravel_backend/pull/87) | [PR 64](https://github.com/abuashifan/react_frontend/pull/64) | ⬜ |
-| - | Panduan Mulai dan tanda "sudah dibayar sebelumnya" | 🔄 selesai di branch, belum di `main` | - | - | tidak perlu |
+| - | Panduan Mulai dan tanda "sudah dibayar sebelumnya" | ✅ live 2027-01-02 | [PR 88](https://github.com/abuashifan/laravel_backend/pull/88) | [PR 65](https://github.com/abuashifan/react_frontend/pull/65) | tidak perlu |
 
 ## Menunggu pemilik produk
 
-- [ ] Langganan add-on bulanan atau tahunan saja (Fase 0). Sekarang bisa keduanya, jadi client bisa berlangganan sebulan di akhir
-  tahun dan menghitung pajak setahun. Setelah habis, hitungan bulan baru juga masih terbaca; yang terkunci hanya mengisi dan posting
+- [x] Langganan Finlite dan semua add-on per tahun (pemilik produk, 2027-01-02)
+- [ ] Setelah add-on habis, hitungan bulan baru masih terbaca dan hanya pengisian serta posting yang terkunci. Ikut dikunci atau tidak?
 - [ ] Harga dan lama masa coba add-on (Fase 0)
 - [ ] Konsultan pajak pemeriksa (Fase 1-6)
 - [x] Laporan selisih PPN dan PPh, serta peringatan dan alasan (tidak wajib) bila PKP menjual tanpa PPN: disetujui 2026-12-29
