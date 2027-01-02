@@ -1,8 +1,7 @@
 # Temuan saat menyusun skill akuntansi AI
 
 Dibuat 2 Januari 2027 atas permintaan pemilik produk. **Ini daftar temuan, bukan daftar perbaikan.** Sebagian atau semuanya bisa
-saja aturan yang memang sengaja dibuat dari awal. Pemilik produk yang menentukan; sebelum ada keputusannya, tidak ada yang dikerjakan
-dari dokumen ini.
+saja aturan yang memang sengaja dibuat dari awal. Tiap temuan diakhiri pertanyaan untuk memastikannya.
 
 - **Asalnya:** ditemukan saat menyusun skill jurnal, rekonsiliasi bank, dan tutup bulan (tahap 5) di repo
   [accounting_skill](https://github.com/abuashifan/accounting_skill/blob/main/skills/README.md).
@@ -149,6 +148,6 @@ Nomor di [peta data skill](https://github.com/abuashifan/accounting_skill/blob/m
 - **Tanda disengaja:** ya. Ada tes `test_manual_journal_to_control_account_is_rejected`, dan pesannya menyebut akunnya "protected control
   account". Penolakan PPN juga tercatat sebagai temuan 19 di [tracker simulasi](../simulasi-perusahaan/TRACKER.md).
 - **Yang perlu diketahui saat membaca rencana perbaikan:** perbaikan 8 menulis tidak ada larangan memakai akun utang atau piutang di
-  Jurnal Umum. Kode yang dibaca menunjukkan larangannya ada. Dokumen rencana itu tidak diubah.
+  Jurnal Umum. Kode yang dibaca menunjukkan larangannya ada.
 - **Untuk skill:** pembelian kredit di luar modul pembelian memakai akun utang lain, bukan utang usaha.
 - **Pertanyaan:** nanti, saat baris jurnal bisa membawa pemasok atau pelanggan (perbaikan 8), apakah larangan ini tetap berlaku?
