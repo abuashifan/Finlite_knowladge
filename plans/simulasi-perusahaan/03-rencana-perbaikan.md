@@ -131,7 +131,7 @@ Judul grafik diubah menjadi "6 bulan terakhir", sesuai isinya.
 
 ## E. Temuan triwulan 1
 
-Temuan 20 disetujui dan dikerjakan 2027-01-02, belum di-merge. Yang lain masih usulan. Temuan ringan 23-25 menyusul di
+Temuan 20 dan 26 sudah live 2027-01-02. Yang lain masih usulan. Temuan ringan 23-25 menyusul di
 paket D.
 
 | Temuan | Penyebab | Perbaikan |
