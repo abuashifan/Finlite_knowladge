@@ -64,7 +64,7 @@ statusnya hanya dicatat di [perbaikan-untuk-skill-ai](../perbaikan-untuk-skill-a
 | S2 | Cara agent menyimpan draf dan memposting, dengan tanda dan batasnya | Skill belum bisa mencatat sendiri |
 | S3 | Tempat menyimpan bukti transaksi | Bukti tidak bisa dibuka dari transaksinya, dan bukti ganda tidak ketahuan |
 | S7 | Tempat pertanyaan agent | Pertanyaan agent ke client tidak tersimpan |
-| S1 | Ongkir pembelian masuk harga pokok. **Hanya perdagangan biasa, tidak untuk agen gas** | Harga pokok terlalu rendah, dan ongkir dari pemasok tidak bisa ditulis di Faktur Pembelian |
+| S1 | Ongkir pembelian masuk harga pokok. **Tidak berlaku untuk agen gas** | Harga pokok terlalu rendah, dan ongkir dari pemasok tidak bisa ditulis di Faktur Pembelian |
 
 ## Uji penolakan
 

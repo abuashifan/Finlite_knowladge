@@ -17,7 +17,7 @@ Finlite masih tahap pengembangan dan semua transaksinya data uji, jadi perubahan
 |---|---|
 | 2027-01-02 | Ongkir pembelian **barang dagangan** masuk harga pokok persediaan, dan Finlite yang diperbaiki. Ongkir pembelian **perlengkapan** (plastik kemasan, ATK) dicatat sebagai beban perlengkapan. |
 | 2027-01-02 | Agent boleh menyimpan draf lewat API, dan **boleh juga memposting**, bukan hanya draf. |
-| 2027-01-02 | Ongkos kirim **tidak boleh ditambahkan ke harga produk di perusahaan agen gas**. Perbaikan 1 khusus perusahaan perdagangan biasa. |
+| 2027-01-02 | Ongkos kirim **tidak boleh ditambahkan ke harga produk di perusahaan agen gas**. Boleh di perdagangan biasa, manufaktur, dan yayasan. |
 | 2027-01-02 | Urutan kerja: 4, 5, 6, lalu 2, 3, 7, 1 tahap A, 1 tahap B. Ongkir paling akhir karena paling berisiko. |
 
 Keputusan kedua berbeda dengan aturan 1 di [rencana AI agent](../ai-agent/README.md) ("AI tidak pernah menyimpan,
@@ -101,9 +101,26 @@ Contoh: beli 100 barang Rp1.000.000 dengan ongkir Rp50.000. Harga pokoknya Rp10.
 
 Ongkir itu baru menjadi beban lewat HPP saat barangnya terjual.
 
-**Hanya untuk perdagangan biasa.** Di perusahaan agen gas, bagian Biaya tambahan tidak ditampilkan dan server juga menolaknya. Ongkir
-agen gas tetap dicatat terpisah, tidak pernah masuk harga produk. Jenis usahanya bisa dibaca dari template akun yang dipakai saat
-perusahaan dibuat. Yang masih perlu ditanyakan ke pemilik: perusahaan manufaktur, dan perusahaan yang dibuat tanpa template.
+**Tidak berlaku untuk agen gas.** Di perusahaan agen gas, bagian Biaya tambahan tidak ditampilkan dan server juga menolaknya.
+Ongkir agen gas tetap dicatat terpisah, tidak pernah masuk harga produk. Jenis usahanya bisa dibaca dari template akun yang dipakai
+saat perusahaan dibuat. Di jenis usaha lain fitur ini tersedia:
+
+- **Perdagangan biasa:** seperti contoh di atas.
+- **Manufaktur:** ongkir pembelian bahan baku bisa masuk harga bahan bakunya. Finlite baru punya susunan akun manufaktur dan belum
+  punya pencatatan produksi, jadi ongkir itu belum bisa mengalir sampai ke harga pokok barang jadi.
+- **Yayasan:** untuk barang yang disimpan sebagai stok. Belum ada template akun yayasan, jadi sekarang memakai template lain atau
+  Kosong.
+
+**PPN-nya** (ditanyakan pemilik 2027-01-02):
+
+- **Ongkir ditagih pemasok di faktur yang sama:** ikut dasar PPN, karena semua biaya yang diminta penjual termasuk Harga Jual (UU PPN
+  Pasal 1 angka 18, lihat [aturan pajak](../modul-pajak/00-aturan-pajak.md)). Di contoh atas PPN Masukannya 11% x Rp1.050.000 =
+  Rp115.500.
+- **Ongkir dari jasa kirim lain** (tahap B): PPN barang dihitung dari harga barang saja. PPN ongkirnya mengikuti faktur jasa kirim
+  itu, karena tarifnya bisa berbeda. Karena itu tiap baris biaya punya PPN sendiri, tidak disalin dari barangnya.
+- **Harga pokok tidak berisi PPN** bila PPN-nya dikreditkan. Bila tidak dikreditkan, misalnya perusahaan bukan PKP, PPN barang dan
+  PPN ongkir ikut masuk harga pokok.
+- **PPN penjualan tidak berubah:** dihitung dari harga jual, tidak dari harga pokok.
 
 **Tahap A**: faktur pembelian langsung, tanpa Penerimaan Barang. **Tahap B**: faktur dari Penerimaan Barang
 (barangnya sudah masuk stok duluan), ongkir dari jasa kirim yang menagih terpisah, dan ongkir yang datang setelah sebagian
