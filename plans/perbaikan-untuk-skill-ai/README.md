@@ -76,9 +76,9 @@ Perbaikan dikerjakan sesi coding di lingkungan khusus Finlite, dengan perintah d
 
 | # | Perbaikan | Status |
 |---|---|---|
-| 4, 5, 6 | Paket kecil | Selesai dikerjakan, menunggu merge: [laravel_backend#93](https://github.com/abuashifan/laravel_backend/pull/93), lalu [react_frontend#70](https://github.com/abuashifan/react_frontend/pull/70) |
-| T11 | Semua dokumen langsung terposting di mode posting otomatis, dan gudang wajib | Selesai dikerjakan di PR yang sama dengan paket kecil, menunggu merge |
-| 8 | Pemasok atau pelanggan di jurnal dan kas | Sedang dibahas |
+| 4, 5, 6 | Paket kecil | Selesai dan sudah live: [laravel_backend#93](https://github.com/abuashifan/laravel_backend/pull/93), [react_frontend#70](https://github.com/abuashifan/react_frontend/pull/70) |
+| T11 | Semua dokumen langsung terposting di mode posting otomatis, dan gudang wajib | Selesai dan sudah live, di PR yang sama dengan paket kecil |
+| 8 | Pemasok atau pelanggan di jurnal dan kas | Selesai dikerjakan, menunggu merge: [laravel_backend#94](https://github.com/abuashifan/laravel_backend/pull/94), lalu [react_frontend#71](https://github.com/abuashifan/react_frontend/pull/71) |
 | 2 | Agent menyimpan dan memposting | Belum mulai |
 | 9 | Retur penjualan saat stok habis | Belum mulai |
 | 10 | Stok opname barang berstok nol | Belum mulai |
@@ -100,11 +100,11 @@ Perbaikan dikerjakan sesi coding di lingkungan khusus Finlite, dengan perintah d
 | 6 | Pertanyaan agent disimpan di Finlite atau di saluran agent (Telegram)? | **Di Finlite**, supaya klien bisa menjawab dari aplikasi dan jawabannya tersimpan bersama transaksinya |
 | 7 | Pendapatan ongkir dicatat lewat barang jasa "Ongkos Kirim" atau kolom ongkir khusus di faktur? | **Barang jasa**, yang sudah bisa jalan sekarang. Finlite cukup menambah akun dan pemetaannya |
 | 8 | Ongkir yang datang setelah sebagian barang terjual? | Bagian untuk barang yang masih ada **menaikkan harga pokok**, bagian untuk barang yang sudah terjual **langsung ke HPP** (tahap B) |
-| 9 | Utang dari Jurnal Umum dilunasi lewat Pembayaran Pemasok? | Tahap pertama: masuk buku pembantu, saldo per pemasok, dan umur utang sebagai tagihan tersendiri, lalu dilunasi lewat Jurnal Umum atau Pembayaran Lainnya ke pemasok yang sama. Pembayaran Pemasok yang bisa memilih tagihan dari jurnal menyusul. Sama untuk piutang. **Pilihan lain yang disarankan sesi coding:** langsung bisa dipilih di Pembayaran Pembelian dan Penerimaan Penjualan, supaya pengguna melunasi semua utang dari satu tempat |
+| 9 | Utang dari Jurnal Umum dilunasi lewat Pembayaran Pemasok? | **Diputuskan pemilik, 2027-01-02:** ya. Utang dan piutang dari jurnal atau kas langsung bisa dipilih di Pembayaran Pembelian dan Penerimaan Penjualan |
 | 10 | Barang retur masuk stok dengan harga pokok yang mana? | **Harga pokok saat barang itu dijual**, untuk semua retur. Sekarang memakai rata-rata saat retur, sehingga HPP yang berbalik bisa berbeda dengan HPP yang dulu dicatat |
 | 11 | Barang yang ditemukan saat opname padahal stoknya nol dinilai berapa? | **Harga pokok terakhir barang itu**, terisi otomatis dan bisa diganti. Kalau belum pernah ada harganya, wajib diisi orang |
 | 12 | Pembelian dibatalkan setelah sebagian barangnya terjual: selisih nilainya ke mana? | HPP yang sudah diposting tidak diubah. Selama masih ada stok, selisihnya **tetap di nilai stok**. Kalau stoknya jadi nol, sisanya **masuk HPP** |
-| 13 | Mengurangi utang atau piutang lewat jurnal atau kas harus memilih fakturnya? | **Ya.** Tanpa itu sisa per faktur tidak berubah, dan faktur yang sama bisa terbayar dua kali |
+| 13 | Mengurangi utang atau piutang lewat jurnal atau kas harus memilih fakturnya? | **Diputuskan pemilik, 2027-01-02:** ya. Tanpa itu sisa per faktur tidak berubah, dan faktur yang sama bisa terbayar dua kali |
 
 ---
 
@@ -483,6 +483,22 @@ Tahap B:
   Pembelian, keduanya perlu cara menunjuk baris jurnal, dan void jurnal ditolak selama sudah ada yang dibayar.
 - Tes: jurnal ke akun utang tanpa pemasok ditolak; dengan pemasok, muncul di buku pembantu dan umur utang; rekonsiliasi buku
   besar dan buku pembantu tetap nol selisih; jurnal dari faktur tidak muncul dua kali. Sama untuk piutang.
+
+**Yang akhirnya dibangun (2027-01-02), untuk `docs/finlite-peta-data.md` di repo skill:**
+
+- Baris `POST/PATCH /journals`, `/cash-bank/cash-payments`, dan `/cash-bank/cash-receipts` menerima `contact_id`, `vendor_bill_id`, dan
+  `sales_invoice_id`. Di dokumen kas, baris tanpa `contact_id` memakai kontak di kepala dokumen.
+- Akun utang/piutang usaha (`subsidiary_type` = `payable`/`receivable`): `contact_id` wajib. Baris yang mengurangi utang wajib
+  `vendor_bill_id`, yang mengurangi piutang wajib `sales_invoice_id`. Akun lain tidak wajib. Galat: `CONTROL_ACCOUNT_LINE_INVALID`.
+- `GET /accounting/control-accounts` memberi daftar id akunnya. `GET /accounting/control-accounts/open-documents?type=&contact_id=&account_id=`
+  memberi faktur yang masih bersisa.
+- Baris yang menambah utang/piutang disimpan sebagai `vendor_bills`/`sales_invoices` bertanda `from_journal`, dengan `source_type`
+  dan `source_id` dokumen asalnya. Baris yang mengurangi dicatat di `journal_settlements`. Karena itu pelunasan, umur utang, dan void
+  memakai jalur faktur yang sudah ada, tanpa penunjuk baru ke baris jurnal.
+- Tagihan `from_journal` tidak bisa diubah, dibatalkan, atau diretur sebagai faktur (`DOCUMENT_FROM_JOURNAL`), dan tidak masuk laporan
+  pembelian, penjualan, atau pajak. Ubah atau batalkan dari dokumen asalnya.
+- Rekap pelunasan punya `via_journal`. Rekonsiliasi AR/AP punya `without_contact`: baris lama tanpa pihak.
+- Impor jurnal menolak akun utang/piutang usaha, karena berkasnya belum punya kolom pihak.
 
 ### 9. Retur penjualan saat stok habis
 

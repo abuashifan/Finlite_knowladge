@@ -17,7 +17,7 @@ diputuskan pemilik: **T11, urgent**.
 
 | # | Temuan | Tanda disengaja | Keputusan pemilik |
 |---|---|---|---|
-| **T11** | **URGENT:** Pembayaran Lainnya, Penerimaan Lainnya, dan Transfer Bank tidak ikut posting otomatis | Alasannya tidak ditemukan tertulis | **2 Jan 2027: harus langsung terposting.** Selesai dikerjakan, menunggu merge |
+| **T11** | **URGENT:** Pembayaran Lainnya, Penerimaan Lainnya, dan Transfer Bank tidak ikut posting otomatis | Alasannya tidak ditemukan tertulis | **2 Jan 2027: harus langsung terposting.** Selesai dan sudah live |
 | T1 | Rekonsiliasi Bank selalu berstatus draf | Sebagian | |
 | T2 | Penyusutan bulan yang sudah ditutup tidak diposting menyusul | Sebagian | |
 | T3 | Dokumen yang sudah dicentang di Rekonsiliasi Bank bisa dibatalkan | Tidak ditemukan | |
@@ -44,7 +44,7 @@ terposting bila perusahaannya memakai posting otomatis.
 - **Yang diharapkan:** mengikuti pengaturan perusahaan seperti dokumen lain. Di `simple_auto_post` tanpa kewajiban persetujuan, menyimpan
   berarti langsung terposting. Di `draft_then_post`, `draft_approve_post`, atau saat `approval_enabled` menyala, tetap draf.
 
-**Status 2 Januari 2027: selesai dikerjakan, menunggu merge** ([laravel_backend#93](https://github.com/abuashifan/laravel_backend/pull/93),
+**Status 2 Januari 2027: selesai dan sudah live** ([laravel_backend#93](https://github.com/abuashifan/laravel_backend/pull/93),
 [react_frontend#70](https://github.com/abuashifan/react_frontend/pull/70)). Yang berubah, termasuk tambahan dari pemilik:
 
 - Pembayaran Lainnya, Penerimaan Lainnya, dan Transfer Bank langsung terposting saat disimpan. Bila postingnya ditolak (misalnya
