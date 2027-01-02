@@ -21,6 +21,8 @@ Finlite masih tahap pengembangan dan semua transaksinya data uji, jadi perubahan
 | 2027-01-02 | Urutan kerja: 4, 5, 6, lalu 2, 3, 7, 1 tahap A, 1 tahap B. Ongkir paling akhir karena paling berisiko. |
 | 2027-01-02 | Baris Jurnal Umum dan pengeluaran kas yang memakai akun utang atau piutang harus bisa diisi pemasok atau pelanggan, supaya masuk buku besar pembantu (perbaikan 8). Untuk akun utang dan piutang **usaha** isiannya **wajib**, sedangkan untuk utang dan piutang **lain-lain tidak wajib**. |
 | 2027-01-02 | Perbaikan 8 dikerjakan **langsung setelah paket kecil**, sebelum perbaikan 2. Menggantikan urutan yang tertulis sebelumnya. |
+| 2027-01-02 | Tiga perbaikan stok yang ditemukan saat menyusun skill persediaan masuk rencana ini (perbaikan 9, 10, 11). Urutannya masih usulan. |
+| 2027-01-02 | Di perusahaan posting otomatis tidak ada dokumen yang tersimpan sebagai draf ([T11](../temuan-skill-ai/README.md)), termasuk kas keluar dari Workspace dan Penerimaan Barang. Penerimaan dan Pengiriman Barang wajib punya gudang di semua mode. |
 
 Keputusan kedua berbeda dengan aturan 1 di [rencana AI agent](../ai-agent/README.md) ("AI tidak pernah menyimpan,
 memposting, atau menghapus"). Aturan itu perlu diubah saat rencana ini disetujui. Dokumen ai-agent belum diubah.
@@ -37,6 +39,9 @@ memposting, atau menghapus"). Aturan itu perlu diubah saat rencana ini disetujui
 | 6 | **Filter nominal** di daftar transaksi | Agent bisa mencari transaksi dengan nominal tertentu | Kecil | Rendah |
 | 7 | **Tempat pertanyaan agent** yang menunggu jawaban klien | Pertanyaan tidak hilang dan bisa dijawab dari Finlite | Sedang | Rendah |
 | 8 | **Pemasok atau pelanggan di baris Jurnal Umum dan dokumen kas** yang memakai akun utang atau piutang | Utang atau piutang dari jurnal dan kas ikut masuk buku pembantu dan umur utang/piutang | Sedang | Sedang: menyentuh laporan utang dan piutang |
+| 9 | **Retur penjualan saat stok barangnya habis** | Barang yang dikembalikan bisa dicatat, dan HPP-nya berbalik sebesar HPP saat dijual | Kecil | Sedang: menyentuh HPP dan jurnal retur |
+| 10 | **Stok opname untuk barang yang stok sistemnya nol** | Barang yang ditemukan saat opname punya nilai yang benar dan tidak ditolak | Kecil sampai sedang | Sedang: menyentuh stok dan jurnal |
+| 11 | **Harga pokok tetap benar setelah faktur pembelian dibatalkan atau diubah** | Nilai stok tetap sama dengan buku besar | Sedang | Tinggi: menyentuh harga rata-rata dan jurnal |
 
 Ada satu koreksi untuk peta data skill: Faktur Pembelian saat ini **menolak** baris selain barang stok dan aset tetap
 (`PURCHASE_BILL_LINE_CLASSIFICATION_REQUIRED`). Jadi ongkir dari pemasok sekarang tidak bisa ditulis di faktur sama sekali,
@@ -50,12 +55,15 @@ tercatat. Perbaikan 1 juga menutup masalah ini.
 2. **Perbaikan 8 (pemasok atau pelanggan di jurnal dan kas).** Tidak menyentuh stok dan HPP. Skill pembelian butuh ini untuk
    perlengkapan yang dibeli kredit lewat Jurnal Umum.
 3. **Perbaikan 2 (agent menyimpan dan memposting).** Semua skill butuh ini sebelum dicoba di perusahaan uji.
-4. **Perbaikan 3 (tempat bukti).** Setelah tempat simpan berkas dipilih. Rencana AI agent fase 2 juga butuh ini, jadi
+4. **Perbaikan 9, 10, lalu 11 (nilai stok).** Urutan ini usulan, belum diputuskan pemilik. Ketiganya salah hitung atau
+   penolakan yang bisa dialami semua pengguna, bukan hanya agent. Harus selesai sebelum perbaikan 1, karena ongkir membuat harga
+   pokok tiap pembelian makin sering berbeda.
+5. **Perbaikan 3 (tempat bukti).** Setelah tempat simpan berkas dipilih. Rencana AI agent fase 2 juga butuh ini, jadi
    dikerjakan sekali untuk keduanya.
-5. **Perbaikan 7 (pertanyaan agent).**
-6. **Perbaikan 1 (ongkir pembelian), tahap A.** Ongkir di faktur pembelian langsung (tanpa Penerimaan Barang). Ditaruh
+6. **Perbaikan 7 (pertanyaan agent).**
+7. **Perbaikan 1 (ongkir pembelian), tahap A.** Ongkir di faktur pembelian langsung (tanpa Penerimaan Barang). Ditaruh
    belakangan karena paling berisiko, dan skill pembelian (tahap 2) menunggu ini.
-7. **Perbaikan 1, tahap B.** Ongkir di faktur dari Penerimaan Barang, ongkir dari jasa kirim terpisah, dan ongkir yang
+8. **Perbaikan 1, tahap B.** Ongkir di faktur dari Penerimaan Barang, ongkir dari jasa kirim terpisah, dan ongkir yang
    datang setelah barang terjual.
 
 Sampai perbaikan 1 selesai, ongkir pembelian dicatat lewat Pembayaran Lainnya.
@@ -69,8 +77,12 @@ Perbaikan dikerjakan sesi coding di lingkungan khusus Finlite, dengan perintah d
 | # | Perbaikan | Status |
 |---|---|---|
 | 4, 5, 6 | Paket kecil | Selesai dikerjakan, menunggu merge: [laravel_backend#93](https://github.com/abuashifan/laravel_backend/pull/93), lalu [react_frontend#70](https://github.com/abuashifan/react_frontend/pull/70) |
+| T11 | Semua dokumen langsung terposting di mode posting otomatis, dan gudang wajib | Selesai dikerjakan di PR yang sama dengan paket kecil, menunggu merge |
 | 8 | Pemasok atau pelanggan di jurnal dan kas | Sedang dibahas |
 | 2 | Agent menyimpan dan memposting | Belum mulai |
+| 9 | Retur penjualan saat stok habis | Belum mulai |
+| 10 | Stok opname barang berstok nol | Belum mulai |
+| 11 | Harga pokok setelah pembelian dibatalkan atau diubah | Belum mulai |
 | 3 | Tempat bukti | Belum mulai |
 | 7 | Pertanyaan agent | Belum mulai |
 | 1A | Ongkir pembelian, faktur langsung | Belum mulai |
@@ -81,15 +93,18 @@ Perbaikan dikerjakan sesi coding di lingkungan khusus Finlite, dengan perintah d
 | # | Pertanyaan | Saran |
 |---|---|---|
 | 1 | Ongkir dibagi ke barang menurut apa? | **Menurut nilai barang** (harga setelah diskon). Lebih adil untuk barang murah dan mahal dalam satu nota. Pilihan per faktur tetap disediakan: nilai atau jumlah barang |
-| 2 | Agent boleh memposting dokumen apa saja? | Faktur, penerimaan dan pembayaran, serta Pembayaran/Penerimaan Lainnya. **Jurnal Umum tetap draf**, karena tidak ada pemeriksaan otomatis atas akunnya |
-| 3 | Ada batas nominal posting agent? | Ya, **diatur per perusahaan** (misalnya di atas Rp5.000.000 disimpan sebagai draf). Kosong berarti tanpa batas |
+| 2 | Agent boleh memposting dokumen apa saja? | **Diputuskan pemilik, 2027-01-02:** semua jenis transaksi, termasuk Jurnal Umum. Agent mengikuti pengaturan perusahaan: di `simple_auto_post` langsung terposting, di `draft_then_post` dan `draft_approve_post` menjadi draf |
+| 3 | Ada batas nominal posting agent? | **Diputuskan pemilik, 2027-01-02:** tidak ada. Agent tidak punya aturan posting sendiri, baik batas nominal maupun jenis dokumen |
 | 4 | Agent boleh void atau menghapus? | **Tidak.** Void dan hapus tetap oleh orang. Agent cukup memberi tahu kalau ada yang salah |
 | 5 | Berkas bukti disimpan di mana? | Penyimpanan berkas di luar server (S3 atau yang sejenis, misalnya Cloudflare R2). Server Render tidak menyimpan berkas setelah deploy. **Ini berbayar**, jadi keputusannya di pemilik |
 | 6 | Pertanyaan agent disimpan di Finlite atau di saluran agent (Telegram)? | **Di Finlite**, supaya klien bisa menjawab dari aplikasi dan jawabannya tersimpan bersama transaksinya |
 | 7 | Pendapatan ongkir dicatat lewat barang jasa "Ongkos Kirim" atau kolom ongkir khusus di faktur? | **Barang jasa**, yang sudah bisa jalan sekarang. Finlite cukup menambah akun dan pemetaannya |
 | 8 | Ongkir yang datang setelah sebagian barang terjual? | Bagian untuk barang yang masih ada **menaikkan harga pokok**, bagian untuk barang yang sudah terjual **langsung ke HPP** (tahap B) |
 | 9 | Utang dari Jurnal Umum dilunasi lewat Pembayaran Pemasok? | Tahap pertama: masuk buku pembantu, saldo per pemasok, dan umur utang sebagai tagihan tersendiri, lalu dilunasi lewat Jurnal Umum atau Pembayaran Lainnya ke pemasok yang sama. Pembayaran Pemasok yang bisa memilih tagihan dari jurnal menyusul. Sama untuk piutang. **Pilihan lain yang disarankan sesi coding:** langsung bisa dipilih di Pembayaran Pembelian dan Penerimaan Penjualan, supaya pengguna melunasi semua utang dari satu tempat |
-| 10 | Mengurangi utang atau piutang lewat jurnal atau kas harus memilih fakturnya? | **Ya.** Tanpa itu sisa per faktur tidak berubah, dan faktur yang sama bisa terbayar dua kali |
+| 10 | Barang retur masuk stok dengan harga pokok yang mana? | **Harga pokok saat barang itu dijual**, untuk semua retur. Sekarang memakai rata-rata saat retur, sehingga HPP yang berbalik bisa berbeda dengan HPP yang dulu dicatat |
+| 11 | Barang yang ditemukan saat opname padahal stoknya nol dinilai berapa? | **Harga pokok terakhir barang itu**, terisi otomatis dan bisa diganti. Kalau belum pernah ada harganya, wajib diisi orang |
+| 12 | Pembelian dibatalkan setelah sebagian barangnya terjual: selisih nilainya ke mana? | HPP yang sudah diposting tidak diubah. Selama masih ada stok, selisihnya **tetap di nilai stok**. Kalau stoknya jadi nol, sisanya **masuk HPP** |
+| 13 | Mengurangi utang atau piutang lewat jurnal atau kas harus memilih fakturnya? | **Ya.** Tanpa itu sisa per faktur tidak berubah, dan faktur yang sama bisa terbayar dua kali |
 
 ---
 
@@ -156,21 +171,18 @@ void) dan peran khusus bisa dibuat. Setiap dokumen mencatat `created_by` dan `po
 - Cara masuk untuk agent. Token sekarang hanya terbit dari login pengguna biasa.
 - Pilihan "simpan sebagai draf" lewat API di semua mode.
 - Tanda yang jelas bahwa dokumen dibuat atau diposting oleh agent, beserta alasannya.
-- Aturan perusahaan tentang apa yang boleh diposting agent.
 
 **Usulan.**
 
 1. **Pengguna agent per perusahaan.** Pemilik membuatnya di Pengaturan. Pengguna ini tidak bisa login lewat layar, hanya
    memakai token API yang diterbitkan pemilik, punya masa berlaku, dan bisa dicabut kapan saja. Hak aksesnya lewat peran
    "Asisten AI" yang bisa diatur seperti peran lain.
-2. **Pilihan simpan draf.** Semua endpoint pembuatan dokumen menerima `save_as_draft: true`. Agent memakainya saat ragu,
-   di atas batas nominal, atau untuk dokumen yang tidak boleh ia posting.
-3. **Aturan posting agent** di Pengaturan perusahaan: boleh memposting atau tidak, jenis dokumen, dan batas nominal. Kalau
-   aturan tidak mengizinkan, dokumen otomatis tersimpan sebagai draf dan jawaban API menyebut alasannya.
-4. **Tanda agent.** Dokumen menyimpan asal pembuatannya (orang, impor, agent). Jejak audit mencatat bahwa pelakunya agent,
+2. **Pilihan simpan draf.** Semua endpoint pembuatan dokumen menerima `save_as_draft: true`. Sejak agent
+   mengikuti pengaturan posting perusahaan, skill tidak memakainya lagi, jadi dibahas dulu apakah masih diperlukan.
+3. **Tanda agent.** Dokumen menyimpan asal pembuatannya (orang, impor, agent). Jejak audit mencatat bahwa pelakunya agent,
    nama skill, tingkat keyakinan, dan bukti yang dipakai. Daftar transaksi bisa disaring "dibuat oleh agent", dan formulir
    menampilkan labelnya.
-5. **Koreksi.** Dokumen yang salah di-void atau dikembalikan ke draf oleh orang, dengan alur yang sudah ada. Agent tidak
+4. **Koreksi.** Dokumen yang salah di-void atau dikembalikan ke draf oleh orang, dengan alur yang sudah ada. Agent tidak
    diberi izin void dan hapus.
 
 **Pengaruh ke data lama.** Tidak ada. Dokumen lama dianggap dibuat orang.
@@ -266,6 +278,67 @@ kontrol tanpa pihak" supaya bisa dilengkapi. Aturan wajib hanya berlaku untuk do
 
 **Untuk skill.** Perlengkapan yang dibeli kredit lewat Jurnal Umum akan muncul di utang per pemasok.
 
+## 9. Retur penjualan saat stok barangnya habis
+
+Ditemukan saat menyusun skill persediaan, 2027-01-02. Begitu juga perbaikan 10 dan 11.
+
+**Yang sekarang.** Barang yang dikembalikan pelanggan dinilai dengan harga pokok rata-rata saat itu. Kalau stok barang itu sudah
+habis, harga rata-ratanya 0. Akibatnya jurnal HPP bernilai nol dan Finlite menolak returnya dengan pesan yang tidak menjelaskan
+sebabnya. Kalau dalam satu retur ada barang lain yang stoknya masih ada, retur diterima, tetapi barang yang habis tadi masuk stok
+tanpa nilai dan HPP-nya tidak berbalik.
+
+Contoh: stok gula 10, harga pokok Rp15.000, terjual semua. Pelanggan mengembalikan 2. Seharusnya stok bertambah 2 senilai Rp30.000
+dan HPP berkurang Rp30.000. Sekarang returnya ditolak.
+
+**Usulan.** Barang retur dinilai dengan harga pokok saat barang itu dijual, dibaca dari mutasi stok penjualan asalnya.
+
+**Pengaruh ke data lama.** Tidak ada. Retur yang sudah diposting tidak dihitung ulang.
+
+**Risiko.** HPP yang berbalik berubah dari rata-rata saat retur menjadi harga saat dijual (pilihan 10).
+
+## 10. Stok opname untuk barang yang stok sistemnya nol
+
+**Yang sekarang.** Kalau hitungan fisik lebih banyak dari stok sistem, kelebihannya dinilai dengan harga rata-rata, dan itu 0
+kalau stok sistemnya nol. Opname ditolak bila semua barang lebihnya seperti itu, atau barangnya masuk tanpa nilai bila bercampur
+dengan barang lain. Barang yang belum pernah punya stok di gudang itu tidak muncul di daftar hitung, dan tidak bisa ditambahkan.
+
+**Usulan.**
+
+1. Daftar hitung bisa ditambah barang secara manual.
+2. Baris yang stok sistemnya nol mendapat kolom **Harga pokok**, terisi otomatis dari harga pokok terakhir barang itu dan bisa
+   diganti.
+3. Kalau harganya tetap kosong, finalisasi ditolak dengan pesan yang menyebut nama barangnya.
+
+**Pengaruh ke data lama.** Tidak ada. Opname yang sudah final tidak diubah.
+
+**Risiko.** Harga yang diisi orang bisa salah ketik. Nilai selisihnya sudah terlihat di kertas kerja sebelum difinalkan.
+
+## 11. Harga pokok setelah faktur pembelian dibatalkan atau diubah
+
+**Yang sekarang.** Saat faktur pembelian yang sudah diposting dibatalkan, barangnya dikeluarkan dari stok dengan harga rata-rata
+saat ini, sedangkan jurnalnya dibatalkan sebesar harga beli aslinya. Nilai stok lalu berbeda dengan buku besar, dan HPP penjualan
+berikutnya ikut salah. Mengubah faktur yang sudah diposting punya masalah yang sama, karena faktur lamanya dibatalkan dulu.
+
+Contoh: beli 10 x Rp1.000, lalu 10 x Rp2.000. Pembelian pertama dibatalkan.
+
+| | Sisa barang | Nilai | Harga pokok rata-rata |
+|---|---|---|---|
+| Seharusnya, dan di buku besar | 10 | 20.000 | 2.000 |
+| Saldo stok sekarang | 10 | 15.000 | 1.500 |
+
+**Usulan.** Barang yang dibatalkan keluar dengan harga saat barang itu masuk. HPP yang sudah diposting tidak diubah; selisih yang
+tersisa mengikuti pilihan 12. Aturan yang sama berlaku untuk pembatalan semua mutasi barang masuk: Penerimaan Barang, retur
+penjualan, penyesuaian stok tambah, dan opname lebih.
+
+**Pengaruh ke data lama.** Pembatalan lama tidak dihitung ulang otomatis. Saldo yang sudah terlanjur berbeda ditampilkan dulu
+sebagai daftar (barang, gudang, selisih), lalu pemilik memutuskan apakah dibetulkan.
+
+**Jangan memakai perintah `inventory:rebuild-stock-balances` untuk membetulkannya.** Perintah itu menghitung ulang nilai barang keluar
+di kartu stok, tetapi jurnal HPP-nya tidak ikut berubah. Contoh di atas dengan 5 barang sudah terjual: setelah perintah itu saldo stok
+menjadi Rp10.000, sedangkan buku besar Rp12.500.
+
+**Risiko.** Menyentuh harga rata-rata dan jurnal. Perlu tes penuh di CI sebelum merge.
+
 ## Cek ulang kode (2027-01-02, backend `404ca75`, frontend `0cc49ba`)
 
 Isi rencana masih sesuai dengan kode. Tambahan yang ditemukan:
@@ -335,10 +408,10 @@ Tahap B:
   diterima `SalesInvoiceService::create()` dan `VendorBillService::create()`. Perlu diseragamkan: semua `create()` dokumen
   transaksi menerima opsi yang sama, dan controller meneruskan `save_as_draft` dari request.
 - Pembayaran Lainnya dan Penerimaan Lainnya (`CashPaymentService`, `CashReceiptService`) selalu tersimpan sebagai draf dan
-  diposting lewat `PATCH .../{id}/post`. Untuk dokumen ini agent memanggil posting terpisah, dengan aturan posting yang sama.
+  diposting lewat `PATCH .../{id}/post`. Untuk dokumen ini agent memanggil posting terpisah, mengikuti pengaturan posting perusahaan.
 - Rute posting memakai izin `*.approve` (misalnya `PATCH /sales/invoices/{id}/post` memakai `sales.invoices.approve`). Di mode
-  `simple_auto_post`, pengguna dengan izin `create` saja ikut memposting. Untuk agent, aturan posting (poin 3 di atas) dicek
-  di satu tempat sebelum auto-post: bila tidak lolos, dokumen dipaksa draf.
+  `simple_auto_post`, pengguna dengan izin `create` saja ikut memposting. Agent mengikuti aturan yang sama dengan
+  pengguna lain.
 - Pengguna agent: kolom `users.is_agent` (atau tabel `company_agents`), token Sanctum dengan ability baru
   `TokenAbility::AGENT` (di `app/Shared/Auth/TokenAbility.php`) yang lolos `company.access` hanya untuk satu perusahaan,
   `expires_at` wajib. Login biasa menolak pengguna agent. Endpoint: buat agent, terbitkan token, cabut token.
@@ -346,9 +419,7 @@ Tahap B:
   sudah ada di sebagian tabel. Saran kolom, supaya bisa disaring dan diindeks.
 - Jejak audit: `tenant_audit_logs` sudah punya `user_id` dan `metadata`. Tambah `actor_type` (`user`, `agent`, `system`).
   Metadata dari request: `agent_skill`, `agent_confidence`, `attachment_id`.
-- Pengaturan: kolom di pengaturan akuntansi perusahaan (`agent_posting_enabled`, `agent_posting_max_amount`,
-  `agent_posting_document_types` json).
-- Frontend: halaman Pengaturan > Asisten AI (agent, token, aturan posting), label "Dibuat asisten" di formulir, dan filter
+- Frontend: halaman Pengaturan > Asisten AI (agent, token), label "Dibuat asisten" di formulir, dan filter
   asal di daftar.
 
 ### 3. Lampiran
@@ -412,3 +483,49 @@ Tahap B:
   Pembelian, keduanya perlu cara menunjuk baris jurnal, dan void jurnal ditolak selama sudah ada yang dibayar.
 - Tes: jurnal ke akun utang tanpa pemasok ditolak; dengan pemasok, muncul di buku pembantu dan umur utang; rekonsiliasi buku
   besar dan buku pembantu tetap nol selisih; jurnal dari faktur tidak muncul dua kali. Sama untuk piutang.
+
+### 9. Retur penjualan saat stok habis
+
+- `InventorySalesIntegrationService::createSalesReturnIn()` mengisi `unit_cost` dari `StockBalance.average_cost`.
+  `AverageCostService::applyOutgoing()` menolkan `average_cost` saat jumlah menjadi 0, lalu `createReturnJournal()` membuat baris nol
+  yang ditolak `JournalValidationService` (`JOURNAL_INVALID`).
+- Harga asal: `stock_movement_lines` dari mutasi `sales_out` berstatus `posted` dengan `source_line_type` `sales_invoice_line` atau
+  `delivery_order_line` (retur dari faktur yang berasal dari pengiriman: lewat `sales_invoice_lines.delivery_order_line_id`).
+  Jenis sumber wajib ikut dicek, karena id baris faktur dan id baris pengiriman bisa sama. `AverageCostService::resolveUnitCostForReturn()`
+  sudah ada tetapi belum dipakai, dan belum memeriksa jenis sumbernya.
+- Cadangan bila mutasi asal tidak ditemukan: rata-rata saat ini, lalu harga pokok terakhir barang itu di gudang yang sama.
+- Barang yang memang berharga pokok 0: mutasi dicatat tanpa jurnal, seperti `createAdjustmentJournal()`.
+- Tes: retur setelah stok habis; retur campuran; retur setelah harga rata-rata berubah; retur dari pengiriman; void retur. Nilai kartu
+  stok = saldo akun persediaan di semua kasus.
+
+### 10. Opname barang berstok nol
+
+- `StockOpnameService::refreshDifferencesFromCurrentStock()` mengambil `average_cost` dari saldo (0 bila stok 0), dan
+  `createStockMovementsFromDifferences()` memakainya sebagai `unit_cost`. `generateLinesFromStockBalance()` hanya membaca barang yang
+  punya baris `stock_balances`.
+- Endpoint baru `POST /api/inventory/stock-opnames/{id}/lines` (`product_id`, `physical_quantity`, `unit_cost`), status `draft` atau
+  `counted`, menolak barang yang sudah ada di daftar.
+- `stock_opname_lines.unit_cost_override` (nullable), diterima juga di `PATCH .../lines/{lineId}`. Hanya dipakai saat rata-rata 0 dan
+  selisihnya lebih. Nilai awalnya `unit_cost` terakhir yang lebih dari 0 di mutasi barang itu, di gudang yang sama, lalu gudang lain.
+- Finalisasi tanpa harga: kode galat baru, misalnya `STOCK_OPNAME_UNIT_COST_REQUIRED`, menyebut barangnya.
+- Frontend: tombol tambah barang dan kolom Harga pokok di halaman Stok Opname, serta di kertas kerja.
+- Tes: barang lebih berstok 0 dengan dan tanpa riwayat harga; bercampur barang lain; barang yang belum punya saldo; buka kembali dan void.
+
+### 11. Pembatalan mutasi barang masuk
+
+- `StockMovementService::createReversal()` menyalin `unit_cost` asal, tetapi `post()` memanggil `AverageCostService::applyOutgoing()` yang
+  menggantinya dengan rata-rata saat ini. Pembalik mutasi **masuk** perlu keluar sebesar `total_cost` asalnya. Pembalik mutasi
+  **keluar** sudah memakai harga asal.
+- Jurnal: mutasi dari Faktur Pembelian tidak punya jurnal sendiri (jurnalnya di faktur), jadi cukup saldo stok yang mengikuti harga
+  asal. Jurnal pembalik mutasi lain sudah dibuat void bersama jurnal asalnya.
+- Sisa nilai saat jumlah menjadi 0 (pilihan 12): dijurnal ke akun HPP dan `total_value` dinolkan. Nilai tidak boleh menjadi minus;
+  bila itu terjadi selama stok masih ada, perlakukan bagian minusnya sama.
+- Jalur yang harus dites: `VendorBillService` void dan edit setelah posting (`reopenToDraft()` lalu `repost()`, termasuk
+  `DeferredChecks`), Penerimaan Barang, retur penjualan, penyesuaian tambah, opname lebih.
+- Laporan per tanggal (`InventoryValuationService::valuationAsOf()`) menghitung ulang barang keluar menurut urutan tanggal, jadi bisa
+  berbeda dengan saldo sekarang. Tentukan dulu angka mana yang dipakai rekonsiliasi sebelum menulis tes.
+- Pemeriksaan data lama: bandingkan `stock_balances.total_value` dengan jumlah `total_cost` mutasi posted tanpa pembalik, per barang dan
+  gudang. Migrasi `2026_12_28_000002_correct_stock_balances_that_differ_from_movements` memakai jumlah yang sama, tetapi melewati baris
+  yang kuantitasnya sudah cocok.
+- Tes: contoh di atas; sama dengan sebagian barang sudah terjual; batal sampai stok 0. Nilai saldo stok = kartu stok = saldo akun
+  persediaan.
